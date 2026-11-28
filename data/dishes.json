@@ -2109,40 +2109,60 @@
   ]
  },
  "0eac334f3886": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2026-11-29",
+  "generated_at": "2026-11-28T23:21:37+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "0eac334f3886.webp",
   "ingredients": "tofu, pineapple, bell pepper, onions, canola/olive oil blend, huli huli glaze (pineapple juice, rice vinegar, ginger, chili sauce, cornstarch, mushrooms, brown sugar, garlic, ketchup, sea salt), huli huli sauce (tamari, pineapple juice, ketchup, sriracha sauce, brown sugar, rice vinegar, garlic, ginger, cornstarch)",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-28T23:21:37+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "Grilled tofu slabs with a dark glaze served over a bed of red peppers and yellow fruit chunks."
+  },
   "last_seen": "2026-11-29",
   "min_order": 3,
+  "model": "sdxl",
   "name": "Huli Huli Tofu",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, potato, potatoes, sweet potato, sweet potato cubes, potato cubes, potato chunks, french fries, cheese cubes, yellow cheddar, noodles, pasta, shredded cabbage bed, white sauce base, puree, mash, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
   "prompt": "Huli Huli Tofu, crispy golden pan-seared firm tofu cubes with tender curd interior, made with tofu, pineapple, bell pepper, onions, huli huli glaze, huli huli sauce, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 246166351,
   "station_only": false,
   "tags": [
    "vegan"
   ]
  },
  "0ecf1f3fb2a5": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2026-12-03",
+  "generated_at": "2026-11-28T22:55:48+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "0ecf1f3fb2a5.webp",
   "ingredients": "bell peppers, onions, zucchini, mushroom, corn, gigandes beans, olive oil, taco seasoning",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-28T22:55:48+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A plate of sautéed zucchini, corn, mushrooms, and a red pepper slice, served with a small bowl of grains or seeds."
+  },
   "last_seen": "2026-12-03",
   "min_order": 1,
+  "model": "sdxl",
   "name": "Vegan Fajitas",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, burrito, tortilla wrap, taco, noodles, pasta, soup, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
   "prompt": "Vegan Fajitas, tender seasoned grilled meat strips with appetizing charred edges, tossed with sautéed sliced red and green bell peppers and caramelized onions, made with bell peppers, onions, zucchini, mushroom, corn, gigandes beans, taco seasoning, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 248454975,
   "station_only": false,
   "tags": [
    "gluten-free",
@@ -2375,20 +2395,30 @@
   ]
  },
  "10bb493b0083": {
+  "brief_rev": 6,
   "category": "other",
   "first_seen": "2026-12-04",
+  "generated_at": "2026-11-28T23:32:22+00:00",
   "icon": "salad",
-  "image": null,
+  "image": "10bb493b0083.webp",
   "ingredients": "shred green papaya, shred carrots, green beans blanched thai chili, brown sugar, minced garlic, fish sauce optional toppings crushed peanuts",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-28T23:32:21+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A bowl of shredded green papaya salad with green beans, carrots, and red chili slices."
+  },
   "last_seen": "2026-12-04",
   "min_order": 4,
+  "model": "sdxl",
   "name": "Thai Green Papaya Salad (Som Tum)",
   "needs_image": true,
   "negative": "text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Thai Green Papaya Salad (Som Tum), made with shred green papaya, shred carrots, green beans blanched thai chili, minced garlic, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 280709435,
   "station_only": false,
   "tags": []
  },
@@ -4705,20 +4735,30 @@
   ]
  },
  "1dfe7a1ca53c": {
+  "brief_rev": 6,
   "category": "vegetarian",
   "first_seen": "2026-12-04",
+  "generated_at": "2026-11-28T23:14:24+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "1dfe7a1ca53c.webp",
   "ingredients": "cabbage, onion, canola olive oil, butter, curry paste, salt, cajun spice, red pepper flakes",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-28T23:14:24+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A bowl of cooked, chopped cabbage topped with brown seasoning."
+  },
   "last_seen": "2026-12-04",
   "min_order": 8,
+  "model": "sdxl",
   "name": "Southern Style Fried Cabbage",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Southern Style Fried Cabbage, made with cabbage, onion, butter, curry paste, cajun spice, red pepper flakes, vegetarian, no meat, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 503216668,
   "station_only": false,
   "tags": [
    "gluten-free",
@@ -5432,20 +5472,30 @@
   ]
  },
  "22471bfc3a20": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2026-12-04",
+  "generated_at": "2026-11-28T22:53:23+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "22471bfc3a20.webp",
   "ingredients": "plant-based chick'n, canola/olive oil blend, salt, curry powder, thai yellow curry paste, onion, coconut milk, curry sauce (onion, tomato puree, tomato sauce, tomato paste, ketchup, garam masala, garlic, ginger, salt, cumin, chili powder, turmeric, coriander, curry powder, whole cumin seed)",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-28T22:53:23+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A bowl of yellow curry with chunks of protein served alongside pieces of bread and a side salad with lemon wedges."
+  },
   "last_seen": "2026-12-04",
   "min_order": 1,
+  "model": "sdxl",
   "name": "Plant-Based Coconut Curry Chick'n",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, clear water, clear broth, watery soup, plain boiled vegetables, dry un-sauced vegetables, clear water, clear broth, plain boiled vegetables, dry vegetables, dry cubes, dry vegetables sitting on paste, watery liquid, soup without curry, salad, raw vegetables, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
   "prompt": "Plant-Based Coconut Curry Chick'n, thoroughly simmered in rich thick golden-yellow turmeric curry gravy coating all vegetables and ingredients, made with plant-based chick'n, curry powder, thai yellow curry paste, onion, coconut milk, curry sauce, plant-based, no meat, no dairy, appetizing food photography, served in a simple white ceramic bowl, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 575085564,
   "station_only": false,
   "tags": [
    "gluten-free",
@@ -16030,14 +16080,14 @@
   "priority": 1,
   "prompt": "Korean Mushroom Gangjeong w/ lotus root and pepper, made with lotus root, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "rejected": {
-   "at": "2026-11-28T01:59:42+00:00",
+   "at": "2026-11-28T23:19:25+00:00",
    "brief_rev": 6,
    "failed": [
     "Is the main food glazed fried mushrooms and lotus root?"
    ],
-   "pictures": 4,
-   "seen": "Glazed mushrooms topped with green herbs and served with a dark sauce on the side.",
-   "tries": 1
+   "pictures": 2,
+   "seen": "Glazed dark mushrooms topped with green leaves and small white seeds.",
+   "tries": 2
   },
   "station_only": false,
   "tags": []
@@ -25385,20 +25435,30 @@
   "tags": []
  },
  "987fa8524cae": {
+  "brief_rev": 6,
   "category": "seafood",
   "first_seen": "2026-12-04",
+  "generated_at": "2026-11-28T22:56:34+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "987fa8524cae.webp",
   "ingredients": "salmon, canola/olive oil blend, cajun spice, salt, pepper, lemon aioli (mayonnaise, lemon juice, canola oil, garlic, capers)",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-28T22:56:34+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A piece of blackened salmon topped with a creamy sauce and served with lemon slices on a white plate."
+  },
   "last_seen": "2026-12-04",
   "min_order": 0,
+  "model": "sdxl",
   "name": "Cajun Salmon with Garlic Lemon Aioli",
   "needs_image": true,
   "negative": "pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Cajun Salmon with Garlic Lemon Aioli, delicate flaky fish fillet or fresh seafood, glistening glaze, made with salmon, cajun spice, lemon aioli, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 2558502994,
   "station_only": false,
   "tags": [
    "gluten-free"
@@ -32302,20 +32362,30 @@
   ]
  },
  "bb33e25438b2": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2026-12-04",
+  "generated_at": "2026-11-28T23:37:12+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "bb33e25438b2.webp",
   "ingredients": "spinach, carrots, cabbage, corn, vermicelli, mushroom, soy bean oil, sesame oil, cilantro, salt, textured soy flour, ginger, modified corn starch, disodium 5-inosinate, disodium 5-guanylate, soy sauce, white pepper, enriched wheat flour, tapioca starch, wheat, gluten, soybean oil, salt, soy sauce, sugar, distilled vinegar, chili, ginger, garlic, sesame oil, garlic, citric acid",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-28T23:37:12+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A plate of dumplings topped with orange segments and green leaves, served on a bed of spinach with a side of dark sauce."
+  },
   "last_seen": "2026-12-04",
   "min_order": 7,
+  "model": "sdxl",
   "name": "Vegetable Dumplings",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Vegetable Dumplings, made with spinach, carrots, cabbage, corn, vermicelli, mushroom, cilantro, ginger, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3140739668,
   "station_only": false,
   "tags": [
    "vegan"
@@ -36245,38 +36315,58 @@
   "tags": []
  },
  "d0a26b5028a2": {
+  "brief_rev": 6,
   "category": "other",
   "first_seen": "2026-12-02",
+  "generated_at": "2026-11-28T23:43:52+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "d0a26b5028a2.webp",
   "ingredients": "tteokbokki medium zucchini (about 4 ounces) You can also use garlic chives and/or colorful bell peppers. medium carrot cut into thin, 2-inch strips medium sweet onion thinly sliced 1 to 2 scallions cut into 2-inch lengths salt cooking oil for stir-frying Sauce: 3 tablespoons soy sauce 1 tablespoon rice wine or mirin 1 tablespoon sugar tablespoon sesame oil teaspoon sesame seeds teaspoons minced garlic pinch pepper",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-28T23:43:52+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A bowl of white rice topped with cylindrical dark rice cakes, mushrooms, zucchini, and orange vegetables, all sprinkled with sesame seeds."
+  },
   "last_seen": "2026-12-02",
   "min_order": 5,
+  "model": "sdxl",
   "name": "Gungjung Tteokbokki",
   "needs_image": true,
   "negative": "text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Gungjung Tteokbokki, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3500313151,
   "station_only": false,
   "tags": []
  },
  "d0c4ce297934": {
+  "brief_rev": 6,
   "category": "pork",
   "first_seen": "2026-12-02",
+  "generated_at": "2026-11-28T23:12:45+00:00",
   "icon": "sandwich",
-  "image": null,
+  "image": "d0c4ce297934.webp",
   "ingredients": "Eggs patty (eggs, canola/olive oil blend, salt, pepper), Pork Sausage Patty (pork, salt, potassium chloride, dextrose, spices, monosodium glutamate, sodium phosphates, citric acid, caramel color), Cheddar Cheese, English muffin, smashed Avocado",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-28T23:12:45+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A breakfast sandwich made with an English muffin, a sausage patty, avocado slices, and a runny egg."
+  },
   "last_seen": "2026-12-02",
   "min_order": 5,
+  "model": "sdxl",
   "name": "Egg, Sausage, Cheese & Avo Sandwich",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Egg, Sausage, Cheese & Avo Sandwich, tender cooked pork cuts, succulent meat texture, browned edges, made with Eggs patty, Pork Sausage Patty, Cheddar Cheese, English muffin, smashed Avocado, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3502566680,
   "station_only": false,
   "tags": []
  },
@@ -36749,20 +36839,30 @@
   ]
  },
  "d3de4894eeff": {
+  "brief_rev": 6,
   "category": "pork",
   "first_seen": "2026-12-04",
+  "generated_at": "2026-11-28T22:56:07+00:00",
   "icon": "sandwich",
-  "image": null,
+  "image": "d3de4894eeff.webp",
   "ingredients": "texas toast, cheddar cheese, sliced ham, canola/olive oil blend",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-28T22:56:07+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A toasted sandwich made with ham and melted cheese, served on a plate with a glass of orange juice in the background."
+  },
   "last_seen": "2026-12-04",
   "min_order": 9,
+  "model": "sdxl",
   "name": "Grilled Ham & Cheese Sandwich",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Grilled Ham & Cheese Sandwich, tender cooked pork cuts, succulent meat texture, browned edges, made with texas toast, cheddar cheese, sliced ham, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3554560148,
   "station_only": false,
   "tags": []
  },
@@ -36884,20 +36984,30 @@
   ]
  },
  "d4888b7e9416": {
+  "brief_rev": 6,
   "category": "poultry",
   "first_seen": "2026-12-01",
+  "generated_at": "2026-11-28T22:54:05+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "d4888b7e9416.webp",
   "ingredients": "chicken, Frank's hot sauce, salt, and pepper",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-28T22:54:05+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A plate of shredded orange-colored meat served with a side of orange sauce and a pile of brown spices."
+  },
   "last_seen": "2026-12-01",
   "min_order": 0,
+  "model": "sdxl",
   "name": "Pulled Buffalo Chicken",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Pulled Buffalo Chicken, tender cooked chicken, succulent poultry texture, made with chicken, Frank's hot sauce, and pepper, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3565718398,
   "station_only": false,
   "tags": [
    "gluten-free"
@@ -44218,6 +44328,16 @@
   "placeholder": false,
   "priority": 2,
   "prompt": "Hong Kong Noodles, made with hong kong noodles, cabbage, green onions, tamari, sesame seeds, vegetarian, no meat, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "rejected": {
+   "at": "2026-11-28T23:44:30+00:00",
+   "brief_rev": 6,
+   "failed": [
+    "Is the dish pan-fried noodles?"
+   ],
+   "pictures": 2,
+   "seen": "A pile of thin noodles mixed with green herbs and topped with two sunny-side-up eggs.",
+   "tries": 1
+  },
   "station_only": false,
   "tags": [
    "vegetarian"
