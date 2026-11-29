@@ -392,6 +392,14 @@
    "en": "vegetarian bibimbap",
    "es": "Bibimbap vegetariano"
   },
+  "1268fa30b1cd": {
+   "en": "Creamy Baked Macaroni & Cheese",
+   "es": "Macarrones con queso cremosos al horno"
+  },
+  "12707ab14683": {
+   "en": "Grilled Eggplant Pesto Wrap",
+   "es": "Wrap de berenjena a la parrilla con pesto"
+  },
   "12913259bfbe": {
    "en": "Mediterranean Shredded Beef",
    "es": "Carne deshebrada mediterránea"
@@ -680,6 +688,10 @@
    "en": "Orange Sesame Chicken",
    "es": "Pollo con naranja y sésamo"
   },
+  "1e3d2766d95d": {
+   "en": "Chicken Caesar Wrap",
+   "es": "Wrap de pollo César"
+  },
   "1e5910e94d34": {
    "en": "Grilled Pineapple",
    "es": "Piña a la parrilla"
@@ -871,6 +883,10 @@
   "25cc84f14010": {
    "en": "Loaded Cheesy Tater Tots",
    "es": "Tater tots con queso"
+  },
+  "25f84a7f366e": {
+   "en": "Cumin Spiced Pinto Beans",
+   "es": "Frijoles pintos con comino"
   },
   "2666d3b7effb": {
    "en": "Vietnamese Lemongrass Chicken or Tofu",
@@ -1435,6 +1451,10 @@
   "3b46ce1f8033": {
    "en": "Garlic & Herb Roasted Potatoes",
    "es": "Papas asadas con ajo y hierbas"
+  },
+  "3b6b3aa32a26": {
+   "en": "Sweet & Spicy Potato Chips",
+   "es": "Papas fritas agridulces y picantes"
   },
   "3be6667d3828": {
    "en": "Garlic Parmesan Roasted Broccoli",
@@ -2648,6 +2668,10 @@
    "en": "Seared Cod",
    "es": "Bacalao sellado"
   },
+  "70703e91632b": {
+   "en": "Roasted Cauliflower",
+   "es": "Coliflor asada"
+  },
   "70ff9361bd69": {
    "en": "Thai Pineapple Fried Rice",
    "es": "Arroz frito tailandés con piña"
@@ -3416,6 +3440,10 @@
    "en": "Pork Chili Colorado",
    "es": "Chili colorado de cerdo"
   },
+  "90ff6645d8a7": {
+   "en": "Peruvian-Style Roasted Cauliflower",
+   "es": "Coliflor asada estilo peruano"
+  },
   "91194c4c2e94": {
    "en": "Savory Salisbury \"Steak\" Ragout",
    "es": "Ragú de albóndigas Salisbury"
@@ -4080,6 +4108,10 @@
    "en": "Mushroom Hongos Al Pastor",
    "es": "Hongos al pastor"
   },
+  "ab20c8443ce4": {
+   "en": "Turkey Monte Cristo",
+   "es": "Monte Cristo de pavo"
+  },
   "ab5c8b097ae4": {
    "en": "The Sauce",
    "es": "La salsa"
@@ -4584,6 +4616,10 @@
    "en": "Garlic Herb Roasted Chicken",
    "es": "Pollo asado con hierbas y ajo"
   },
+  "bcb769608301": {
+   "en": "Blackened Salmon",
+   "es": "Salmón blackened"
+  },
   "bcda517df9b6": {
    "en": "Shake Smart Shakes",
    "es": "Batidos Shake Smart"
@@ -4915,6 +4951,10 @@
   "c8dd8ea4d1f0": {
    "en": "Korean Fried Chicken Cutlet",
    "es": "Milanesa de pollo frito coreano"
+  },
+  "ca4bd3432aff": {
+   "en": "Turkey Meatloaf",
+   "es": "Pastel de carne de pavo"
   },
   "ca64eebe31c9": {
    "en": "Brioche Stuffing",
@@ -5400,6 +5440,10 @@
    "en": "Pepperoni Pizza (Branner)",
    "es": "Pizza de pepperoni (Branner)"
   },
+  "ddb9d0c4f06c": {
+   "en": "Cannellini & Pumpkin Stew",
+   "es": "Estofado de cannellini y calabaza"
+  },
   "de146e293600": {
    "en": "Black Bean Burger",
    "es": "Hamburguesa de frijoles negros"
@@ -5652,6 +5696,10 @@
    "en": "Warm Roti",
    "es": "Roti caliente"
   },
+  "ea74eddd2dc2": {
+   "en": "Turkey Panini w/Avocado",
+   "es": "Panini de pavo con aguacate"
+  },
   "ea9d407fd68d": {
    "en": "Garlic Green Peas",
    "es": "Guisantes al ajo"
@@ -5739,6 +5787,10 @@
   "ed5c4e45a6ce": {
    "en": "Tofu Sofritas",
    "es": "Sofritas de tofu"
+  },
+  "ed73cbbd1ffe": {
+   "en": "Beyond \"Beef\" Pastitsio Plate",
+   "es": "Plato de pastitsio de Beyond \"Beef\""
   },
   "ed783545bb7c": {
    "en": "Creamy Mushroom Gravy",
@@ -6011,6 +6063,10 @@
   "f7745a6ea56d": {
    "en": "Homestyle Waffles",
    "es": "Waffles caseros"
+  },
+  "f7b1a4183406": {
+   "en": "Grilled Eggplant Pesto Panini",
+   "es": "Panini de berenjena a la parrilla con pesto"
   },
   "f7b6d5499609": {
    "en": "Artichoke & Shiitake Mushroom Taco",
@@ -6307,6 +6363,7 @@
   "Mexican Pizza": "Pizza mexicana",
   "Miso-Sesame Soba Noodles": "Fideos soba con miso y sésamo",
   "Morisqueta": "Morisqueta",
+  "Mujadara with Tahini Yogurt Sauce: Spiced Lentil and Basmati Rice Dish": "Mujadara con salsa de yogur y tahini: plato de arroz basmati y lentejas especiadas",
   "Nacho Bar": "Barra de nachos",
   "National Hispanic Heritage Month Dinner": "Cena del Mes de la Herencia Hispana",
   "Native American Heritage Month Dinner": "Cena del Mes de la Herencia Nativa Americana",
@@ -6488,6 +6545,7 @@
   "assorted fresh bagels": "bagels frescos surtidos",
   "assorted mushrooms": "champiñones surtidos",
   "au jus sauce": "salsa au jus",
+  "autolyzed yeast extract": "extracto de levadura autolizada",
   "avocado": "aguacate",
   "avocado leaves": "hojas de aguacate",
   "avocado oil": "aceite de aguacate",
@@ -6523,6 +6581,7 @@
   "barley malt extract": "extracto de malta de cebada",
   "basil": "albahaca",
   "basil kale": "col rizada con albahaca",
+  "basil pesto": "pesto de albahaca",
   "basil pesto sauce": "salsa pesto de albahaca",
   "basmati rice": "arroz basmati",
   "batter": "rebozado",
@@ -6577,6 +6636,7 @@
   "berbere spice": "especia berbere",
   "berebere spice": "especia berbere",
   "beta carotene": "beta caroteno",
+  "beyond \"beef\" pastitsio": "pastitsio de \"carne\" a base de plantas",
   "beyond beef & sausage": "beyond beef y salchicha",
   "beyond burger patty": "carne de Beyond Burger",
   "beyond crumble pea protein": "proteína de guisante beyond crumble",
@@ -6865,6 +6925,7 @@
   "chili pepper": "chile",
   "chili pepper extract": "extracto de chile",
   "chili powder": "chile en polvo",
+  "chili relleno batter": "rebozado para chile relleno",
   "chili sauce": "salsa de chile",
   "chili seasoning": "sazonador de chile",
   "chili serrano": "chile serrano",
@@ -6903,6 +6964,7 @@
   "chorizo": "chorizo",
   "chorizo sausage": "chorizo",
   "chow mein noodles": "fideos chow mein",
+  "ciabatta bread": "pan ciabatta",
   "cilantro": "cilantro",
   "cilantro chutney": "chutney de cilantro",
   "cilantro stems": "tallos de cilantro",
@@ -7326,6 +7388,7 @@
   "fried corn tortilla": "tortilla de maíz frita",
   "fried fish": "pescado frito",
   "fried in canola oil": "frito en aceite de canola",
+  "fried in canola oil shortening": "frito en manteca de aceite de canola",
   "fried in soybean oil": "frito en aceite de soja",
   "fried in vegetable oil": "frito en aceite vegetal",
   "fried okra": "okra frita",
@@ -7535,6 +7598,7 @@
   "iodized salt": "sal yodada",
   "italian dressing": "aderezo italiano",
   "italian marinade": "marinado italiano",
+  "italian parsley": "perejil italiano",
   "italian pork sausage": "salchicha de cerdo italiana",
   "italian sausage": "salchicha italiana",
   "italian sausage crumble": "trozos de salchicha italiana",
@@ -7625,6 +7689,7 @@
   "lasagna noodles": "láminas para lasaña",
   "lasagna sheet": "lámina de lasaña",
   "latin coleslaw": "ensalada de col latina",
+  "lavash": "lavash",
   "leavening": "leudante",
   "leavening agent": "agente leudante",
   "leavening sodium bicarbonate": "leudante bicarbonato de sodio",
@@ -7860,6 +7925,7 @@
   "nutmeg": "nuez moscada",
   "nutmeg oil": "aceite de nuez moscada",
   "nutritional yeast": "levadura nutricional",
+  "nutritional yeast seasoning": "sazonador de levadura nutricional",
   "oat fiber": "fibra de avena",
   "oat milk": "leche de avena",
   "oatmilk": "leche de avena",
@@ -8089,6 +8155,7 @@
   "potato starch": "fécula de papa",
   "potatoes": "papas",
   "powder": "polvo",
+  "powder sugar": "azúcar glass",
   "powdered cellulose": "celulosa en polvo",
   "powdered sugar": "azúcar glass",
   "preserved lemon": "limón en conserva",
@@ -8192,6 +8259,7 @@
   "roasted broccoli": "brócoli asado",
   "roasted button mushrooms": "champiñones de botón asados",
   "roasted corn": "maíz rostizado",
+  "roasted corn and bell peppers": "maíz y pimientos asados",
   "roasted garlic": "ajo rostizado",
   "roasted garlic pesto sauce": "salsa pesto de ajo rostizado",
   "roasted mushroom & tomato pasta": "pasta de champiñones asados y tomate",
@@ -8200,6 +8268,7 @@
   "roasted red peppers": "pimientos rojos asados",
   "roasted red salsa": "salsa roja asada",
   "roasted seasonal vegetable": "vegetales de temporada asados",
+  "roasted seasonal vegetables": "vegetales de temporada asados",
   "roasted sweet potatoes": "camotes asados",
   "roasted tomato salsa": "salsa de tomate asado",
   "roasted tomatoes": "tomates asados",
@@ -8359,6 +8428,7 @@
   "smoked ham": "jamón ahumado",
   "smoked paprika": "pimentón ahumado",
   "smoked pork": "cerdo ahumado",
+  "smoked provolone": "provolone ahumado",
   "smoky aioli sauce": "salsa aioli ahumada",
   "smoky dijon aioli": "aioli de dijon ahumado",
   "snap peas": "guisantes dulces",
@@ -8444,6 +8514,7 @@
   "spicy tomato sauce": "salsa de tomate picante",
   "spinach": "espinacas",
   "spinach powder": "espinaca en polvo",
+  "spinach tortilla": "tortilla de espinaca",
   "split black beans": "frijoles negros partidos",
   "split chickpea": "garbanzo partido",
   "split chickpeas": "garbanzos partidos",
@@ -8468,6 +8539,7 @@
   "stracciatella cheese": "queso stracciatella",
   "strawberries": "fresas",
   "strawberry": "fresa",
+  "strawberry jam": "mermelada de fresa",
   "stroganoff cut beef": "carne para stroganoff",
   "succinic acid": "ácido succínico",
   "such as ramps. ** no root vegetables/tubers: this includes potatoes of any variety": "como los ramps. ** sin vegetales de raíz/tubérculos: esto incluye papas de cualquier variedad",
@@ -8509,6 +8581,7 @@
   "sweet spanish onions": "cebollas españolas dulces",
   "swiss": "suizo",
   "swiss chard": "acelga",
+  "swiss cheese": "queso suizo",
   "tabasco": "tabasco",
   "tabasco sauce": "salsa tabasco",
   "taco seasoning": "sazonador para tacos",
