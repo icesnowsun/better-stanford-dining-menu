@@ -2736,20 +2736,30 @@
   ]
  },
  "1268fa30b1cd": {
+  "brief_rev": 6,
   "category": "vegetarian",
   "first_seen": "2026-12-05",
+  "generated_at": "2026-11-29T23:01:33+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "1268fa30b1cd.webp",
   "ingredients": "macaroni pasta, cheddar cheese, cream, bread crumbs, cayenne pepper, salt, white pepper",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-29T23:01:32+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A white baking dish filled with baked macaroni and cheese topped with melted cheese."
+  },
   "last_seen": "2026-12-05",
   "min_order": 7,
+  "model": "sdxl",
   "name": "Creamy Baked Macaroni & Cheese",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Creamy Baked Macaroni & Cheese, made with macaroni pasta, cheddar cheese, cream, cayenne pepper, vegetarian, no meat, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 308869680,
   "station_only": false,
   "tags": [
    "vegetarian"
@@ -6185,20 +6195,30 @@
   ]
  },
  "25f84a7f366e": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2026-11-29",
+  "generated_at": "2026-11-29T23:15:26+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "25f84a7f366e.webp",
   "ingredients": "pinto beans, onions, celery, zucchini, bell peppers, carrots, corn, canola/olive oil blend, green onion, garlic, chili powder, cumin seeds, oregano, cayenne pepper",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-29T23:15:26+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A bowl of bean stew topped with fresh herbs and vegetables, served alongside a platter of corn, sliced cucumbers, and bell peppers."
+  },
   "last_seen": "2026-11-29",
   "min_order": 6,
+  "model": "sdxl",
   "name": "Cumin Spiced Pinto Beans",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Cumin Spiced Pinto Beans, made with pinto beans, onions, celery, zucchini, bell peppers, carrots, corn, green onion, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 637028991,
   "station_only": false,
   "tags": [
    "gluten-free",
@@ -10250,20 +10270,30 @@
   ]
  },
  "3b6b3aa32a26": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2026-12-05",
+  "generated_at": "2026-11-29T23:07:36+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "3b6b3aa32a26.webp",
   "ingredients": "potatoes, cajun spices (dehydrated garlic, spices, salt, paprika, dehydrated onion, red pepper), sugar, salt, fried in canola oil shortening",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-29T23:07:36+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A white plate filled with thin, golden-brown seasoned potato chips."
+  },
   "last_seen": "2026-12-05",
   "min_order": 5,
+  "model": "sdxl",
   "name": "Sweet & Spicy Potato Chips",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Sweet & Spicy Potato Chips, made with potatoes, cajun spices, fried in canola oil shortening, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 996883107,
   "station_only": false,
   "tags": [
    "vegan"
@@ -16179,14 +16209,14 @@
   "priority": 1,
   "prompt": "Korean Mushroom Gangjeong w/ lotus root and pepper, made with lotus root, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "rejected": {
-   "at": "2026-11-28T23:19:25+00:00",
+   "at": "2026-11-29T23:59:43+00:00",
    "brief_rev": 6,
    "failed": [
     "Is the main food glazed fried mushrooms and lotus root?"
    ],
-   "pictures": 2,
-   "seen": "Glazed dark mushrooms topped with green leaves and small white seeds.",
-   "tries": 2
+   "pictures": 4,
+   "seen": "Glazed ring-shaped food topped with sesame seeds and green onions, served with a dark dipping sauce.",
+   "tries": 3
   },
   "station_only": false,
   "tags": []
@@ -18934,20 +18964,30 @@
   ]
  },
  "70703e91632b": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2026-12-05",
+  "generated_at": "2026-11-29T23:13:49+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "70703e91632b.webp",
   "ingredients": "cauliflower, olive oil, salt, pepper",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-29T23:13:49+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A plate of roasted cauliflower florets."
+  },
   "last_seen": "2026-12-05",
   "min_order": 5,
+  "model": "sdxl",
   "name": "Roasted Cauliflower",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, meat, pork, steak, beef, poultry, chicken, ribs, bacon, ham, sausage, barbecue meat, meat cuts, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Roasted Cauliflower, made with cauliflower, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1886404241,
   "station_only": false,
   "tags": [
    "gluten-free",
@@ -29197,20 +29237,30 @@
   ]
  },
  "ab20c8443ce4": {
+  "brief_rev": 6,
   "category": "poultry",
   "first_seen": "2026-12-05",
+  "generated_at": "2026-11-29T22:58:28+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "ab20c8443ce4.webp",
   "ingredients": "wheat, turkey, egg, strawberry jam, cheese, powder sugar",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-29T22:58:28+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A golden-brown toasted sandwich filled with white cheese and a pink spread, dusted with powdered sugar and served with fresh strawberries on a white plate."
+  },
   "last_seen": "2026-12-05",
   "min_order": 11,
+  "model": "sdxl",
   "name": "Turkey Monte Cristo",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Turkey Monte Cristo, tender cooked chicken, succulent poultry texture, made with wheat, turkey, egg, strawberry jam, cheese, powder sugar, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 2871060275,
   "station_only": false,
   "tags": []
  },
@@ -35246,20 +35296,30 @@
   "tags": []
  },
  "ca4bd3432aff": {
+  "brief_rev": 6,
   "category": "poultry",
   "first_seen": "2026-12-05",
+  "generated_at": "2026-11-29T22:49:43+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "ca4bd3432aff.webp",
   "ingredients": "turkey, breadcrumbs, beef broth, milk, egg, Worcestershire sauce, ketchup, garlic powder, onion powder, salt, pepper, BBQ sauce, brown sugar, parsley",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-29T22:49:43+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A sliced meatloaf topped with a red glaze and garnished with fresh parsley on a white plate."
+  },
   "last_seen": "2026-12-05",
   "min_order": 0,
+  "model": "sdxl",
   "name": "Turkey Meatloaf",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Turkey Meatloaf, tender cooked chicken, succulent poultry texture, made with turkey, milk, egg, ketchup, BBQ sauce, parsley, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3393966915,
   "station_only": false,
   "tags": []
  },
@@ -38746,20 +38806,30 @@
   ]
  },
  "ddb9d0c4f06c": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2026-12-05",
+  "generated_at": "2026-11-29T22:49:48+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "ddb9d0c4f06c.webp",
   "ingredients": "cannellini beans, pumpkin, carrot, onion, bell pepper, tomato, canola/olive oil blend, garlic, thyme, bay leaf, paprika, curry powder, cinnamon, nutmeg, salt",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-29T22:49:48+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A chunky vegetable and bean stew with large orange pieces and white beans in a savory broth."
+  },
   "last_seen": "2026-12-05",
   "min_order": 1,
+  "model": "sdxl",
   "name": "Cannellini & Pumpkin Stew",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
   "prompt": "Cannellini & Pumpkin Stew, made with cannellini beans, pumpkin, carrot, onion, bell pepper, tomato, garlic, thyme, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3719942340,
   "station_only": false,
   "tags": [
    "gluten-free",
@@ -40579,20 +40649,30 @@
   ]
  },
  "ea74eddd2dc2": {
+  "brief_rev": 6,
   "category": "poultry",
   "first_seen": "2026-12-05",
+  "generated_at": "2026-11-29T22:46:42+00:00",
   "icon": "sandwich",
-  "image": null,
+  "image": "ea74eddd2dc2.webp",
   "ingredients": "turkey, avocado, sundried tomato, onion, butter, swiss cheese, arugula, chipotle aioli (mayonnaise, garlic, chipotle peppers, lemon, red wine vinegar, sherry vinegar), ciabatta bread",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-29T22:46:42+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A grilled sandwich cut in half, filled with sliced meat, avocado, and white spread, served on a white plate with a side of leafy greens."
+  },
   "last_seen": "2026-12-05",
   "min_order": 8,
+  "model": "sdxl",
   "name": "Turkey Panini w/Avocado",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Turkey Panini w/Avocado, tender cooked chicken, succulent poultry texture, made with turkey, avocado, sundried tomato, onion, butter, swiss cheese, arugula, chipotle aioli, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3933531613,
   "station_only": false,
   "tags": []
  },
@@ -41219,20 +41299,30 @@
   ]
  },
  "ed73cbbd1ffe": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2026-12-05",
+  "generated_at": "2026-11-29T22:49:28+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "ed73cbbd1ffe.webp",
   "ingredients": "Beyond \"Beef\" Pastitsio (meatless \"beef\" crumbles [pea protein, sunflower oil, spices, caramel color], pasta, marinara sauce, vegan cheese, soy milk, flour, canola/olive oil blend, nutmeg, nutritional yeast seasoning), Roasted Seasonal Vegetables",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-29T22:49:28+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A square of layered baked pasta topped with a creamy white sauce and a crumbly crust, served with roasted yellow and red peppers and zucchini."
+  },
   "last_seen": "2026-12-05",
   "min_order": 1,
+  "model": "sdxl",
   "name": "Beyond \"Beef\" Pastitsio Plate",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
   "prompt": "Beyond \"Beef\" Pastitsio Plate, made with Beyond \"Beef\" Pastitsio, Roasted Seasonal Vegetables, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3983796908,
   "station_only": false,
   "tags": [
    "vegan"
@@ -43184,20 +43274,30 @@
   ]
  },
  "f7b1a4183406": {
+  "brief_rev": 6,
   "category": "vegetarian",
   "first_seen": "2026-12-05",
+  "generated_at": "2026-11-29T23:12:09+00:00",
   "icon": "sandwich",
-  "image": null,
+  "image": "f7b1a4183406.webp",
   "ingredients": "ciabatta bread, eggplant, bell peppers, basil pesto, smoked provolone, balsamic vinaigrette (canola oil, balsamic vinegar, dijon mustard, shallots, beet sugar, salt, pepper)",
   "is_station": false,
+  "judge": {
+   "at": "2026-11-29T23:12:09+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A grilled sandwich filled with pesto, tomato slices, eggplant, and cheese, topped with a basil leaf."
+  },
   "last_seen": "2026-12-05",
   "min_order": 9,
+  "model": "sdxl",
   "name": "Grilled Eggplant Pesto Panini",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, meat, pork, steak, beef, poultry, chicken, ribs, bacon, ham, sausage, barbecue meat, meat cuts, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Grilled Eggplant Pesto Panini, made with ciabatta bread, eggplant, bell peppers, basil pesto, smoked provolone, balsamic vinaigrette, vegetarian, no meat, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 4155614232,
   "station_only": false,
   "tags": [
    "vegetarian"

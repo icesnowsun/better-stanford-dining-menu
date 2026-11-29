@@ -2395,6 +2395,77 @@
   "vessel": "bowl",
   "written_at": "2026-09-27T07:54:50+00:00"
  },
+ "1268fa30b1cd": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "bacon",
+   "breadcrumbs",
+   "broccoli"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish macaroni and cheese?",
+    "yes": true
+   },
+   {
+    "q": "Are there pieces of meat or bacon mixed in or on top?",
+    "yes": false
+   },
+   {
+    "q": "Is the pasta long noodles like spaghetti?",
+    "yes": false
+   }
+  ],
+  "dish": "baked macaroni and cheese",
+  "look": "elbow macaroni enrobed in thick creamy yellow-orange cheddar cheese sauce, bubbly melted cheese crust with browned patches on top, saucy glistening pasta visible beneath",
+  "model": "gemini-flash-latest",
+  "name": "Creamy Baked Macaroni & Cheese",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-11-29T22:20:37+00:00"
+ },
+ "12707ab14683": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "raw eggplant",
+   "burger bun",
+   "sandwich bread",
+   "french fries"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a wrap cut in half showing grilled vegetable filling?",
+    "yes": true
+   },
+   {
+    "q": "Does the wrap contain meat, chicken, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Is the food served on sliced sandwich bread?",
+    "yes": false
+   }
+  ],
+  "dish": "grilled eggplant pesto wrap",
+  "look": "warm flatbread lavash wrap, cut in half at a slant, showing filling of charred tender grilled eggplant slices, melted provolone cheese, vibrant green basil pesto, sliced red ripe tomatoes, lightly toasted exterior with golden spots",
+  "model": "gemini-flash-latest",
+  "name": "Grilled Eggplant Pesto Wrap",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-11-29T22:17:06+00:00"
+ },
  "12913259bfbe": {
   "avoid": [
    "sandwich bun",
@@ -4403,6 +4474,40 @@
   "vessel": "bowl",
   "written_at": "2026-10-29T20:30:32+00:00"
  },
+ "1e3d2766d95d": {
+  "avoid": [
+   "red tortilla",
+   "flour tortilla",
+   "sandwich bread",
+   "burger bun",
+   "whole unsliced wrap",
+   "french fries",
+   "chips",
+   "side salad"
+  ],
+  "checks": [
+   {
+    "q": "Is the food a wrap rolled in a green tortilla cut in half?",
+    "yes": true
+   },
+   {
+    "q": "Is the food served between slices of bread like a sandwich?",
+    "yes": false
+   },
+   {
+    "q": "Is the filling a beef burger patty?",
+    "yes": false
+   }
+  ],
+  "dish": "chicken Caesar wrap",
+  "look": "green spinach tortilla wrap, sliced diagonally in half, showing filling of grilled sliced chicken breast strips, shredded green romaine lettuce, diced red tomatoes, creamy white Caesar dressing, grated parmesan cheese",
+  "model": "gemini-flash-latest",
+  "name": "Chicken Caesar Wrap",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-11-29T22:17:06+00:00"
+ },
  "1e5910e94d34": {
   "avoid": [
    "meat",
@@ -5648,6 +5753,41 @@
   "revisions": 1,
   "vessel": "plate",
   "written_at": "2026-11-13T12:24:27+00:00"
+ },
+ "25f84a7f366e": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "refried beans",
+   "rice",
+   "cheese"
+  ],
+  "checks": [
+   {
+    "q": "Is the main dish a stew of beans?",
+    "yes": true
+   },
+   {
+    "q": "Are the beans mashed smooth into refried beans?",
+    "yes": false
+   },
+   {
+    "q": "Are there pieces of meat or bacon visible?",
+    "yes": false
+   }
+  ],
+  "dish": "stewed pinto beans",
+  "look": "tender whole pinto beans in a rich reddish-brown spiced broth, diced zucchini, yellow sweet corn kernels, diced red bell peppers, chopped carrots, sliced green onions scattered across the surface",
+  "model": "gemini-flash-latest",
+  "name": "Cumin Spiced Pinto Beans",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-11-29T22:20:37+00:00"
  },
  "2666d3b7effb": {
   "avoid": [
@@ -9781,6 +9921,41 @@
   "revisions": 0,
   "vessel": "bowl",
   "written_at": "2026-10-03T08:46:53+00:00"
+ },
+ "3b6b3aa32a26": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "french fries",
+   "potato wedges",
+   "dip"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food potato chips?",
+    "yes": true
+   },
+   {
+    "q": "Are there french fries or potato wedges?",
+    "yes": false
+   },
+   {
+    "q": "Is the food served inside a commercial plastic bag?",
+    "yes": false
+   }
+  ],
+  "dish": "seasoned potato chips",
+  "look": "a pile of thin crispy kettle potato chips, curled golden-brown edges, reddish-orange cajun spice seasoning dusted across the blistered surface, crunchy texture",
+  "model": "gemini-flash-latest",
+  "name": "Sweet & Spicy Potato Chips",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-11-29T22:20:37+00:00"
  },
  "3c111d65f3a3": {
   "avoid": [
@@ -15671,16 +15846,15 @@
  },
  "5ff5031c46fd": {
   "avoid": [
-   "chicken wings",
+   "green beans",
+   "string beans",
+   "leafy greens",
+   "salad greens",
+   "parsley",
+   "chicken",
    "meat",
    "pork",
-   "beef",
-   "onion rings",
-   "calamari",
-   "peanuts",
-   "nuts",
-   "soup",
-   "noodles"
+   "beef"
   ],
   "checks": [
    {
@@ -15697,13 +15871,13 @@
    }
   ],
   "dish": "Korean glazed fried mushrooms and lotus root",
-  "look": "crisp battered fried shiitake and king oyster mushroom chunks, sliced wheel-shaped perforated lotus root rounds, fully tossed in glossy sticky dark reddish-brown sweet chili glaze, sliced fresh green chili peppers, sprinkled toasted white sesame seeds",
+  "look": "crispy deep-fried battered mushroom pieces, distinct wheel-like perforated lotus root slices, coated in sticky glossy dark reddish-brown gangjeong glaze, scattered diagonal green chili pepper slices, sprinkled toasted white sesame seeds",
   "model": "gemini-flash-latest",
   "name": "Korean Mushroom Gangjeong w/ lotus root and pepper",
   "rev": 6,
-  "revisions": 1,
+  "revisions": 2,
   "vessel": "plate",
-  "written_at": "2026-11-28T01:06:22+00:00"
+  "written_at": "2026-11-29T23:13:37+00:00"
  },
  "600e9af40dc5": {
   "avoid": [
@@ -18304,6 +18478,41 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-10-12T22:42:49+00:00"
+ },
+ "70703e91632b": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "raw cauliflower",
+   "cheese sauce",
+   "curry sauce"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item roasted cauliflower?",
+    "yes": true
+   },
+   {
+    "q": "Is the cauliflower raw and white?",
+    "yes": false
+   },
+   {
+    "q": "Is there meat or poultry on the plate?",
+    "yes": false
+   }
+  ],
+  "dish": "roasted cauliflower florets",
+  "look": "a generous heap of roasted cauliflower florets, caramelized golden-brown edges, charred crisp tips, tender pale ivory stems, speckled with roasted flecks, served warm",
+  "model": "gemini-flash-latest",
+  "name": "Roasted Cauliflower",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-11-29T22:20:37+00:00"
  },
  "70ff9361bd69": {
   "avoid": [
@@ -27865,6 +28074,40 @@
   "vessel": "plate",
   "written_at": "2026-11-25T23:52:10+00:00"
  },
+ "ab20c8443ce4": {
+  "avoid": [
+   "waffle",
+   "pancake",
+   "raw turkey",
+   "cold sandwich",
+   "burger bun",
+   "french fries",
+   "bacon",
+   "ham"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a golden-brown egg-battered sandwich dusted with powdered sugar?",
+    "yes": true
+   },
+   {
+    "q": "Is the food served as pancakes or waffles?",
+    "yes": false
+   },
+   {
+    "q": "Does the sandwich look like an unbattered cold deli sandwich?",
+    "yes": false
+   }
+  ],
+  "dish": "turkey Monte Cristo sandwich",
+  "look": "golden-brown French-toast-battered sandwich, cut diagonally in half, dusted with fine white powdered sugar, layers of sliced roasted turkey and melted swiss cheese between thick wheat bread slices, small ramekin of glossy red strawberry jam",
+  "model": "gemini-flash-latest",
+  "name": "Turkey Monte Cristo",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-11-29T22:17:06+00:00"
+ },
  "ab5c8b097ae4": {
   "avoid": [
    "meat",
@@ -31451,6 +31694,40 @@
   "vessel": "plate",
   "written_at": "2026-10-18T08:10:17+00:00"
  },
+ "bcb769608301": {
+  "avoid": [
+   "white fish",
+   "raw salmon",
+   "sushi",
+   "salmon steak with bone",
+   "sauce boat",
+   "pasta",
+   "salad",
+   "rice bowl"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a cooked salmon fillet with a dark blackened crust?",
+    "yes": true
+   },
+   {
+    "q": "Is the fish raw or sushi-style?",
+    "yes": false
+   },
+   {
+    "q": "Is the fish a white-fleshed fish?",
+    "yes": false
+   }
+  ],
+  "dish": "blackened salmon",
+  "look": "seared salmon fillet, dark charred reddish-black spice crust on top, moist pink-orange flaky fish interior visible at the sides, fresh lemon wedge, sprinkle of chopped parsley",
+  "model": "gemini-flash-latest",
+  "name": "Blackened Salmon",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-11-29T22:17:06+00:00"
+ },
  "bd38b15afa09": {
   "avoid": [
    "meat",
@@ -33864,6 +34141,39 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-09-27T04:46:15+00:00"
+ },
+ "ca4bd3432aff": {
+  "avoid": [
+   "beef meatloaf",
+   "raw ground meat",
+   "burger patty",
+   "sandwich bread",
+   "mashed potatoes",
+   "peas",
+   "whole unsliced meatloaf loaf"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item thick slices of baked glazed meatloaf?",
+    "yes": true
+   },
+   {
+    "q": "Is the meat formed into a round burger patty?",
+    "yes": false
+   },
+   {
+    "q": "Is the meat raw or pink?",
+    "yes": false
+   }
+  ],
+  "dish": "turkey meatloaf",
+  "look": "thick slices of baked turkey meatloaf, moist light-brown ground poultry texture, glazed top with glossy dark red barbecue and ketchup sauce, flecks of fresh green parsley, savory browned crust",
+  "model": "gemini-flash-latest",
+  "name": "Turkey Meatloaf",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-11-29T22:17:06+00:00"
  },
  "ca64eebe31c9": {
   "avoid": [
@@ -37364,6 +37674,43 @@
   "vessel": "plate",
   "written_at": "2026-11-12T22:03:01+00:00"
  },
+ "ddb9d0c4f06c": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "creamy white soup",
+   "pureed smooth soup",
+   "rice",
+   "crusty bread loaf",
+   "pasta"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a chunky vegetable and bean stew in a bowl?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain any meat, chicken, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Is the soup completely smooth and pureed without visible beans or vegetable chunks?",
+    "yes": false
+   }
+  ],
+  "dish": "cannellini bean and pumpkin stew",
+  "look": "thick golden-orange vegetable stew, tender white cannellini beans, soft diced orange pumpkin chunks, sliced orange carrots, red bell pepper strips, rich savory broth, fresh green thyme sprigs on top",
+  "model": "gemini-flash-latest",
+  "name": "Cannellini & Pumpkin Stew",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-11-29T22:17:06+00:00"
+ },
  "de365e9377c3": {
   "avoid": [
    "meat",
@@ -39143,6 +39490,38 @@
   "vessel": "plate",
   "written_at": "2026-11-14T11:06:31+00:00"
  },
+ "ea74eddd2dc2": {
+  "avoid": [
+   "tortilla wrap",
+   "cold untoasted bread",
+   "burger bun",
+   "french fries",
+   "potato chips",
+   "raw ground turkey"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a pressed hot sandwich with visible grill marks cut in half?",
+    "yes": true
+   },
+   {
+    "q": "Is the sandwich served in a soft untoasted wrap or roll?",
+    "yes": false
+   },
+   {
+    "q": "Is the meat a ground beef patty?",
+    "yes": false
+   }
+  ],
+  "dish": "turkey avocado panini",
+  "look": "pressed toasted ciabatta sandwich, diagonal cut, golden-brown grill marks on the crust, layers of sliced roasted deli turkey, melted swiss cheese, green sliced avocado, dark red sun-dried tomatoes, fresh green arugula, creamy chipotle aioli drizzle",
+  "model": "gemini-flash-latest",
+  "name": "Turkey Panini w/Avocado",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-11-29T22:17:06+00:00"
+ },
  "ea9d407fd68d": {
   "avoid": [
    "meat",
@@ -39630,6 +40009,42 @@
   "revisions": 0,
   "vessel": "bowl",
   "written_at": "2026-09-26T20:16:28+00:00"
+ },
+ "ed73cbbd1ffe": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "dairy cheese",
+   "shredded melted cheese topping",
+   "loose pasta",
+   "bowl"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a layered baked pasta casserole square?",
+    "yes": true
+   },
+   {
+    "q": "Does the pasta appear as loose noodles tossed in sauce?",
+    "yes": false
+   },
+   {
+    "q": "Is there real animal meat or dairy cheese visible?",
+    "yes": false
+   }
+  ],
+  "dish": "vegan pastitsio",
+  "look": "square-cut baked pasta casserole slice, layered tubular bucatini pasta, savory spiced minced plant-based meat filling, golden-brown baked vegan bechamel topping, side of roasted zucchini, bell peppers, and red onion chunks with charred edges",
+  "model": "gemini-flash-latest",
+  "name": "Beyond \"Beef\" Pastitsio Plate",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-11-29T22:17:06+00:00"
  },
  "ee2aeee45b10": {
   "avoid": [
@@ -41501,6 +41916,42 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-10-24T08:20:42+00:00"
+ },
+ "f7b1a4183406": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "turkey",
+   "ham",
+   "bacon",
+   "french fries"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a pressed grilled sandwich?",
+    "yes": true
+   },
+   {
+    "q": "Is there sliced deli meat, chicken, or bacon inside?",
+    "yes": false
+   },
+   {
+    "q": "Is the bread a soft round burger bun or tortilla wrap?",
+    "yes": false
+   }
+  ],
+  "dish": "grilled eggplant and pesto panini",
+  "look": "toasted ciabatta panini cut in half, diagonal dark grill marks on the crust, layers of sliced grilled eggplant, roasted red bell peppers, melted provolone cheese, bright green basil pesto dripping along the cut",
+  "model": "gemini-flash-latest",
+  "name": "Grilled Eggplant Pesto Panini",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-11-29T22:20:37+00:00"
  },
  "f7b6d5499609": {
   "avoid": [
