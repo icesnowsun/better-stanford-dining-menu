@@ -112,6 +112,10 @@
    "en": "Sauteed Green Beans",
    "es": "Ejotes salteados"
   },
+  "05a022e73798": {
+   "en": "Aloo Bhaji Dosa",
+   "es": "Dosa de aloo bhaji"
+  },
   "05f91c62f0af": {
    "en": "Thai Basil Chicken",
    "es": "Pollo con albahaca tailandesa"
@@ -547,6 +551,10 @@
   "1992ccfb4123": {
    "en": "Pork Ranchero Burrito",
    "es": "Burrito ranchero de cerdo"
+  },
+  "199679f86b88": {
+   "en": "Enchilada Casserole",
+   "es": "Cazuela de enchiladas"
   },
   "19a6bcbf36d0": {
    "en": "Harissa Gigante Beans",
@@ -2536,6 +2544,10 @@
    "en": "Veggie Gyro Plate",
    "es": "Plato de gyro vegetal"
   },
+  "6b4381a77931": {
+   "en": "Torta de huevos a la Mexicana",
+   "es": "Torta de huevos a la mexicana"
+  },
   "6b4ced435bbc": {
    "en": "Mushroom Shawarma with Pita",
    "es": "Shawarma de champiñones con pita"
@@ -3407,6 +3419,10 @@
   "8f57498357f6": {
    "en": "Tom Ka Gai",
    "es": "Tom Ka Gai"
+  },
+  "8faa42339b28": {
+   "en": "Enchiladas de Pollo en Salsa Rojo",
+   "es": "Enchiladas de pollo en salsa roja"
   },
   "8fb04e81fcd6": {
    "en": "Mountain Farm GF Hamburger Bun",
@@ -4515,6 +4531,10 @@
   "b9afb2dc455e": {
    "en": "Roasted Root Vegetable Medley",
    "es": "Variedad de vegetales de raíz asados"
+  },
+  "b9dcfdeda796": {
+   "en": "Chicken Potstickers",
+   "es": "Potstickers de pollo"
   },
   "b9f9e6f892d4": {
    "en": "Beef Bolognese Lasagna",
@@ -6900,6 +6920,7 @@
   "chicken thigh": "contramuslo de pollo",
   "chicken thighs": "muslos de pollo",
   "chicken tinga": "tinga de pollo",
+  "chicken tinga sauce": "salsa de tinga de pollo",
   "chicken wings": "alitas de pollo",
   "chicken with garam masala": "pollo con garam masala",
   "chickpea flour": "harina de garbanzo",
@@ -7151,6 +7172,7 @@
   "datem": "datem",
   "dates": "dátiles",
   "de arbol chili pepper": "chile de árbol",
+  "dearbol chili pepper": "chile dearbol",
   "deep fried foccacia bread": "pan focaccia frito",
   "deep fried in canola oil": "frito en aceite de canola",
   "degerminated corn flour": "harina de maíz desgerminado",
@@ -7259,6 +7281,7 @@
   "eggs patty": "tortita de huevo",
   "elbow macaroni": "coditos de pasta",
   "emulsifier propylene glycol": "emulsionante propilenglicol",
+  "enchilada casserole filling": "relleno para cazuela de enchiladas",
   "enchilada sauce": "salsa para enchiladas",
   "english muffin": "muffin inglés",
   "enriched bleached flour": "harina refinada enriquecida",
@@ -7327,6 +7350,8 @@
   "finadene sauce": "salsa finadene",
   "fingerling potatoes": "papas fingerling",
   "finishing 1 cup sesame seeds 3 tbsp salt to taste": "para finalizar 1 taza de semillas de sésamo, 3 cucharadas de sal al gusto",
+  "fire roasted bell peppers": "pimientos asados al fuego",
+  "fire roasted tomato": "tomate asado al fuego",
   "fire roasted tomatoes": "tomates asados al fuego",
   "firm tofu": "tofu firme",
   "fish": "pescado",
@@ -8008,6 +8033,7 @@
   "partially hydrogenated soybean oil": "aceite de soja parcialmente hidrogenado",
   "pasilla": "pasilla",
   "pasilla chile": "chile pasilla",
+  "pasilla chile pepper": "chile pasilla",
   "pasilla chili": "chile pasilla",
   "pasilla chili pepper": "chile pasilla",
   "pasta": "pasta",
