@@ -731,6 +731,41 @@
   "vessel": "bowl",
   "written_at": "2026-10-07T12:50:41+00:00"
  },
+ "05a022e73798": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "thick pancake",
+   "naan bread",
+   "samosa"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food a thin crispy folded crepe stuffed with potato masala?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain meat or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Is the crepe a thick fluffy American pancake?",
+    "yes": false
+   }
+  ],
+  "dish": "Potato Dosa",
+  "look": "large crisp golden-brown folded crepe, stuffed with yellow spiced mashed potato masala filling, green peas, diced onions, turmeric-tinged filling visible at the edges",
+  "model": "gemini-3.6-flash",
+  "name": "Aloo Bhaji Dosa",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-01T06:09:05+00:00"
+ },
  "05f91c62f0af": {
   "avoid": [
    "tofu",
@@ -3484,6 +3519,40 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-09-29T00:31:05+00:00"
+ },
+ "199679f86b88": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "individual rolled enchiladas",
+   "tacos"
+  ],
+  "checks": [
+   {
+    "q": "Is the food a baked layered tortilla casserole square?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain pieces of meat or poultry?",
+    "yes": false
+   },
+   {
+    "q": "Is the dish served as distinct individual rolled enchiladas?",
+    "yes": false
+   }
+  ],
+  "dish": "Vegetarian Enchilada Casserole",
+  "look": "layered baked corn tortilla casserole square, melted bubbling monterey jack cheese top, rich red enchilada sauce, crumbled white cotija cheese garnish, visible layers of corn tortillas and vegetable filling",
+  "model": "gemini-3.6-flash",
+  "name": "Enchilada Casserole",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-01T06:09:05+00:00"
  },
  "19a6bcbf36d0": {
   "avoid": [
@@ -17559,6 +17628,42 @@
   "vessel": "plate",
   "written_at": "2026-09-27T07:48:48+00:00"
  },
+ "6b4381a77931": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "bacon",
+   "ham",
+   "sausage",
+   "fish",
+   "shrimp",
+   "tortilla wrap"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a sandwich on a crusty roll filled with scrambled eggs?",
+    "yes": true
+   },
+   {
+    "q": "Does the sandwich contain bacon, ham, or other meat?",
+    "yes": false
+   },
+   {
+    "q": "Is the dish served inside a tortilla wrap or taco shell?",
+    "yes": false
+   }
+  ],
+  "dish": "Huevos a la Mexicana Torta",
+  "look": "toasted crusty Mexican bolillo roll, sliced in half, filled with soft scrambled eggs cooked with diced onions and green bell peppers, melted cheese, spread of smooth dark refried beans, fresh cilantro leaves",
+  "model": "gemini-3.6-flash",
+  "name": "Torta de huevos a la Mexicana",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-01T06:09:05+00:00"
+ },
  "6b4ced435bbc": {
   "avoid": [
    "chicken",
@@ -23287,6 +23392,38 @@
   "revisions": 0,
   "vessel": "bowl",
   "written_at": "2026-11-17T00:18:35+00:00"
+ },
+ "8faa42339b28": {
+  "avoid": [
+   "tacos",
+   "burritos",
+   "tortilla chips",
+   "raw chicken",
+   "beef",
+   "pork"
+  ],
+  "checks": [
+   {
+    "q": "Are the main items sauce-covered rolled tortillas?",
+    "yes": true
+   },
+   {
+    "q": "Is the dish a folded flat taco or burrito?",
+    "yes": false
+   },
+   {
+    "q": "Is the salsa green instead of red?",
+    "yes": false
+   }
+  ],
+  "dish": "Chicken Enchiladas",
+  "look": "rolled corn tortillas stuffed with shredded chicken, smothered in rich red salsa roja, topped with melted cheddar and monterey jack cheese, sprinkled with crumbled queso fresco and finely shredded iceberg lettuce",
+  "model": "gemini-3.6-flash",
+  "name": "Enchiladas de Pollo en Salsa Rojo",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-01T06:09:05+00:00"
  },
  "8fb04e81fcd6": {
   "avoid": [
@@ -30335,7 +30472,7 @@
   ],
   "checks": [
    {
-    "q": "Is the dish a fresh salad made of lettuce, black beans, and vegetables?",
+    "q": "Is the dish a fresh green salad topped with black beans and corn?",
     "yes": true
    },
    {
@@ -30348,13 +30485,13 @@
    }
   ],
   "dish": "Southwestern chopped salad",
-  "look": "chopped crisp green romaine lettuce, whole black beans, golden sweet corn kernels, halved red cherry tomatoes, diced orange and red bell peppers, chopped fresh cilantro, lightly tossed in translucent herb vinaigrette",
-  "model": "gemini-flash-latest",
+  "look": "chopped crisp green romaine lettuce base, visible dark black beans, yellow sweet corn kernels, diced red and orange bell peppers, halved juicy cherry tomatoes, sprinkled fine cilantro, lightly dressed in clear translucent vinaigrette",
+  "model": "gemini-3.6-flash",
   "name": "Italian Southwestern Salad",
   "rev": 6,
-  "revisions": 0,
+  "revisions": 1,
   "vessel": "bowl",
-  "written_at": "2026-11-27T23:40:00+00:00"
+  "written_at": "2026-12-01T07:17:53+00:00"
  },
  "b675336aab22": {
   "avoid": [
@@ -30909,6 +31046,38 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-10-31T09:52:27+00:00"
+ },
+ "b9dcfdeda796": {
+  "avoid": [
+   "steamed bao buns",
+   "egg rolls",
+   "spring rolls",
+   "soup dumplings",
+   "noodle soup",
+   "raw meat"
+  ],
+  "checks": [
+   {
+    "q": "Are the main items crescent-shaped pleated dumplings?",
+    "yes": true
+   },
+   {
+    "q": "Are the dumplings deep-fried egg rolls or spring rolls?",
+    "yes": false
+   },
+   {
+    "q": "Is the food served in a soup broth?",
+    "yes": false
+   }
+  ],
+  "dish": "Chicken Potstickers",
+  "look": "crescent-shaped pan-fried dumplings, golden-brown crispy bottom crust, pale steamed pleated top, served with a shallow side of dark soy dipping sauce, sprinkled with minced green onions",
+  "model": "gemini-3.6-flash",
+  "name": "Chicken Potstickers",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-01T06:09:05+00:00"
  },
  "b9f9e6f892d4": {
   "avoid": [
