@@ -2188,6 +2188,10 @@
    "en": "Plant-Forward \"Beef\" Teriyaki",
    "es": "Teriyaki de \"carne\" vegetal"
   },
+  "59f85ecfd70f": {
+   "en": "Hawaiian Green Beans",
+   "es": "Ejotes hawaianos"
+  },
   "5a926099bc93": {
    "en": "Ras Malai",
    "es": "Ras malai"
@@ -3527,6 +3531,10 @@
   "93b9b5247084": {
    "en": "Meatball Sub Sandwich",
    "es": "Sub de albóndigas"
+  },
+  "93c596bb9b26": {
+   "en": "Masala Vegetables",
+   "es": "Vegetales masala"
   },
   "93d2e7846a94": {
    "en": "Tortilla Chips",
@@ -5764,6 +5772,10 @@
    "en": "Cajun Tofu",
    "es": "Tofu cajún"
   },
+  "ec87905b873b": {
+   "en": "Hawaiian Fried Rice",
+   "es": "Arroz frito hawaiano"
+  },
   "ec9c54c0c627": {
    "en": "Aji Amarillo Sweet Potatoes",
    "es": "Camotes con ají amarillo"
@@ -6636,6 +6648,7 @@
   "beef stock": "caldo de res",
   "beef strips.": "tiras de carne de res.",
   "beef stroganoff": "stroganoff de res",
+  "beef tri tip": "tri tip de res",
   "beef tri-tip": "tri-tip de res",
   "beef type flavor": "sabor tipo carne de res",
   "beef-style vegetable soup base": "base de sopa de vegetales estilo carne de res",

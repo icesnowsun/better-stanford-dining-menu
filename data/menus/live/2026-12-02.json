@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "scraped_at": "2026-11-30T21:53:58-08:00",
+ "scraped_at": "2026-12-02T05:09:41-08:00",
  "halls": {
   "arrillaga": {
    "Breakfast": [
@@ -4199,32 +4199,28 @@
    ],
    "Dinner": [
     {
-     "name": "Fried Fish Plate",
-     "recipe_id": "COV5114167",
+     "name": "Pulled Buffalo Chicken",
+     "recipe_id": "5749489",
      "description": "",
-     "ingredients": "Fried Fish (battered cod, achiote paste, white onions, cloves, garlic cloves, black peppercorns, orange juice, lime juice, canola/olive oil blend, shredded cabbage, salt, fried in canola oil), Latin Coleslaw (cabbage, corn, lime juice, olive oil, kosher salt, cilantro, green onion), Arroz Rojo (rice, canola/olive oil blend, tomatoes, onions, garlic, salt), Corn Tortillas",
-     "allergens": [
-      "FISH",
-      "SOY",
-      "WHEAT",
-      "TRACEALLERGENS"
-     ],
+     "ingredients": "chicken, Frank's hot sauce, salt, and pepper",
+     "allergens": [],
      "trace_allergens": [],
-     "tags": [],
+     "tags": [
+      "gluten-free"
+     ],
      "order": 0
     },
     {
-     "name": "Honey Grilled Tofu",
-     "recipe_id": "6380214",
+     "name": "Buffalo Cauliflower",
+     "recipe_id": "3609664",
      "description": "",
-     "ingredients": "tofu, parsley, canola/olive oil blend, lemon juice, honey, salt, black pepper",
+     "ingredients": "cauliflower, Frank's hot sauce, smoked paprika, garlic, powder, onion powder, all-purpose flour, oat milk, butter substitute, maple syrup, salt, and pepper",
      "allergens": [
-      "SOY"
+      "WHEAT"
      ],
      "trace_allergens": [],
      "tags": [
-      "vegetarian",
-      "kosher"
+      "vegan"
      ],
      "order": 1
     },
@@ -4242,43 +4238,41 @@
      "order": 2
     },
     {
-     "name": "Fire Roasted Corn & Chayote Squash",
-     "recipe_id": "CornChaySqua1",
+     "name": "Hoagie Roll",
+     "recipe_id": "HoagieRoll1",
      "description": "",
-     "ingredients": "corn, chayote squash, olive/canola oil blend, salt, pepper",
-     "allergens": [],
+     "ingredients": "",
+     "allergens": [
+      "WHEAT"
+     ],
      "trace_allergens": [],
      "tags": [
-      "gluten-free",
       "vegan"
      ],
      "order": 3
     },
     {
-     "name": "Frijoles Pintos",
-     "recipe_id": "3621719",
+     "name": "Garlic French Fries",
+     "recipe_id": "5365700",
      "description": "",
-     "ingredients": "pinto beans, onions, garlic, salt",
+     "ingredients": "potatoes, garlic, parsley, salt, pepper, fried in canola oil",
      "allergens": [],
-     "trace_allergens": [],
+     "trace_allergens": [
+      "COCONUT",
+      "EGG",
+      "FISH",
+      "MILK",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "SOY",
+      "TREENUTS",
+      "WHEAT"
+     ],
      "tags": [
-      "gluten-free",
       "vegan"
      ],
      "order": 4
-    },
-    {
-     "name": "Spanish Rice",
-     "recipe_id": "5298653",
-     "description": "",
-     "ingredients": "white rice, vegetable soup base (contains mushrooms, celery), onions, bell peppers, garlic, jalapeno peppers, canola/olive oil blend, tomato juice, salt, coriander, cumin, pepper, cilantro",
-     "allergens": [],
-     "trace_allergens": [],
-     "tags": [
-      "gluten-free",
-      "vegan"
-     ],
-     "order": 5
     },
     {
      "name": "White Corn Tortilla",
@@ -4291,7 +4285,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 6
+     "order": 5
     },
     {
      "name": "Soup of the Day",
@@ -4301,7 +4295,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 7
+     "order": 6
     },
     {
      "name": "Assorted Dinner Rolls",
@@ -4320,7 +4314,7 @@
      "tags": [
       "vegetarian"
      ],
-     "order": 8
+     "order": 7
     },
     {
      "name": "Composed Salad",
@@ -4330,7 +4324,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 9
+     "order": 8
     },
     {
      "name": "Performance Bar",
@@ -4340,7 +4334,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 10
+     "order": 9
     },
     {
      "name": "Craveable Grains",
@@ -4353,7 +4347,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 11
+     "order": 10
     },
     {
      "name": "Flavor Forward Legumes",
@@ -4366,7 +4360,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 12
+     "order": 11
     },
     {
      "name": "Marinara Sauce",
@@ -4381,7 +4375,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 13
+     "order": 12
     },
     {
      "name": "Pasta",
@@ -4397,7 +4391,7 @@
      "tags": [
       "vegan"
      ],
-     "order": 14
+     "order": 13
     }
    ]
   },
