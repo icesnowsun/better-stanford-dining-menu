@@ -798,6 +798,16 @@
   "placeholder": false,
   "priority": 1,
   "prompt": "Aloo Bhaji Dosa, made with potatoes, onion, green peas, turmeric, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "rejected": {
+   "at": "2026-12-02T13:59:55+00:00",
+   "brief_rev": 6,
+   "failed": [
+    "Is the main food a thin crispy folded crepe stuffed with potato masala?"
+   ],
+   "pictures": 2,
+   "seen": "A folded yellow crepe stuffed with green peas and yellow filling, served on a plate with extra peas and red onion slices, accompanied by bowls of peas and yellow sauce.",
+   "tries": 1
+  },
   "station_only": false,
   "tags": [
    "gluten-free",
@@ -4906,20 +4916,30 @@
   "tags": []
  },
  "1e3d2766d95d": {
+  "brief_rev": 6,
   "category": "poultry",
   "first_seen": "2026-12-05",
+  "generated_at": "2026-12-02T14:18:08+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "1e3d2766d95d.webp",
   "ingredients": "chicken, romaine lettuce, tomato, spinach tortilla, caesar dressing (vegetable oil (soybean, and/or canola), vinegar, romano cheese (milk, cheese cultures, salt, vegetarian enzymes), maltodextrin, sugar, salt, egg, garlic, celery, lemon juice, anchovies, whey, spice, xanthan gum, molasses, corn starch, food starch, mustard flour, onions, cream, buttermilk, polysorbate 60, autolyzed yeast extract, dextrose, caramel color, chili pepper, tamarind, natural flavor)",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-02T14:18:08+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A green wrap cut in half, filled with white meat, green leafy vegetables, and red tomato pieces."
+  },
   "last_seen": "2026-12-05",
   "min_order": 0,
+  "model": "sdxl",
   "name": "Chicken Caesar Wrap",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Chicken Caesar Wrap, tender cooked chicken, succulent poultry texture, made with chicken, romaine lettuce, tomato, spinach tortilla, caesar dressing, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 507332181,
   "station_only": false,
   "tags": []
  },
@@ -15550,20 +15570,30 @@
   ]
  },
  "59f85ecfd70f": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2026-12-08",
+  "generated_at": "2026-12-02T14:41:12+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "59f85ecfd70f.webp",
   "ingredients": "green beans, fried shallots, bell peppers, tamari, onions, canola/olive oil blend, garlic, salt",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-02T14:41:12+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A plate of green beans mixed with red pepper pieces and thin, yellowish strips."
+  },
   "last_seen": "2026-12-08",
   "min_order": 5,
+  "model": "sdxl",
   "name": "Hawaiian Green Beans",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Hawaiian Green Beans, made with green beans, fried shallots, bell peppers, tamari, onions, garlic, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1509449423,
   "station_only": false,
   "tags": [
    "vegan"
@@ -24316,20 +24346,30 @@
   "tags": []
  },
  "8faa42339b28": {
+  "brief_rev": 6,
   "category": "poultry",
   "first_seen": "2026-12-06",
+  "generated_at": "2026-12-02T13:48:59+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "8faa42339b28.webp",
   "ingredients": "corn tortilla, chicken, lettuce, chicken tinga sauce (chipotle pepper, bell peppers, pasilla chili, onions, tomatoes, garlic), canola oil, salsa roja (tomatoes, jalapeno, garlic, cilantro, lime juice, onions, dearbol chili pepper, sugar, puya chili pepper, kosher salt), cheddar cheese, monterey jack cheese, queso fresco, black pepper",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-02T13:48:59+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "Two rolled tortillas drizzled with white sauce and topped with white crumbles, served on a bed of lettuce with a side of red salsa."
+  },
   "last_seen": "2026-12-06",
   "min_order": 0,
+  "model": "sdxl",
   "name": "Enchiladas de Pollo en Salsa Rojo",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Enchiladas de Pollo en Salsa Rojo, tender cooked chicken, succulent poultry texture, made with corn tortilla, chicken, lettuce, chicken tinga sauce, salsa roja, cheddar cheese, monterey jack cheese, queso fresco, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 2410299955,
   "station_only": false,
   "tags": [
    "gluten-free"
@@ -25075,20 +25115,30 @@
   "tags": []
  },
  "93c596bb9b26": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2026-12-07",
+  "generated_at": "2026-12-02T14:14:34+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "93c596bb9b26.webp",
   "ingredients": "seasonal vegetables, onions, garlic, ginger, tomatoes, tomato paste, garam masala, ground cumin, ground coriander, turmeric, paprika, cayenne pepper, vegetable soup base, coconut milk, lemon juice, cilantro, salt, black pepper, olive oil",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-02T14:14:34+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A bowl of yellow vegetable curry topped with peas, diced carrots, and fresh herbs."
+  },
   "last_seen": "2026-12-08",
   "min_order": 10,
+  "model": "sdxl",
   "name": "Masala Vegetables",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, clear water, clear broth, watery soup, plain boiled vegetables, dry un-sauced vegetables, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Masala Vegetables, thoroughly simmered in rich thick golden-yellow turmeric curry gravy coating all vegetables and ingredients, made with seasonal vegetables, onions, garlic, ginger, tomatoes, tomato paste, garam masala, ground cumin, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 2479199931,
   "station_only": false,
   "tags": [
    "gluten-free",
@@ -41212,20 +41262,30 @@
   ]
  },
  "ec87905b873b": {
+  "brief_rev": 6,
   "category": "vegetarian",
   "first_seen": "2026-12-08",
+  "generated_at": "2026-12-02T14:10:01+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "ec87905b873b.webp",
   "ingredients": "brown rice, green peas, carrots, celery, pineapple, eggs, tamari, canola/olive oil blend, green onions, garlic, ginger, jalapeno chili, salt, pepper",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-02T14:10:00+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A bowl of fried rice with green peas, pieces of egg, and chunks of orange fruit."
+  },
   "last_seen": "2026-12-08",
   "min_order": 6,
+  "model": "sdxl",
   "name": "Hawaiian Fried Rice",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, raw rice, uncooked rice, dry rice grains, raw grains, sack of rice, paddy, field, raw rice, uncooked rice, dry rice grains, dry grains, uncooked, sack of rice, burlap sack, grain field, paddy, bulk rice, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Hawaiian Fried Rice, steamed fluffy cooked rice grains, glistening and tender, served warm in a ceramic bowl, made with brown rice, green peas, carrots, celery, pineapple, eggs, tamari, green onions, vegetarian, no meat, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3968307291,
   "station_only": false,
   "tags": [
    "vegetarian"
