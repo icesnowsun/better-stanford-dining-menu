@@ -799,14 +799,14 @@
   "priority": 1,
   "prompt": "Aloo Bhaji Dosa, made with potatoes, onion, green peas, turmeric, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "rejected": {
-   "at": "2026-12-02T13:59:55+00:00",
+   "at": "2026-12-03T19:48:40+00:00",
    "brief_rev": 6,
    "failed": [
     "Is the main food a thin crispy folded crepe stuffed with potato masala?"
    ],
-   "pictures": 2,
-   "seen": "A folded yellow crepe stuffed with green peas and yellow filling, served on a plate with extra peas and red onion slices, accompanied by bowls of peas and yellow sauce.",
-   "tries": 1
+   "pictures": 4,
+   "seen": "Two yellow rolled crepes filled with a yellow mash and green peas, served with fresh cilantro and a green dipping sauce.",
+   "tries": 2
   },
   "station_only": false,
   "tags": [
@@ -11083,20 +11083,30 @@
   ]
  },
  "3eef94b16eb0": {
+  "brief_rev": 6,
   "category": "poultry",
   "first_seen": "2026-12-09",
+  "generated_at": "2026-12-03T18:04:01+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "3eef94b16eb0.webp",
   "ingredients": "buttermilk fried chicken (chicken, buttermilk marinade [buttermilk, cajun seasoning, sugar, cayenne pepper, salt, pepper]), canola oil, flour, unsalted butter, hot sauce, morita chili pepper, apple cider vinegar, tabasco sauce, cayenne pepper, garlic powder, paprika, honey, sugar, salt, pepper",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-03T18:04:01+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A plate of crispy, golden-brown fried chicken wings."
+  },
   "last_seen": "2026-12-09",
   "min_order": 7,
+  "model": "sdxl",
   "name": "Nashville Hot Wings",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Nashville Hot Wings, tender cooked chicken, succulent poultry texture, made with buttermilk fried chicken, unsalted butter, hot sauce, morita chili pepper, tabasco sauce, cayenne pepper, paprika, honey, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1055888561,
   "station_only": false,
   "tags": []
  },
@@ -16175,20 +16185,30 @@
   ]
  },
  "5e926e57f438": {
+  "brief_rev": 6,
   "category": "beef",
   "first_seen": "2026-12-04",
+  "generated_at": "2026-12-03T18:04:44+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "5e926e57f438.webp",
   "ingredients": "beef, green beans, Thai basil, canola/olive oil blend, garlic, tamari sauce, mushroom seasoning, rice vinegar, birds eye chili",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-03T18:04:44+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A plate of green beans stir-fried with dark pieces of meat and small red chili slices."
+  },
   "last_seen": "2026-12-04",
   "min_order": 0,
+  "model": "sdxl",
   "name": "Thai Basil Beef",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, lamb, mutton, chicken, chicken breast, turkey, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Thai Basil Beef, tender cooked beef, succulent meat texture, rich caramelized sear, made with beef, green beans, Thai basil, garlic, tamari sauce, mushroom seasoning, birds eye chili, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1586654807,
   "station_only": false,
   "tags": [
    "gluten-free"
@@ -28192,20 +28212,30 @@
   ]
  },
  "a348569e45f6": {
+  "brief_rev": 6,
   "category": "vegetarian",
   "first_seen": "2026-12-06",
+  "generated_at": "2026-12-03T18:33:20+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "a348569e45f6.webp",
   "ingredients": "eggs, heavy whipping cream, carrageenan, milk, cream cheese, xanthan gum, carob bean gum, guar gum, nutmeg, spinach, gruyere cheese, onion, pie dough (bread flour [bleached wheat flour, azodicarbonamide]), shortening (palm oil, soybean oil, vegetable mono/diglycerides, soy lecithin), salt, black pepper",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-03T18:33:20+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A slice of spinach quiche with a golden pastry crust on a white plate."
+  },
   "last_seen": "2026-12-06",
   "min_order": 0,
+  "model": "sdxl",
   "name": "Spinach Quiche",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
   "prompt": "Spinach Quiche, made with eggs, heavy whipping cream, carrageenan, milk, cream cheese, carob bean gum, nutmeg, spinach, vegetarian, no meat, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 2739426974,
   "station_only": false,
   "tags": [
    "vegetarian"
@@ -40904,20 +40934,30 @@
   ]
  },
  "e8ebaea609d0": {
+  "brief_rev": 6,
   "category": "poultry",
   "first_seen": "2026-12-07",
+  "generated_at": "2026-12-03T18:15:40+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "e8ebaea609d0.webp",
   "ingredients": "chicken tinga (chicken, adobo marinade [canola oil, chili powder, ancho chili powder, onion, garlic, allspice, clove, cuminseed, oregano, salt]), telera roll, provolone cheese, lettuce, butter, garlic, red roasted chipotle salsa (tomato, canola/olive oil blend, chipotle peppers in adobo sauce, garlic, salt), black beans (beans, salt, canola/olive oil blend)",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-03T18:15:40+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A sandwich on a bun filled with shredded orange-colored meat, black beans, avocado, and lettuce."
+  },
   "last_seen": "2026-12-07",
   "min_order": 0,
+  "model": "sdxl",
   "name": "Chicken Tinga Torta",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Chicken Tinga Torta, tender cooked chicken, succulent poultry texture, made with chicken tinga, telera roll, provolone cheese, lettuce, butter, garlic, red roasted chipotle salsa, black beans, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3907767701,
   "station_only": false,
   "tags": []
  },
@@ -45096,30 +45136,30 @@
   "tags": []
  },
  "ff086d5c5974": {
+  "brief_rev": 6,
   "category": "vegetarian",
   "first_seen": "2026-12-04",
+  "generated_at": "2026-12-03T18:27:55+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "ff086d5c5974.webp",
   "ingredients": "hong kong noodles, cabbage, green onions, tamari, sesame oil, salt, sugar, sesame seeds",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-03T18:27:55+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A plate of noodles topped with two fried eggs, green vegetables, and sesame seeds."
+  },
   "last_seen": "2026-12-04",
   "min_order": 4,
+  "model": "sdxl",
   "name": "Hong Kong Noodles",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Hong Kong Noodles, made with hong kong noodles, cabbage, green onions, tamari, sesame seeds, vegetarian, no meat, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
-  "rejected": {
-   "at": "2026-11-28T23:44:30+00:00",
-   "brief_rev": 6,
-   "failed": [
-    "Is the dish pan-fried noodles?"
-   ],
-   "pictures": 2,
-   "seen": "A pile of thin noodles mixed with green herbs and topped with two sunny-side-up eggs.",
-   "tries": 1
-  },
+  "prompt_rev": 9,
+  "seed": 4278742364,
   "station_only": false,
   "tags": [
    "vegetarian"
