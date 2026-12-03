@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-12-02T05:11:33-08:00",
+ "computed_at": "2026-12-03T09:23:54-08:00",
  "days_analyzed": 67,
  "halls": {
   "arrillaga": {
@@ -8,7 +8,7 @@
     "stations": {
      "Assorted Allergy-Friendly Items": 1.0,
      "Chef's Choice Overnight Oats": 1.0,
-     "Gluten-Free Waffles": 0.866,
+     "Gluten-Free Waffles": 0.881,
      "Hard Boiled Eggs": 1.0,
      "Scrambled Eggs": 1.0,
      "Seasonal Fruit": 1.0,
@@ -28,7 +28,7 @@
      "Grilled Vegan/Vegetarian": 1.0,
      "Handmade Pizza": 0.015,
      "Panini Station": 0.836,
-     "Pasta Alfredo": 0.522,
+     "Pasta Alfredo": 0.537,
      "Pasta Marinara": 0.821,
      "Penne Pasta (Gluten-Free)": 1.0,
      "Performance Bar": 1.0,
@@ -47,9 +47,9 @@
      "Flavor Forward Legumes": 1.0,
      "Grilled Chicken": 1.0,
      "Grilled Vegan/Vegetarian": 1.0,
-     "Handmade Pizza": 0.701,
+     "Handmade Pizza": 0.716,
      "Panini Station": 1.0,
-     "Pasta Alfredo": 0.612,
+     "Pasta Alfredo": 0.627,
      "Pasta Marinara": 0.761,
      "Penne Pasta (Gluten-Free)": 1.0,
      "Performance Bar": 1.0,
@@ -91,7 +91,7 @@
      "Chef's Choice Overnight Oats": 1.0,
      "Gluten-Free Waffles": 1.0,
      "Hard Boiled Eggs": 1.0,
-     "Scrambled Eggs": 0.726,
+     "Scrambled Eggs": 0.71,
      "Seasonal Fruit": 1.0,
      "Steel Cut Oatmeal": 1.0,
      "Waffles": 1.0
@@ -126,7 +126,7 @@
      "Flavor Forward Legumes": 0.984,
      "Grilled Chicken": 0.984,
      "Grilled Vegan/Vegetarian": 0.758,
-     "Handmade Pizza": 0.661,
+     "Handmade Pizza": 0.677,
      "Panini Station": 0.855,
      "Pasta Marinara": 0.71,
      "Penne Pasta (Gluten-Free)": 0.984,
@@ -153,27 +153,27 @@
     }
    },
    "Dinner": {
-    "services_observed": 49,
+    "services_observed": 50,
     "stations": {
-     "Composed Salad": 0.653,
+     "Composed Salad": 0.66,
      "Grilled Chicken": 1.0,
-     "Panini Station": 0.429,
-     "Pasta Marinara": 0.633,
+     "Panini Station": 0.42,
+     "Pasta Marinara": 0.64,
      "Penne Pasta (Gluten-Free)": 1.0,
      "Performance Bar": 1.0,
-     "Scrambled Eggs": 0.041,
-     "Seasonal Vegetable Board": 0.959
+     "Scrambled Eggs": 0.04,
+     "Seasonal Vegetable Board": 0.96
     }
    },
    "Lunch": {
-    "services_observed": 50,
+    "services_observed": 51,
     "stations": {
-     "Composed Salad": 0.14,
+     "Composed Salad": 0.157,
      "Grilled Chicken": 0.98,
      "Panini Station": 0.98,
-     "Pasta Marinara": 0.56,
+     "Pasta Marinara": 0.569,
      "Penne Pasta (Gluten-Free)": 0.98,
-     "Performance Bar": 0.88,
+     "Performance Bar": 0.882,
      "Seasonal Vegetable Board": 0.98
     }
    }
@@ -195,27 +195,27 @@
    "Dinner": {
     "services_observed": 67,
     "stations": {
-     "Assorted Dinner Rolls": 0.761,
+     "Assorted Dinner Rolls": 0.731,
      "Composed Salad": 0.866,
      "Craveable Grains": 1.0,
      "Flavor Forward Legumes": 1.0,
-     "Panini Station": 0.269,
+     "Panini Station": 0.284,
      "Pasta Marinara": 0.761,
      "Penne Pasta (Gluten-Free)": 1.0,
      "Performance Bar": 1.0,
      "Seasonal Steamed Vegetables": 1.343,
      "Seasonal Vegetable Board": 0.955,
-     "Soup of the Day": 0.716
+     "Soup of the Day": 0.731
     }
    },
    "Lunch": {
     "services_observed": 67,
     "stations": {
-     "Composed Salad": 0.806,
+     "Composed Salad": 0.821,
      "Craveable Grains": 1.0,
      "Flavor Forward Legumes": 1.0,
-     "Panini Station": 0.687,
-     "Pasta Marinara": 0.612,
+     "Panini Station": 0.701,
+     "Pasta Marinara": 0.597,
      "Penne Pasta (Gluten-Free)": 1.0,
      "Performance Bar": 1.0,
      "Scrambled Eggs": 0.209,
@@ -234,7 +234,7 @@
      "Chef's Choice Overnight Oats": 1.0,
      "Gluten-Free Waffles": 1.0,
      "Hard Boiled Eggs": 0.746,
-     "Scrambled Eggs": 0.612,
+     "Scrambled Eggs": 0.627,
      "Seasonal Fruit": 1.0,
      "Steel Cut Oatmeal": 1.0,
      "Waffles": 1.0
@@ -243,27 +243,27 @@
    "Dinner": {
     "services_observed": 60,
     "stations": {
-     "Assorted Dinner Rolls": 0.783,
+     "Assorted Dinner Rolls": 0.8,
      "Composed Salad": 0.933,
      "Craveable Grains": 1.0,
      "Flavor Forward Legumes": 1.0,
      "Performance Bar": 1.0,
      "Seasonal Steamed Vegetables": 0.883,
      "Seasonal Vegetable Board": 0.667,
-     "Soup of the Day": 0.833
+     "Soup of the Day": 0.85
     }
    },
    "Lunch": {
     "services_observed": 60,
     "stations": {
      "Assorted Dinner Rolls": 0.017,
-     "Composed Salad": 0.75,
+     "Composed Salad": 0.767,
      "Craveable Grains": 1.0,
      "Flavor Forward Legumes": 1.0,
      "Performance Bar": 1.0,
      "Seasonal Steamed Vegetables": 0.833,
      "Seasonal Vegetable Board": 0.733,
-     "Soup of the Day": 0.683,
+     "Soup of the Day": 0.7,
      "Waffles": 0.017
     }
    }
@@ -285,7 +285,7 @@
      "Craveable Grains": 0.169,
      "Flavor Forward Legumes": 0.246,
      "Pasta Marinara": 0.831,
-     "Penne Pasta (Gluten-Free)": 0.154,
+     "Penne Pasta (Gluten-Free)": 0.169,
      "Performance Bar": 0.6,
      "Seasonal Steamed Vegetables": 1.0,
      "Seasonal Vegetable Board": 0.985,
@@ -332,7 +332,7 @@
      "Grilled Chicken": 1.0,
      "Grilled Vegan/Vegetarian": 1.0,
      "Panini Station": 0.836,
-     "Pasta Alfredo": 0.537,
+     "Pasta Alfredo": 0.552,
      "Pasta Marinara": 0.94,
      "Penne Pasta (Gluten-Free)": 1.0,
      "Performance Bar": 1.0,
@@ -344,15 +344,15 @@
    "Lunch": {
     "services_observed": 67,
     "stations": {
-     "Assorted Dinner Rolls": 0.03,
+     "Assorted Dinner Rolls": 0.015,
      "Composed Salad": 0.881,
      "Craveable Grains": 1.0,
      "Flavor Forward Legumes": 1.0,
      "Grilled Chicken": 1.0,
      "Grilled Vegan/Vegetarian": 1.0,
-     "Handmade Pizza": 0.672,
+     "Handmade Pizza": 0.687,
      "Panini Station": 1.0,
-     "Pasta Alfredo": 0.612,
+     "Pasta Alfredo": 0.627,
      "Pasta Marinara": 0.851,
      "Penne Pasta (Gluten-Free)": 1.0,
      "Performance Bar": 1.0,

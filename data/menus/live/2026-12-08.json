@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "scraped_at": "2026-12-02T05:09:41-08:00",
+ "scraped_at": "2026-12-03T09:21:58-08:00",
  "halls": {
   "arrillaga": {
    "Breakfast": [
@@ -1123,18 +1123,14 @@
    ],
    "Lunch": [
     {
-     "name": "Vietnamese Lemongrass Beef",
-     "recipe_id": "VietLemonBeef1",
+     "name": "Lemongrass Pork",
+     "recipe_id": "4896167",
      "description": "",
-     "ingredients": "[HALAL] beef, onions, bell peppers, lemongrass, garlic, ginger, tamari (soy), lime juice, sugar, fish sauce, olive/canola oil blend, salt, black pepper",
+     "ingredients": "CPK> lemongrass pork (pork, lemongrass ginger marinade (tamari, garlic, shallots, sugar, canola/olive oil blend, ginger, thai green chili, green onions, kaffir lime leaves, lemongrass), pickled daikon and carrots (carrots, daikon, sugar, salt, white wine vinegar), cucumbers, lettuce, salt",
      "allergens": [
-      "FISH",
-      "SOY",
-      "TRACEALLERGENS"
+      "SOY"
      ],
-     "trace_allergens": [
-      "SHELLFISH"
-     ],
+     "trace_allergens": [],
      "tags": [
       "gluten-free"
      ],
@@ -1165,22 +1161,6 @@
      "order": 1
     },
     {
-     "name": "Sesame-Roasted Bok Choy",
-     "recipe_id": "SesameBokChoy1",
-     "description": "",
-     "ingredients": "bok choy, garlic, toasted sesame seeds, tamari (soy), toasted sesame oil, ginger, olive/canola oil blend, salt, black pepper",
-     "allergens": [
-      "SESAME",
-      "SOY"
-     ],
-     "trace_allergens": [],
-     "tags": [
-      "gluten-free",
-      "vegan"
-     ],
-     "order": 2
-    },
-    {
      "name": "Seasonal Steamed Vegetables",
      "recipe_id": "5561366",
      "description": "",
@@ -1191,7 +1171,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 3
+     "order": 2
     },
     {
      "name": "Seasonal Vegetable Board",
@@ -1204,7 +1184,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 4
+     "order": 3
     },
     {
      "name": "Pickled Daikon & Carrot",
@@ -1217,7 +1197,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 5
+     "order": 4
     },
     {
      "name": "Steamed Jasmine Rice",
@@ -1230,7 +1210,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 6
+     "order": 5
     },
     {
      "name": "Seasoned Rice Noodles with Veggies",
@@ -1243,74 +1223,75 @@
       "gluten-free",
       "vegan"
      ],
+     "order": 6
+    },
+    {
+     "name": "Pollo Asado Grilled Chicken",
+     "recipe_id": "4287417",
+     "description": "",
+     "ingredients": "chicken, ancho chili, guajillo chili, garlic, onions, canola/olive oil blend, vinegar, cuminseed, marjoram leaf, oregano, salt, pepper",
+     "allergens": [],
+     "trace_allergens": [
+      "COCONUT",
+      "EGG",
+      "FISH",
+      "MILK",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "SOY",
+      "TREENUTS",
+      "WHEAT"
+     ],
+     "tags": [],
      "order": 7
     },
     {
-     "name": "Burger Bar",
-     "recipe_id": "5964436",
+     "name": "Refried Beans",
+     "recipe_id": "4835563",
      "description": "",
-     "ingredients": "",
+     "ingredients": "pinto beans, onions, garlic, canola oil, extra virgin olive oil, cumin, coriander, cilantro, salt",
      "allergens": [],
      "trace_allergens": [],
-     "tags": [],
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ],
      "order": 8
     },
     {
-     "name": "Grilled Chicken",
-     "recipe_id": "520454-02",
+     "name": "Spanish Rice",
+     "recipe_id": "5298653",
      "description": "",
-     "ingredients": "[HALAL] chicken, canola/olive oil blend, salt, pepper",
+     "ingredients": "white rice, vegetable soup base (contains mushrooms, celery), onions, bell peppers, garlic, jalapeno peppers, canola/olive oil blend, tomato juice, salt, coriander, cumin, pepper, cilantro",
      "allergens": [],
-     "trace_allergens": [
-      "COCONUT",
-      "EGG",
-      "FISH",
-      "MILK",
-      "PEANUTS",
-      "SESAME",
-      "SHELLFISH",
-      "SOY",
-      "TREENUTS",
-      "WHEAT"
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free",
+      "vegan"
      ],
-     "tags": [],
      "order": 9
     },
     {
-     "name": "Grilled Vegan/Vegetarian",
-     "recipe_id": "13468741",
+     "name": "Tomato Soup with Grilled Cheese",
+     "recipe_id": "5218597-1",
      "description": "",
-     "ingredients": "chef's choice grilled vegan OR vegetarian option",
-     "allergens": [],
-     "trace_allergens": [
-      "COCONUT",
-      "EGG",
-      "FISH",
-      "MILK",
-      "PEANUTS",
-      "SESAME",
-      "SHELLFISH",
-      "SOY",
-      "TREENUTS",
-      "WHEAT"
-     ],
-     "tags": [],
-     "order": 10
-    },
-    {
-     "name": "Handmade Pizza",
-     "recipe_id": "afdcpizza2",
-     "description": "",
-     "ingredients": "wheat flour, yeast, sugar, olive oil, mozzarella cheese (milk), marinara sauce",
+     "ingredients": "texas toast, tomato soup, american cheese, cheddar cheese, unsalted butter, onions, canola/olive oil blend",
      "allergens": [
       "MILK",
+      "SOY",
       "WHEAT"
      ],
-     "trace_allergens": [],
+     "trace_allergens": [
+      "EGG",
+      "PEANUTS",
+      "SESAME",
+      "TREENUTS"
+     ],
      "tags": [
       "vegetarian"
      ],
-     "order": 11
+     "order": 10
     },
     {
      "name": "Panini Station",
@@ -1328,7 +1309,7 @@
       "TREENUTS"
      ],
      "tags": [],
-     "order": 12
+     "order": 11
     },
     {
      "name": "Soup of the Day",
@@ -1338,7 +1319,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 13
+     "order": 12
     },
     {
      "name": "Composed Salad",
@@ -1348,7 +1329,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 14
+     "order": 13
     },
     {
      "name": "Performance Bar",
@@ -1358,7 +1339,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 15
+     "order": 14
     },
     {
      "name": "Craveable Grains",
@@ -1371,7 +1352,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 16
+     "order": 15
     },
     {
      "name": "Flavor Forward Legumes",
@@ -1384,7 +1365,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 17
+     "order": 16
     },
     {
      "name": "Pasta Marinara",
@@ -1401,7 +1382,7 @@
      "tags": [
       "vegan"
      ],
-     "order": 18
+     "order": 17
     },
     {
      "name": "Pasta Pesto",
@@ -1419,7 +1400,7 @@
      "tags": [
       "vegetarian"
      ],
-     "order": 19
+     "order": 18
     },
     {
      "name": "Penne Pasta (Gluten-Free)",
@@ -1432,7 +1413,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 20
+     "order": 19
     }
    ],
    "Dinner": [
@@ -1466,19 +1447,6 @@
      "order": 1
     },
     {
-     "name": "Seasonal Steamed Vegetables",
-     "recipe_id": "5561366",
-     "description": "",
-     "ingredients": "seasonal vegetables, salt",
-     "allergens": [],
-     "trace_allergens": [],
-     "tags": [
-      "gluten-free",
-      "vegan"
-     ],
-     "order": 2
-    },
-    {
      "name": "Seasonal Vegetable Board",
      "recipe_id": "4503514",
      "description": "",
@@ -1489,35 +1457,20 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 3
+     "order": 2
     },
     {
-     "name": "Garlic Green Peas",
-     "recipe_id": "6209391",
+     "name": "Masala Spiced Vegetable",
+     "recipe_id": "5326297",
      "description": "",
-     "ingredients": "green peas, canola/olive oil blend, garlic, salt, pepper",
+     "ingredients": "squash, cauliflower, zucchini, masala garam spice (cumin, black pepper, coriander, bay leaves, fenugreek leaves, dry ginger, cassia, cardamom, clove, cardamom seeds, mace, black cumin, black mustard, kachri), turmeric, canola/olive oil blend, chili powder, garlic powder, cumin",
      "allergens": [],
      "trace_allergens": [],
      "tags": [
       "gluten-free",
       "vegan"
      ],
-     "order": 4
-    },
-    {
-     "name": "Roasted Beets with Honey Herb Yogurt",
-     "recipe_id": "BeetsHoneyYogurt1",
-     "description": "",
-     "ingredients": "red beets, Greek yogurt (milk), lemon juice, garlic, dill, parsley, honey, olive/canola oil blend, salt, black pepper",
-     "allergens": [
-      "MILK"
-     ],
-     "trace_allergens": [],
-     "tags": [
-      "gluten-free",
-      "vegetarian"
-     ],
-     "order": 5
+     "order": 3
     },
     {
      "name": "Basmati Rice",
@@ -1530,7 +1483,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 6
+     "order": 4
     },
     {
      "name": "Warm Garlic Naan",
@@ -1554,7 +1507,7 @@
      "tags": [
       "vegetarian"
      ],
-     "order": 7
+     "order": 5
     },
     {
      "name": "Chickpea Masala",
@@ -1567,71 +1520,57 @@
       "gluten-free",
       "vegan"
      ],
+     "order": 6
+    },
+    {
+     "name": "Grilled Tri Tip",
+     "recipe_id": "4769744",
+     "description": "",
+     "ingredients": "beef, canola/olive oil blend, salt, pepper",
+     "allergens": [],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free"
+     ],
+     "order": 7
+    },
+    {
+     "name": "Seasonal Steamed Vegetables",
+     "recipe_id": "5561366",
+     "description": "",
+     "ingredients": "seasonal vegetables, salt",
+     "allergens": [],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ],
      "order": 8
     },
     {
-     "name": "Burger Bar",
-     "recipe_id": "5964436",
+     "name": "Creamed Spinach",
+     "recipe_id": "4458869",
+     "description": "",
+     "ingredients": "spinach, flour (wheat), sour cream (milk), butter (milk), onions, nutmeg, salt",
+     "allergens": [
+      "MILK",
+      "WHEAT"
+     ],
+     "trace_allergens": [],
+     "tags": [
+      "vegetarian"
+     ],
+     "order": 9
+    },
+    {
+     "name": "Baked Potato Bar",
+     "recipe_id": "6827028",
      "description": "",
      "ingredients": "",
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 9
-    },
-    {
-     "name": "Grilled Chicken",
-     "recipe_id": "5816331",
-     "description": "",
-     "ingredients": "[HALAL] chicken, olive oil, salt, pepper",
-     "allergens": [],
-     "trace_allergens": [
-      "COCONUT",
-      "EGG",
-      "FISH",
-      "MILK",
-      "PEANUTS",
-      "SESAME",
-      "SHELLFISH",
-      "SOY",
-      "TREENUTS",
-      "WHEAT"
-     ],
-     "tags": [
-      "gluten-free"
-     ],
      "order": 10
-    },
-    {
-     "name": "Grilled Vegan/Vegetarian",
-     "recipe_id": "13468741",
-     "description": "",
-     "ingredients": "chef's choice grilled vegan OR vegetarian option",
-     "allergens": [],
-     "trace_allergens": [
-      "COCONUT",
-      "EGG",
-      "FISH",
-      "MILK",
-      "PEANUTS",
-      "SESAME",
-      "SHELLFISH",
-      "SOY",
-      "TREENUTS",
-      "WHEAT"
-     ],
-     "tags": [],
-     "order": 11
-    },
-    {
-     "name": "Soup of the Day",
-     "recipe_id": "SoupoftheDay",
-     "description": "",
-     "ingredients": "chef's choice soup of the day",
-     "allergens": [],
-     "trace_allergens": [],
-     "tags": [],
-     "order": 12
     },
     {
      "name": "Assorted Dinner Rolls",
@@ -1650,6 +1589,37 @@
      "tags": [
       "vegetarian"
      ],
+     "order": 11
+    },
+    {
+     "name": "Fried Rice Bar",
+     "recipe_id": "friedrice",
+     "description": "",
+     "ingredients": "build your own fried rice bar",
+     "allergens": [],
+     "trace_allergens": [
+      "COCONUT",
+      "EGG",
+      "FISH",
+      "MILK",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "SOY",
+      "TREENUTS",
+      "WHEAT"
+     ],
+     "tags": [],
+     "order": 12
+    },
+    {
+     "name": "Soup of the Day",
+     "recipe_id": "SoupoftheDay",
+     "description": "",
+     "ingredients": "chef's choice soup of the day",
+     "allergens": [],
+     "trace_allergens": [],
+     "tags": [],
      "order": 13
     },
     {
@@ -1968,56 +1938,41 @@
    ],
    "Lunch": [
     {
-     "name": "Vietnamese Lemongrass Beef",
-     "recipe_id": "VietLemonBeef1",
+     "name": "Enchiladas de Pollo en Salsa Rojo",
+     "recipe_id": "4954004",
      "description": "",
-     "ingredients": "[HALAL] beef, onions, bell peppers, lemongrass, garlic, ginger, tamari (soy), lime juice, sugar, fish sauce, olive/canola oil blend, salt, black pepper",
+     "ingredients": "corn tortilla, chicken, lettuce, chicken tinga sauce (chipotle pepper, bell peppers, pasilla chili, onions, tomatoes, garlic), canola oil, salsa roja (tomatoes, jalapeno, garlic, cilantro, lime juice, onions, dearbol chili pepper, sugar, puya chili pepper, kosher salt), cheddar cheese, monterey jack cheese, queso fresco, black pepper",
      "allergens": [
-      "FISH",
-      "SOY",
-      "TRACEALLERGENS"
+      "MILK"
      ],
-     "trace_allergens": [
-      "SHELLFISH"
-     ],
+     "trace_allergens": [],
      "tags": [
       "gluten-free"
      ],
      "order": 0
     },
     {
-     "name": "Vietnamese Lemongrass Tofu",
-     "recipe_id": "VietLemonTofu1",
+     "name": "Enchilada Casserole",
+     "recipe_id": "4258533",
      "description": "",
-     "ingredients": "tofu (soy), mushrooms, potato starch, cornstarch, lemongrass, onions, bell peppers, garlic, ginger, tamari (soy), lime juice, sugar, cilantro, olive/canola oil blend, salt, black pepper",
+     "ingredients": "enchilada sauce, monterey jack cheese, cotija cheese, corn tortilla, enchilada casserole filling (pasilla chile pepper, fire roasted bell peppers, onion, cream corn, corn, fire roasted tomato, canola/olive oil blend, cumin, chili powder, coriander seed, salt, pepper)",
      "allergens": [
+      "MILK",
       "SOY"
      ],
-     "trace_allergens": [
-      "COCONUT",
-      "EGG",
-      "FISH",
-      "MILK",
-      "PEANUTS",
-      "SESAME",
-      "SHELLFISH",
-      "TREENUTS",
-      "WHEAT"
-     ],
+     "trace_allergens": [],
      "tags": [
-      "vegan"
+      "gluten-free",
+      "vegetarian"
      ],
      "order": 1
     },
     {
-     "name": "Sesame-Roasted Bok Choy",
-     "recipe_id": "SesameBokChoy1",
+     "name": "Calabasitas",
+     "recipe_id": "Calab17",
      "description": "",
-     "ingredients": "bok choy, garlic, toasted sesame seeds, tamari (soy), toasted sesame oil, ginger, olive/canola oil blend, salt, black pepper",
-     "allergens": [
-      "SESAME",
-      "SOY"
-     ],
+     "ingredients": "zucchini, onion, garlic, jalapeno, Roma tomatoes, corn, Mexican oregano, poblano pepper, cilantro, salt, black pepper,",
+     "allergens": [],
      "trace_allergens": [],
      "tags": [
       "gluten-free",

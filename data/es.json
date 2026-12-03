@@ -1560,6 +1560,10 @@
    "en": "Plant-Forward Gardein \"Beef\" Stew",
    "es": "Estofado de Gardein \"carne\" a base de plantas"
   },
+  "3eef94b16eb0": {
+   "en": "Nashville Hot Wings",
+   "es": "Alitas picantes estilo Nashville"
+  },
   "3f271136568b": {
    "en": "Creamy Blackened Oyster Mushroom",
    "es": "Hongos ostra blackened cremosos"
@@ -2268,6 +2272,10 @@
    "en": "Linguine Aglio e Olio",
    "es": "Linguine aglio e olio"
   },
+  "5e926e57f438": {
+   "en": "Thai Basil Beef",
+   "es": "Res con albahaca tailandesa"
+  },
   "5e994c052a05": {
    "en": "Jeweled Basmati Rice",
    "es": "Arroz basmati decorado"
@@ -2807,6 +2815,10 @@
   "76f6b18b795a": {
    "en": "Blue Corn Mush",
    "es": "Gachas de maíz azul"
+  },
+  "77c88c2fc33e": {
+   "en": "Sun-Dried Tomato Gruyere Quiche",
+   "es": "Quiche de tomate deshidratado y gruyère"
   },
   "786074cf1eea": {
    "en": "Italian Sausage Crumble",
@@ -3504,6 +3516,10 @@
    "en": "Frijoles Con Verduras",
    "es": "Frijoles con verduras"
   },
+  "92ba1fd8b9b0": {
+   "en": "Caribbean Jerk Chicken",
+   "es": "Pollo jerk caribeño"
+  },
   "9310285edc99": {
    "en": "Smothered Chicken Poutine",
    "es": "Poutine de pollo en salsa"
@@ -3732,6 +3748,10 @@
    "en": "Creamy Marinara",
    "es": "Salsa marinara cremosa"
   },
+  "9c00cc148f90": {
+   "en": "Tacos de Pescado",
+   "es": "Tacos de pescado"
+  },
   "9c2074f141e8": {
    "en": "Roasted Carrots & Brussel Sprouts",
    "es": "Zanahorias y coles de Bruselas asadas"
@@ -3947,6 +3967,10 @@
   "a33896a3346d": {
    "en": "Corn on the Cob",
    "es": "Mazorca de maíz"
+  },
+  "a348569e45f6": {
+   "en": "Spinach Quiche",
+   "es": "Quiche de espinacas"
   },
   "a3d85625cb73": {
    "en": "Steamed Japanese Rice",
@@ -5708,6 +5732,10 @@
    "en": "Roasted Garlic Alfredo sauce",
    "es": "Salsa Alfredo con ajo asado"
   },
+  "e8ebaea609d0": {
+   "en": "Chicken Tinga Torta",
+   "es": "Torta de tinga de pollo"
+  },
   "e927cf3b32dd": {
    "en": "Eggplant Caponata",
    "es": "Caponata de berenjena"
@@ -6203,6 +6231,10 @@
   "fbcd1f3c0bf9": {
    "en": "Cheesy Ramen with Chili Crisp and Egg",
    "es": "Ramen con queso, chili crisp y huevo"
+  },
+  "fbf5ad37e8cd": {
+   "en": "Hamburger Bun",
+   "es": "Pan de hamburguesa"
   },
   "fc2f8e08a917": {
    "en": "Vegetarian Japchae",

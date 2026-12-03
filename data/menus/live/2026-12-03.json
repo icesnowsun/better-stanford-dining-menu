@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "scraped_at": "2026-12-02T05:09:41-08:00",
+ "scraped_at": "2026-12-03T09:21:58-08:00",
  "halls": {
   "arrillaga": {
    "Breakfast": [
@@ -1157,13 +1157,12 @@
      "order": 3
     },
     {
-     "name": "Elote",
-     "recipe_id": "Elote1",
+     "name": "Roasted Corn on the Cob",
+     "recipe_id": "4458661",
      "description": "",
-     "ingredients": "corn on the cob, crema, mayonnaise, lime juice, cotija cheese (milk, salt, enzymes), canola/olive oil blend, epazote, tajin chile seasoning, salt",
+     "ingredients": "corn, butter (milk), salt",
      "allergens": [
-      "MILK",
-      "SOY"
+      "MILK"
      ],
      "trace_allergens": [],
      "tags": [
@@ -1186,10 +1185,10 @@
      "order": 5
     },
     {
-     "name": "California Ranch Beans",
-     "recipe_id": "CaliRanchBean1",
+     "name": "Seasoned Black Beans",
+     "recipe_id": "5111980",
      "description": "",
-     "ingredients": "pinto beans, tomatoes, onions, bell peppers, garlic, jalapeños, chili powder, smoked paprika, cumin, oregano, olive/canola oil blend, salt, black pepper",
+     "ingredients": "black beans, canola/olive oil blend, salt",
      "allergens": [],
      "trace_allergens": [],
      "tags": [
@@ -1199,33 +1198,22 @@
      "order": 6
     },
     {
-     "name": "Blackened Chicken Protein Bowl",
-     "recipe_id": "BCPB99",
+     "name": "Roasted Chicken",
+     "recipe_id": "4245208",
      "description": "",
-     "ingredients": "chicken thigh, blackened seasoning, sweet potato, kale, garlic, honey, salt, citrus, red onion, rice vinegar, tomato, parsley",
-     "allergens": [
-      "TRACEALLERGENS"
+     "ingredients": "chicken, salt, pepper, canola/olive oil blend",
+     "allergens": [],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free"
      ],
-     "trace_allergens": [
-      "COCONUT",
-      "EGG",
-      "FISH",
-      "MILK",
-      "PEANUTS",
-      "SESAME",
-      "SHELLFISH",
-      "SOY",
-      "TREENUTS",
-      "WHEAT"
-     ],
-     "tags": [],
      "order": 7
     },
     {
-     "name": "Sauteed Swiss Chard & Kale",
-     "recipe_id": "4918567",
+     "name": "Roasted Brussels Sprouts",
+     "recipe_id": "6155000",
      "description": "",
-     "ingredients": "kale, swiss chard, garlic, lemon juice, canola olive oil, thyme, pepper, salt",
+     "ingredients": "brussels sprouts, canola/olive oil blend, pepper, salt",
      "allergens": [],
      "trace_allergens": [],
      "tags": [
@@ -1287,16 +1275,6 @@
      "order": 11
     },
     {
-     "name": "Soup of the Day",
-     "recipe_id": "SoupoftheDay",
-     "description": "",
-     "ingredients": "chef's choice soup of the day",
-     "allergens": [],
-     "trace_allergens": [],
-     "tags": [],
-     "order": 12
-    },
-    {
      "name": "Composed Salad",
      "recipe_id": "123116546",
      "description": "",
@@ -1304,7 +1282,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 13
+     "order": 12
     },
     {
      "name": "Performance Bar",
@@ -1314,7 +1292,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 14
+     "order": 13
     },
     {
      "name": "Craveable Grains",
@@ -1327,7 +1305,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 15
+     "order": 14
     },
     {
      "name": "Flavor Forward Legumes",
@@ -1340,41 +1318,38 @@
       "gluten-free",
       "vegan"
      ],
+     "order": 15
+    },
+    {
+     "name": "Marinara Sauce",
+     "recipe_id": "4079962",
+     "description": "",
+     "ingredients": "tomatoes, tomato paste, soybean oil, sugar, salt, onion, garlic, spices, citric acid, natural flavor",
+     "allergens": [
+      "SOY"
+     ],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ],
      "order": 16
     },
     {
-     "name": "Pasta Marinara",
-     "recipe_id": "5095708",
+     "name": "Creamy Marinara",
+     "recipe_id": "CreamyMar(lakeside)",
      "description": "",
-     "ingredients": "pasta (wheat), marinara sauce (soy), canola/olive oil blend",
+     "ingredients": "tomatoes, tomato paste, cream, milk powder, butter, parmesan cheese, flour, soybean oil, sugar, salt, onion, garlic, spices, citric acid, natural flavor",
      "allergens": [
+      "MILK",
       "SOY",
       "WHEAT"
      ],
-     "trace_allergens": [
-      "EGG"
-     ],
-     "tags": [
-      "vegan"
-     ],
-     "order": 17
-    },
-    {
-     "name": "Pasta Alfredo",
-     "recipe_id": "5683556",
-     "description": "",
-     "ingredients": "pasta (wheat), white sauce (cream, butter, milk powder, flour [wheat], garlic, nutmeg, onion powder, white pepper, salt), mozzarella & parmesan cheese (milk)",
-     "allergens": [
-      "MILK",
-      "WHEAT"
-     ],
-     "trace_allergens": [
-      "EGG"
-     ],
+     "trace_allergens": [],
      "tags": [
       "vegetarian"
      ],
-     "order": 18
+     "order": 17
     },
     {
      "name": "Penne Pasta (Gluten-Free)",
@@ -1387,7 +1362,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 19
+     "order": 18
     }
    ],
    "Dinner": [
