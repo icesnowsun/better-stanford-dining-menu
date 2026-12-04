@@ -4,6 +4,10 @@
    "en": "Char Siu Pork",
    "es": "Cerdo char siu"
   },
+  "001a21268638": {
+   "en": "Salsa Mexicana",
+   "es": "Salsa mexicana"
+  },
   "0049d73a4656": {
    "en": "Barbecue Chicken wings",
    "es": "Alitas de pollo a la barbacoa"
@@ -383,6 +387,10 @@
   "11fa78f982ba": {
    "en": "Lemon Garlic Cajun Chicken",
    "es": "Pollo cajún al limón y ajo"
+  },
+  "120401ec2642": {
+   "en": "Creole Spiced Chicken",
+   "es": "Pollo con especias criollas"
   },
   "1233569a618a": {
    "en": "California Cobb Salad",
@@ -1928,6 +1936,10 @@
    "en": "Hawaiian Macaroni Salad",
    "es": "Ensalada de macarrones hawaiana"
   },
+  "4e7cf253d68c": {
+   "en": "Fruited Couscous",
+   "es": "Cuscús con frutas"
+  },
   "4e7fbd0d3520": {
    "en": "SEARED COD VERACRUZ STYLE",
    "es": "Bacalao sellado estilo Veracruz"
@@ -2368,6 +2380,10 @@
    "en": "Cheesy Tater Tots",
    "es": "Tater tots con queso"
   },
+  "62e3c5036ce0": {
+   "en": "Ancho Turkey",
+   "es": "Pavo con chile ancho"
+  },
   "62f88fb2423c": {
    "en": "Korean Spicy Cucumber Salad",
    "es": "Ensalada de pepino picante coreana"
@@ -2732,6 +2748,10 @@
    "en": "Kale Caesar Salad",
    "es": "Ensalada Caesar de col rizada"
   },
+  "73c59dcc7100": {
+   "en": "Tofu Stir Fry",
+   "es": "Salteado de tofu"
+  },
   "73f3ade2bfb7": {
    "en": "Al Pastor Pork Burrito",
    "es": "Burrito de cerdo al pastor"
@@ -2819,6 +2839,10 @@
   "77c88c2fc33e": {
    "en": "Sun-Dried Tomato Gruyere Quiche",
    "es": "Quiche de tomate deshidratado y gruyère"
+  },
+  "77df8512745a": {
+   "en": "Vegetable & Tofu Stir-Fry",
+   "es": "Salteado de vegetales y tofu"
   },
   "786074cf1eea": {
    "en": "Italian Sausage Crumble",
@@ -3464,6 +3488,10 @@
    "en": "Street Tacos, Beef or Chicken with Salsa, Crema, Pico de Gallo, Guacamole and Pickled Cabbage",
    "es": "Tacos callejeros de res o pollo con salsa, crema, pico de gallo, guacamole y col encurtida"
   },
+  "9039d7617cec": {
+   "en": "Coconut Curry Chicken",
+   "es": "Pollo al curry de coco"
+  },
   "90df5dee67e5": {
    "en": "Chicken Piccata",
    "es": "Pollo piccata"
@@ -3796,6 +3824,10 @@
    "en": "Mojo Tofu",
    "es": "Tofu al mojo"
   },
+  "9d745b04cee6": {
+   "en": "Hawaiian Pizza",
+   "es": "Pizza hawaiana"
+  },
   "9d8e9baf37aa": {
    "en": "Garlic Herb Spaghetti",
    "es": "Espagueti con ajo y hierbas"
@@ -3979,6 +4011,10 @@
   "a44a9171eec0": {
    "en": "Roasted Chayote Squash",
    "es": "Chayote asado"
+  },
+  "a470021e4852": {
+   "en": "Kettle Cooked Potato Chips",
+   "es": "Papas fritas artesanales"
   },
   "a4c19062c365": {
    "en": "Creole Meatloaf",
@@ -4460,6 +4496,10 @@
    "en": "Harvest Quinoa Salad",
    "es": "Ensalada de quinoa harvest"
   },
+  "b57adc02bf83": {
+   "en": "Mashed Potatoes with Chives",
+   "es": "Puré de papas con cebollín"
+  },
   "b5c82d78c302": {
    "en": "Golden Cilantro Rice",
    "es": "Arroz dorado con cilantro"
@@ -4523,6 +4563,10 @@
   "b7e00f9bee4b": {
    "en": "Fried Fish Taco Bar",
    "es": "Barra de tacos de pescado frito"
+  },
+  "b803ea841a40": {
+   "en": "NY Steak & Crispy Mushrooms",
+   "es": "Filete NY con champiñones crujientes"
   },
   "b83eb4dece62": {
    "en": "Sauteed Garlic Broccolini",
@@ -5012,6 +5056,10 @@
    "en": "Brioche Stuffing",
    "es": "Relleno de brioche"
   },
+  "ca698759609c": {
+   "en": "Dutch Crunch Roll",
+   "es": "Pan Dutch crunch"
+  },
   "cb302502718a": {
    "en": "Squash Medley Tacos",
    "es": "Tacos de mezcla de calabaza"
@@ -5167,6 +5215,10 @@
   "cfc7a7bda3f4": {
    "en": "Chilaquiles with Fried Egg",
    "es": "Chilaquiles con huevo estrellado"
+  },
+  "cfc83d662680": {
+   "en": "Cardinal Sage Asado Mushrooms",
+   "es": "Champiñones asados con salvia Cardinal"
   },
   "cfd6ef0cb952": {
    "en": "Lemongrass Tofu & Shiitake Mushrooms",
@@ -5984,6 +6036,10 @@
    "en": "Hamburger Potato Bun",
    "es": "Pan de papa para hamburguesa"
   },
+  "f1028830bf10": {
+   "en": "Asian Beef Rice Bowl",
+   "es": "Bowl de arroz con carne estilo asiático"
+  },
   "f11feb189299": {
    "en": "Chicken Tinga Tostada",
    "es": "Tostada de tinga de pollo"
@@ -6340,6 +6396,10 @@
    "en": "Creole Succotash",
    "es": "Succotash criollo"
   },
+  "ffaee5ecf603": {
+   "en": "Spicy Dandan Noodles",
+   "es": "Fideos dandan picantes"
+  },
   "ffbc671ba6f6": {
    "en": "Nola Dirty Rice",
    "es": "Arroz dirty estilo Nola"
@@ -6546,6 +6606,7 @@
   "ancho chili pepper": "chile ancho",
   "ancho chili powder": "chile ancho en polvo",
   "ancho chili seasoning": "sazonador de chile ancho",
+  "ancho chipotle powder": "chile ancho y chipotle en polvo",
   "anchovies": "anchoas",
   "anchovy": "anchoa",
   "ancient grains flour": "harina de granos ancestrales",
@@ -6716,6 +6777,7 @@
   "bibimbap sauce": "salsa bibimbap",
   "bibimbop sauce": "salsa bibimbop",
   "big cardamom": "cardamomo grande",
+  "birds eye chili": "chile birds eye",
   "birria sauce": "salsa birria",
   "bishop weed": "semilla de ajenjo",
   "black bean": "frijol negro",
@@ -6842,10 +6904,13 @@
   "calcium caseinate milk": "leche con caseinato de calcio",
   "calcium chloride": "cloruro de calcio",
   "calcium disodium edta": "EDTA disódico cálcico",
+  "calcium iodate": "yodato de calcio",
   "calcium lactate": "lactato de calcio",
+  "calcium peroxide": "peróxido de calcio",
   "calcium propionate": "propionato de calcio",
   "calcium propionate propionic acid": "propionato de calcio, ácido propiónico",
   "calcium silicate": "silicato de calcio",
+  "calcium stearoyl lactylate": "estearoil lactilato de calcio",
   "calcium sulfate": "sulfato de calcio",
   "calrose rice": "arroz calrose",
   "cane sugar": "azúcar de caña",
@@ -6883,6 +6948,7 @@
   "cardinal sage pico de gallo": "pico de gallo de salvia cardinal",
   "carmine": "carmín",
   "carne asada": "carne asada",
+  "carob bean gum": "goma de algarrobo",
   "carolina rice": "arroz carolina",
   "carom seeds": "semillas de carom",
   "carrageenan": "carragenina",
@@ -6986,6 +7052,7 @@
   "chili flakes": "hojuelas de chile",
   "chili garlic sauce": "salsa de chile y ajo",
   "chili guajillo": "chile guajillo",
+  "chili oil": "aceite de chile",
   "chili pasilla negro": "chile pasilla negro",
   "chili paste": "pasta de chile",
   "chili pepper": "chile",
@@ -7266,6 +7333,7 @@
   "distilled vinegar": "vinagre destilado",
   "distilled white vinegar": "vinagre blanco destilado",
   "dough": "masa",
+  "dough conditioners": "acondicionadores de masa",
   "dredge": "rebozado",
   "dried basil": "albahaca seca",
   "dried chili": "chile seco",
@@ -7581,6 +7649,7 @@
   "grits": "grits",
   "ground allspice": "pimienta gorda molida",
   "ground beef": "carne molida de res",
+  "ground beef and mushroom blend": "mezcla de carne de res molida y champiñones",
   "ground beef with mushroom": "carne molida con champiñones",
   "ground black pepper": "pimienta negra molida",
   "ground chicken": "pollo molido",
@@ -7627,6 +7696,7 @@
   "heavy cream": "crema para batir",
   "heavy cream & butter": "crema para batir y mantequilla",
   "heavy cream & cheddar cheese": "crema para batir y queso cheddar",
+  "heavy whipping cream": "crema para batir",
   "herb chicken": "pollo a las hierbas",
   "herb de provence": "hierbas de provenza",
   "herbs": "hierbas",
@@ -7636,6 +7706,7 @@
   "hoisin": "salsa hoisin",
   "hoisin sauce": "salsa hoisin",
   "hoja santa leaves": "hojas de hoja santa",
+  "hoki fish": "pescado hoki",
   "hominy": "hominy",
   "honey": "miel",
   "honey pepper": "miel y pimienta",
@@ -7901,6 +7972,7 @@
   "mochi rice cake": "pastel de arroz mochi",
   "modified cellulose": "celulosa modificada",
   "modified corn starch": "fécula de maíz modificada",
+  "modified cornstarch": "fécula de maíz modificada",
   "modified food starch": "almidón modificado",
   "modified tapioca starch": "fécula de tapioca modificada",
   "modified wheat starch": "fécula de trigo modificada",
@@ -7918,6 +7990,7 @@
   "monosodium glutamate": "glutamato monosódico",
   "monterey": "monterey",
   "monterey jack cheese": "queso monterey jack",
+  "morita chili pepper": "chile morita",
   "mozzarella & parmesan cheese": "queso mozzarella y parmesano",
   "mozzarella cheese": "queso mozzarella",
   "mozzarella cheese & parmesan cheese": "queso mozzarella y queso parmesano",
@@ -8020,6 +8093,7 @@
   "onion extract": "extracto de cebolla",
   "onion juice": "jugo de cebolla",
   "onion powder": "cebolla en polvo",
+  "onion puree": "puré de cebolla",
   "onion spice": "especias de cebolla",
   "onion tomatillo": "cebolla y tomatillo",
   "onions": "cebollas",
@@ -8136,6 +8210,7 @@
   "pickles": "pepinillos",
   "pickling spice": "especias para encurtir",
   "pico de gallo": "pico de gallo",
+  "pie dough": "masa para pay",
   "pimento cheese": "queso pimento",
   "pine nuts": "piñones",
   "pineapple": "piña",
@@ -8293,6 +8368,7 @@
   "red pepper flakes": "hojuelas de chile rojo",
   "red pepper powder": "pimienta roja en polvo",
   "red peppers": "pimientos rojos",
+  "red roasted chipotle salsa": "salsa roja de chipotle asado",
   "red roasted salsa": "salsa roja asada",
   "red wine": "vino tinto",
   "red wine vinegar": "vinagre de vino tinto",
@@ -8335,6 +8411,7 @@
   "roasted garlic pesto sauce": "salsa pesto de ajo rostizado",
   "roasted mushroom & tomato pasta": "pasta de champiñones asados y tomate",
   "roasted onions": "cebollas asadas",
+  "roasted pepper puree": "puré de pimiento asado",
   "roasted pumpkin seeds": "semillas de calabaza tostadas",
   "roasted red peppers": "pimientos rojos asados",
   "roasted red salsa": "salsa roja asada",
@@ -8479,6 +8556,7 @@
   "shredded lettuce": "lechuga rallada",
   "shrimp": "camarón",
   "shrimp paste": "pasta de camarón",
+  "sichuan peppercorns": "pimienta de Sichuan",
   "silicon dioxide": "dióxido de silicio",
   "skim milk": "leche descremada",
   "sliced beef": "carne de res rebanada",
@@ -8620,6 +8698,7 @@
   "sumac": "sumac",
   "sumac powder": "sumac en polvo",
   "summer squash": "calabacín",
+  "sun-dried tomatoes": "tomates deshidratados al sol",
   "sunburst squash": "calabaza sunburst",
   "sunchokes": "topinambur",
   "sundried tomato": "tomate deshidratado al sol",
@@ -8628,6 +8707,7 @@
   "sundried tomatoes": "tomates secados al sol",
   "sunflower": "girasol",
   "sunflower butter": "mantequilla de girasol",
+  "sunflower cream butter": "mantequilla de crema de girasol",
   "sunflower lecithin": "lecitina de girasol",
   "sunflower oil": "aceite de girasol",
   "sunflower oils": "aceites de girasol",
@@ -8806,6 +8886,7 @@
   "vegetable glycerine": "glicerina vegetal",
   "vegetable juice": "jugo de vegetales",
   "vegetable l-cysteine": "l-cisteína vegetal",
+  "vegetable mono/diglycerides": "mono y diglicéridos vegetales",
   "vegetable monoglycerides": "monoglicéridos vegetales",
   "vegetable oil": "aceite vegetal",
   "vegetable palm oil": "aceite de palma vegetal",

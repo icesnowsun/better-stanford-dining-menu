@@ -13,7 +13,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Sliced roasted meat with a dark, glossy glaze served on a white plate."
   },
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "Char Siu Pork",
@@ -27,6 +27,27 @@
   "station_only": false,
   "tags": [
    "gluten-free"
+  ]
+ },
+ "001a21268638": {
+  "category": "vegan",
+  "first_seen": "2026-12-10",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "tomatoes, serrano chili, onions, cilantro, lime juice, canola/olive oil blend, salt",
+  "is_station": false,
+  "last_seen": "2026-12-10",
+  "min_order": 9,
+  "name": "Salsa Mexicana",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 2,
+  "prompt": "Salsa Mexicana, made with tomatoes, serrano chili, onions, cilantro, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": [
+   "gluten-free",
+   "vegan"
   ]
  },
  "0049d73a4656": {
@@ -285,7 +306,7 @@
   "image": "01d19ad58e09.webp",
   "ingredients": "potatoes, vegetable oil, salt",
   "is_station": false,
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Steak-Cut Fries",
@@ -392,7 +413,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl filled with a colorful mix of cooked vegetables including potatoes, cherry tomatoes, green beans, carrots, and red onion."
   },
-  "last_seen": "2026-10-26",
+  "last_seen": "2026-12-07",
   "min_order": 5,
   "model": "sdxl",
   "name": "Verduras a la Mexicana",
@@ -631,7 +652,7 @@
    "seen": "A plate of scrambled yellow tofu mixed with broccoli, green beans, and carrots, topped with a parsley leaf."
   },
   "last_seen": "2026-12-09",
-  "min_order": 3,
+  "min_order": 1,
   "model": "sdxl",
   "name": "Tasty Tofu Scramble",
   "needs_image": true,
@@ -821,22 +842,22 @@
   "generated_at": "2026-11-10T13:39:58+00:00",
   "icon": "plate",
   "image": "05f91c62f0af.webp",
-  "ingredients": "ground chicken, hoisin sauce, fish sauce, vegetarian oyster sauce, soy sauce, Thai chili, Thai basil, cornstarch, salt, pepper",
+  "ingredients": "HALAL chicken, green beans, Thai basil, oil, garlic, coconut liquid aminos, mushroom seasoning, rice vinegar, Thai chili",
   "is_station": false,
   "judge": {
    "at": "2026-11-10T13:39:57+00:00",
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A white bowl filled with cooked chicken pieces and green beans in a dark sauce."
   },
-  "last_seen": "2026-11-20",
-  "min_order": 8,
+  "last_seen": "2026-12-04",
+  "min_order": 0,
   "model": "sdxl",
   "name": "Thai Basil Chicken",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
-  "prompt": "Thai Basil Chicken, tender cooked chicken, succulent poultry texture, made with ground chicken, hoisin sauce, soy sauce, Thai chili, Thai basil, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt": "Thai Basil Chicken, tender cooked chicken, succulent poultry texture, made with HALAL chicken, green beans, Thai basil, garlic, coconut liquid aminos, mushroom seasoning, Thai chili, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "prompt_rev": 9,
   "seed": 100235567,
   "station_only": false,
@@ -1000,7 +1021,7 @@
   "image": "07783eb110f2.webp",
   "ingredients": "basmati rice",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Basmati Rice",
@@ -1055,7 +1076,7 @@
   "image": "07c6e4335439.webp",
   "ingredients": "potatoes, peppers, onions, garlic, canola/olive oil blend, salt, pepper, paprika, coriander, cumin, cayenne pepper",
   "is_station": false,
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-10",
   "min_order": 6,
   "model": "sdxl",
   "name": "Farmstyle Potatoes",
@@ -1079,7 +1100,7 @@
   "image": "07cf5c9850b1.webp",
   "ingredients": "Meat Pizza of the Day Vegetable Pizza of the Day",
   "is_station": false,
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Allergen Friendly Pizza Station",
@@ -1768,7 +1789,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl containing sliced seasoned chicken, roasted sweet potato chunks, and dark leafy greens."
   },
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-12-10",
   "min_order": 6,
   "model": "sdxl",
   "name": "Blackened Chicken Protein Bowl",
@@ -2037,9 +2058,9 @@
   "generated_at": "2026-09-26T00:20:05+00:00",
   "icon": "plate",
   "image": "0e2bf5d81012.webp",
-  "ingredients": "[NON-HALAL] green cabbage, carrots, mayonnaise (egg, soy), onions, sugar, apple cider vinegar, celery seeds, dijon mustard (alcohol), salt, black pepper",
+  "ingredients": "green cabbage, carrots, mayonnaise (egg, soy), onions, sugar, apple cider vinegar, celery seeds, dijon mustard, salt, black pepper",
   "is_station": false,
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-10",
   "min_order": 6,
   "model": "sdxl",
   "name": "Canadian-Style Coleslaw",
@@ -2584,7 +2605,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of brown noodles topped with green pea pods, microgreens, and a lime wedge."
   },
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-11-12",
   "min_order": 5,
   "model": "sdxl",
   "name": "Tamarind Noodle (FloMo)",
@@ -2680,6 +2701,26 @@
   "seed": 301627641,
   "station_only": false,
   "tags": []
+ },
+ "120401ec2642": {
+  "category": "poultry",
+  "first_seen": "2026-12-08",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "chicken, canola/olive oil blend, creole spice rub (cayenne pepper, paprika, cumin, herbs de provence, salt, pepper)",
+  "is_station": false,
+  "last_seen": "2026-12-08",
+  "min_order": 0,
+  "name": "Creole Spiced Chicken",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 0,
+  "prompt": "Creole Spiced Chicken, tender cooked chicken, succulent poultry texture, made with chicken, creole spice rub, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": [
+   "gluten-free"
+  ]
  },
  "1233569a618a": {
   "brief_rev": 6,
@@ -2930,7 +2971,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A stew containing chunks of meat, potatoes, spinach, and red peppers in a reddish sauce."
   },
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "Ethiopian Style Chicken Stew",
@@ -3251,7 +3292,7 @@
   "image": "158a0e86079f.webp",
   "ingredients": "english muffin (wheat, milk, soy), eggs, spinach, tomato, roasted red salsa (tomatoes, chipotle peppers, adobo sauce, garlic, canola/olive oil blend, salt), salt, pepper",
   "is_station": false,
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Open Faced Breakfast Sandwich",
@@ -3306,7 +3347,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of penne pasta with cherry tomatoes and fresh basil leaves."
   },
-  "last_seen": "2026-11-12",
+  "last_seen": "2026-12-09",
   "min_order": 6,
   "model": "sdxl",
   "name": "Tuscan White Bean Pasta",
@@ -3535,7 +3576,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of clear brown broth containing white tofu cubes, green leafy vegetables, and thin strips of light-colored ingredients."
   },
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-08",
   "min_order": 6,
   "model": "sdxl",
   "name": "Miso Soup",
@@ -4312,7 +4353,7 @@
   "image": "1aff80ce09f1.webp",
   "ingredients": "Gluten Free Bread Sliced Turkey Sliced Ham Roasted Vegetables (Eggplant, Squash, Bell Pepper) Sliced Daiya Cheese Guacamole Spread",
   "is_station": false,
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Panini Station (Branner)",
@@ -4432,7 +4473,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of steamed broccoli and sliced carrots."
   },
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "Seasonal Steamed Vegetables",
@@ -4745,7 +4786,7 @@
   "image": "1ce691fd4b98.webp",
   "ingredients": "long-grain white rice, water, onions, garlic, vegetable soup base, olive/canola oil blend, salt",
   "is_station": false,
-  "last_seen": "2026-11-16",
+  "last_seen": "2026-12-04",
   "min_order": 4,
   "model": "sdxl",
   "name": "Arroz Blanco",
@@ -4899,7 +4940,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A white bowl containing bite-sized pieces of glazed chicken topped with sesame seeds and steamed broccoli florets."
   },
-  "last_seen": "2026-11-03",
+  "last_seen": "2026-12-07",
   "min_order": 0,
   "model": "sdxl",
   "name": "Orange Sesame Chicken",
@@ -5319,14 +5360,14 @@
   "generated_at": "2026-09-27T08:16:07+00:00",
   "icon": "plate",
   "image": "206c2e7a1875.webp",
-  "ingredients": "kabocha squash, water, tamari (soy), mirin, sugar, kombu, mushroom seasoning, ginger, olive/canola oil blend, salt",
+  "ingredients": "kabocha squash, water, tamari (soy), alcohol-free mirin, sugar, kombu, mushroom seasoning, ginger, olive/canola oil blend, salt",
   "is_station": false,
   "judge": {
    "at": "2026-09-27T08:16:06+00:00",
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Two white bowls containing chunks of cooked orange squash with dark green skin in a light sauce."
   },
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-10",
   "min_order": 2,
   "model": "sdxl",
   "name": "Simmered Kabocha Squash",
@@ -5334,7 +5375,7 @@
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
-  "prompt": "Simmered Kabocha Squash, made with kabocha squash, tamari, mirin, kombu, mushroom seasoning, ginger, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt": "Simmered Kabocha Squash, made with kabocha squash, tamari, alcohol-free mirin, kombu, mushroom seasoning, ginger, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "prompt_rev": 9,
   "seed": 543960698,
   "station_only": false,
@@ -5436,7 +5477,7 @@
   "image": null,
   "ingredients": "",
   "is_station": true,
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "min_order": 5,
   "name": "Baked Potato Bar",
   "needs_image": false,
@@ -5886,7 +5927,7 @@
   "image": "234a4c347253.webp",
   "ingredients": "enriched semolina flour (wheat), romano cheese (cow's milk, sheep's milk), ricotta cheese (milk), wheat flour, parmesan cheese (milk), pasteurized eggs, corn starch, salt, paprika oleoresin, asiago cheese (milk), spinach powder, garlic powder, spices, onion powder, fontina cheese (milk), xanthan gum, locust bean gum, guar gum, beta carotene",
   "is_station": false,
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-08",
   "min_order": 0,
   "model": "sdxl",
   "name": "Tri Color Cheese Tortellini",
@@ -6243,7 +6284,7 @@
   "image": null,
   "ingredients": "chef's choice composed salad",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 1,
   "name": "Composed Salad",
   "needs_image": false,
@@ -6394,7 +6435,7 @@
   "image": "26a9fb28e08e.webp",
   "ingredients": "white rice flour, degerminated corn flour, cane sugar, soy flour, baking powder, canola oil, salt, natural flavor, xanthan gum",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Gluten-Free Waffles",
@@ -6479,7 +6520,7 @@
   "image": "2753e4945094.webp",
   "ingredients": "white rice pilaf, carrot, onion, canola/olive oil blend, salt, white pepper, bay leaf, vegetable soup base",
   "is_station": false,
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-09",
   "min_order": 2,
   "model": "sdxl",
   "name": "White Rice Pilaf",
@@ -6534,7 +6575,7 @@
   "image": "27639be5fb4a.webp",
   "ingredients": "wheat flour, yeast, sugar, olive oil, mozzarella cheese (milk), marinara sauce",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 2,
   "model": "sdxl",
   "name": "Handmade Pizza",
@@ -6657,7 +6698,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of creamy yellow polenta topped with sliced mushrooms and fresh green herbs."
   },
-  "last_seen": "2026-11-04",
+  "last_seen": "2026-12-09",
   "min_order": 2,
   "model": "sdxl",
   "name": "Cheesy Mushroom & Herb Polenta",
@@ -6777,7 +6818,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of shredded cabbage and carrot salad with black pepper seasoning."
   },
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-10",
   "min_order": 6,
   "model": "sdxl",
   "name": "Cole Slaw",
@@ -7196,7 +7237,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of yellow rice mixed with green peas and orange carrot pieces, garnished with a sprig of cilantro."
   },
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-08",
   "min_order": 2,
   "model": "sdxl",
   "name": "Biriyani",
@@ -7251,7 +7292,7 @@
   "image": null,
   "ingredients": "chef's choice soup of the day",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "name": "Soup of the Day",
   "needs_image": false,
@@ -8281,7 +8322,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A stack of round flat corn tortillas topped with lime slices on a white plate."
   },
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "White Corn Tortilla",
@@ -8300,12 +8341,12 @@
  },
  "3102ecc52224": {
   "brief_rev": 6,
-  "category": "vegetarian",
+  "category": "vegan",
   "first_seen": "2026-09-16",
   "generated_at": "2026-09-16T19:29:14+00:00",
   "icon": "plate",
   "image": "3102ecc52224.webp",
-  "ingredients": "corn, butter (milk), salt",
+  "ingredients": "corn, canola/olive oil blend, salt",
   "is_station": false,
   "judge": {
    "at": "2026-09-27T08:24:40+00:00",
@@ -8320,13 +8361,13 @@
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, meat, pork, steak, beef, poultry, chicken, ribs, bacon, ham, sausage, barbecue meat, meat cuts, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
-  "prompt": "Roasted Corn on the Cob, made with corn, butter, vegetarian, no meat, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt": "Roasted Corn on the Cob, made with corn, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "prompt_rev": 2,
   "seed": 822275269,
   "station_only": false,
   "tags": [
    "gluten-free",
-   "vegetarian"
+   "vegan"
   ]
  },
  "31378ddfb8a0": {
@@ -8343,7 +8384,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of breaded fried chicken strips served with a small bowl of white dipping sauce."
   },
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-04",
   "min_order": 0,
   "model": "sdxl",
   "name": "Chicken Tenders",
@@ -8694,7 +8735,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Cooked mushrooms in a light sauce with green herbs and oil."
   },
-  "last_seen": "2026-11-09",
+  "last_seen": "2026-12-10",
   "min_order": 1,
   "model": "sdxl",
   "name": "Oyster Mushroom Piccata",
@@ -8895,22 +8936,22 @@
   "generated_at": "2026-09-26T00:10:44+00:00",
   "icon": "plate",
   "image": "34369ecf86aa.webp",
-  "ingredients": "tofu (soy), potato starch, water, tamari (soy), mirin, kombu, mushroom seasoning, ginger, green onions, olive/canola oil blend, salt",
+  "ingredients": "tofu (soy), potato starch, water, tamari (soy), alcohol-free mirin, kombu, mushroom seasoning, ginger, green onions, olive/canola oil blend, salt",
   "is_station": false,
   "judge": {
    "at": "2026-09-27T06:17:18+00:00",
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of white tofu pieces in a light broth topped with chopped green onions and some browned tofu chunks."
   },
-  "last_seen": "2026-11-05",
-  "min_order": 1,
+  "last_seen": "2026-12-10",
+  "min_order": 0,
   "model": "sdxl",
   "name": "Agedashi-Style Tofu",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, potato, potatoes, sweet potato, starchy chunks, potato cubes, french fries, cheese cubes, potato, potatoes, sweet potato, sweet potato cubes, potato cubes, potato chunks, french fries, cheese cubes, yellow cheddar, noodles, pasta, shredded cabbage bed, white sauce base, puree, mash, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
-  "prompt": "Agedashi-Style Tofu, crispy golden pan-seared firm tofu cubes with tender curd interior, made with tofu, tamari, mirin, kombu, mushroom seasoning, ginger, green onions, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt": "Agedashi-Style Tofu, crispy golden pan-seared firm tofu cubes with tender curd interior, made with tofu, tamari, alcohol-free mirin, kombu, mushroom seasoning, ginger, green onions, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "seed": 875994831,
   "station_only": false,
   "tags": [
@@ -9254,7 +9295,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Sliced grilled chicken breast served with roasted potato chunks on a white plate."
   },
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "Grilled Chicken",
@@ -9303,7 +9344,7 @@
   "image": "363e9563d675.webp",
   "ingredients": "potatoes, cream, butter (milk), canola/olive oil blend, garlic, salt, pepper",
   "is_station": false,
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Garlic Mashed Potatoes",
@@ -9414,7 +9455,7 @@
   "image": "371e0bfb9804.webp",
   "ingredients": "sweet potatoes, chives, thyme, rosemary, thyme, garlic, canola/olive oil blend, salt, pepper",
   "is_station": false,
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Herb Roasted Sweet Potatoes",
@@ -9946,7 +9987,7 @@
   "image": "394737c4ec01.webp",
   "ingredients": "basmati rice, onion, fava beans, carrots, dill, lemon juice, canola/olive oil blend, cumin",
   "is_station": false,
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-07",
   "min_order": 2,
   "model": "sdxl",
   "name": "Fava Bean Basmati Rice",
@@ -10605,7 +10646,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Sausage pieces with red and yellow peppers in a dark sauce."
   },
-  "last_seen": "2026-11-04",
+  "last_seen": "2026-12-09",
   "min_order": 0,
   "model": "sdxl",
   "name": "Italian Sausage & Peppers",
@@ -10799,7 +10840,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of golden-brown breaded strips served with a side of creamy white sauce with green herbs."
   },
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-04",
   "min_order": 1,
   "model": "sdxl",
   "name": "Plant-Forward Tenders",
@@ -11348,7 +11389,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A salad of scrambled eggs, spinach leaves, diced tomatoes, and pink cubes of ham."
   },
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Ham Scramble",
@@ -11370,7 +11411,7 @@
   "image": "41bf1affb71f.webp",
   "ingredients": "enriched flour [wheat, malted barley], sugar, yeast, palm oil, salt, cultured wheat, vinegar, wheat gluten, natural flavors, soybean oil, guar gum, enzymes, corn flour, turmeric, paprika, dextrose, corn starch maltodextrin, dextrin, triglycerides, pea protein, dextrose, maltodextrin, modified food starch",
   "is_station": false,
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-12-10",
   "min_order": 5,
   "model": "sdxl",
   "name": "Brioche Bun",
@@ -11401,7 +11442,7 @@
    "seen": "Two breaded eggplant slices topped with red sauce and grated cheese served on a plate."
   },
   "last_seen": "2026-12-09",
-  "min_order": 1,
+  "min_order": 0,
   "model": "sdxl",
   "name": "Eggplant Parmesan",
   "needs_image": true,
@@ -11618,7 +11659,7 @@
   "image": "43f85644cdc1.webp",
   "ingredients": "potatoes, oil (canola oil, corn oil, cottonseed oil, palm oil, soybean oil, or sunflower oil), salt, onion powder, natural flavor, dextrose, disodium dihydrogen pyrophosphate",
   "is_station": false,
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Hash Brown Patty",
@@ -12343,7 +12384,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of crispy, deep-fried rolls filled with shredded cabbage and orange vegetable pieces."
   },
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Egg Roll",
@@ -13030,7 +13071,7 @@
    "seen": "A bowl of roasted zucchini slices and cherry tomatoes topped with white cheese crumbles and fresh basil leaves."
   },
   "last_seen": "2026-12-09",
-  "min_order": 3,
+  "min_order": 2,
   "model": "cf-flux",
   "name": "Roasted Zucchini & Cherry Tomatoes",
   "needs_image": true,
@@ -13226,7 +13267,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of dark meat chunks in a thick sauce served alongside white rice and a large green leaf."
   },
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-10-27",
   "min_order": 0,
   "model": "sdxl",
   "name": "Coconut Chicken Rendang",
@@ -13511,7 +13552,7 @@
   "image": "4c6655fa600b.webp",
   "ingredients": "mushrooms, coconut liquid aminos, tomato paste, Chinese 5 spice, ginger, garlic, maple syrup/brown sugar",
   "is_station": false,
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-10",
   "min_order": 1,
   "model": "sdxl",
   "name": "Char Siu Mushroom",
@@ -13545,17 +13586,17 @@
   "generated_at": "2026-09-26T00:18:54+00:00",
   "icon": "plate",
   "image": "4cae93c7b3b2.webp",
-  "ingredients": "spinach, sesame seeds, tamari (soy), sugar, mirin, rice vinegar, sesame oil, ginger, salt",
+  "ingredients": "spinach, sesame seeds, tamari (soy), sugar, alcohol-free mirin, rice vinegar, sesame oil, ginger, salt",
   "is_station": false,
-  "last_seen": "2026-11-05",
-  "min_order": 4,
+  "last_seen": "2026-12-10",
+  "min_order": 2,
   "model": "sdxl",
   "name": "Goma-ae Spinach with Sesame",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
-  "priority": 2,
-  "prompt": "Goma-ae Spinach with Sesame, made with spinach, sesame seeds, tamari, mirin, ginger, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "priority": 1,
+  "prompt": "Goma-ae Spinach with Sesame, made with spinach, sesame seeds, tamari, alcohol-free mirin, ginger, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "seed": 1286509511,
   "station_only": false,
   "tags": [
@@ -13697,6 +13738,26 @@
   "station_only": false,
   "tags": [
    "vegetarian"
+  ]
+ },
+ "4e7cf253d68c": {
+  "category": "vegan",
+  "first_seen": "2026-12-05",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "couscous, onions, cranberries, pepper, raisins, canola/olive oil blend, lemon juice, mint, salt, pepper",
+  "is_station": false,
+  "last_seen": "2026-12-05",
+  "min_order": 5,
+  "name": "Fruited Couscous",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 2,
+  "prompt": "Fruited Couscous, steamed fluffy cooked rice grains, glistening and tender, served warm in a ceramic bowl, made with couscous, onions, cranberries, raisins, mint, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": [
+   "vegan"
   ]
  },
  "4e7fbd0d3520": {
@@ -14170,8 +14231,8 @@
   "image": "51394a41c193.webp",
   "ingredients": "texas toast, cheddar cheese, canola/olive oil",
   "is_station": false,
-  "last_seen": "2026-12-04",
-  "min_order": 6,
+  "last_seen": "2026-12-08",
+  "min_order": 4,
   "model": "sdxl",
   "name": "Grilled Cheese",
   "needs_image": true,
@@ -14434,7 +14495,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of noodles mixed with sliced carrots, green vegetables, and fresh herbs."
   },
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Vegetable Chow Mein",
@@ -14690,7 +14751,7 @@
   "image": "54d596e88f61.webp",
   "ingredients": "steel cut oats",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "Steel Cut Oatmeal",
@@ -15046,7 +15107,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of creamy off-white soup topped with herbs and seeds, served with pieces of yellow cauliflower."
   },
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-03",
   "min_order": 0,
   "model": "sdxl",
   "name": "Creamy Cauliflower Soup Bar",
@@ -15182,7 +15243,7 @@
   "image": "56a63739d996.webp",
   "ingredients": "mushrooms, onions, garlic, canola/olive oil blend, balsamic vinegar, vegetarian soup base (contains celery, carrots), cornstarch, beet sugar, parsley, salt",
   "is_station": false,
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Mushroom Gravy",
@@ -15325,7 +15386,7 @@
   "image": "57dec47473bd.webp",
   "ingredients": "wheat flour, water, canola oil, cane sugar, wheat gluten, cultured wheat, salt, baking soda, yeast, enzymes",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Warm Naan",
@@ -15695,7 +15756,7 @@
   "image": "5c23b9039a39.webp",
   "ingredients": "",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 1,
   "model": "sdxl",
   "name": "Chef's Choice Overnight Oats",
@@ -16601,14 +16662,14 @@
   "generated_at": "2026-10-02T10:30:38+00:00",
   "icon": "plate",
   "image": "61200815510a.webp",
-  "ingredients": "HALAL chicken, oil, onion, celery, bell pepper, tomato paste, cajun seasoning, chicken base, coconut yogurt, oat milk, salt, pepper",
+  "ingredients": "chicken, bell pepper, onion, celery, cream, cajun spice, canola olive oil, tomato paste, salt, pepper",
   "is_station": false,
   "judge": {
    "at": "2026-10-02T10:30:37+00:00",
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Chunks of white meat in a creamy orange sauce topped with chopped green onions and orange bell peppers."
   },
-  "last_seen": "2026-11-12",
+  "last_seen": "2026-12-04",
   "min_order": 0,
   "model": "sdxl",
   "name": "Creamy Cajun Chicken",
@@ -16616,13 +16677,11 @@
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
-  "prompt": "Creamy Cajun Chicken, tender cooked chicken, succulent poultry texture, made with HALAL chicken, onion, celery, bell pepper, tomato paste, cajun seasoning, coconut yogurt, oat milk, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt": "Creamy Cajun Chicken, tender cooked chicken, succulent poultry texture, made with chicken, bell pepper, onion, celery, cream, cajun spice, tomato paste, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "prompt_rev": 9,
   "seed": 1629489173,
   "station_only": false,
-  "tags": [
-   "gluten-free"
-  ]
+  "tags": []
  },
  "612cbb5525be": {
   "brief_rev": 6,
@@ -16856,6 +16915,26 @@
   "station_only": false,
   "tags": [
    "vegetarian"
+  ]
+ },
+ "62e3c5036ce0": {
+  "category": "poultry",
+  "first_seen": "2026-12-08",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "turkey, ancho chili paste (roasted pepper puree, corn oil, onion puree, maltodextrin, sugar, salt, chili, ancho chipotle powder, palm oil, olive oil, spices, dried onions, modified cornstarch, garlic, yeast extract, citric acid), canola/olive oil blend, garlic, garlic powder, salt, pepper",
+  "is_station": false,
+  "last_seen": "2026-12-08",
+  "min_order": 0,
+  "name": "Ancho Turkey",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 0,
+  "prompt": "Ancho Turkey, tender cooked chicken, succulent poultry texture, made with turkey, ancho chili paste, garlic, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": [
+   "gluten-free"
   ]
  },
  "62f88fb2423c": {
@@ -17308,7 +17387,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of french fries mixed with lentils and mushrooms, topped with a white sauce and fresh herbs."
   },
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "Wild Mushroom & Lentil Poutine",
@@ -17520,7 +17599,7 @@
   "image": "67603fe74862.webp",
   "ingredients": "chala bread (wheat), eggs, canola/olive oil blend, powdered sugar, cinnamon",
   "is_station": false,
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "min_order": 5,
   "model": "sdxl",
   "name": "French Toast",
@@ -17689,7 +17768,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of creamy corn kernels topped with small green herbs."
   },
-  "last_seen": "2026-11-04",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Creamed Corn",
@@ -18358,8 +18437,8 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A large tortilla topped with corn, ground meat, white cream, diced tomatoes, cilantro, and black olives."
   },
-  "last_seen": "2026-12-03",
-  "min_order": 4,
+  "last_seen": "2026-12-10",
+  "min_order": 0,
   "model": "sdxl",
   "name": "Nacho Bar",
   "needs_image": true,
@@ -18592,7 +18671,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of soft scrambled eggs garnished with chopped green herbs."
   },
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 2,
   "model": "sdxl",
   "name": "Scrambled Eggs",
@@ -18741,7 +18820,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Sausage pieces served over a bed of grains with sliced red, green, and yellow bell peppers."
   },
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-09",
   "min_order": 1,
   "model": "sdxl",
   "name": "Beyond Italian Sausage & Peppers",
@@ -18795,7 +18874,7 @@
   "image": null,
   "ingredients": "",
   "is_station": true,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "name": "Burger Bar",
   "needs_image": false,
@@ -18933,7 +19012,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A white plate filled with glazed chicken drumsticks garnished with fresh green herbs."
   },
-  "last_seen": "2026-10-19",
+  "last_seen": "2026-12-05",
   "min_order": 0,
   "model": "sdxl",
   "name": "Harissa Chicken",
@@ -18946,8 +19025,7 @@
   "seed": 1854560041,
   "station_only": false,
   "tags": [
-   "gluten-free",
-   "halal"
+   "gluten-free"
   ]
  },
  "6e9382f3e7ed": {
@@ -19280,7 +19358,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A pile of green beans mixed with minced meat in a dark sauce on a white plate."
   },
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-10-30",
   "min_order": 0,
   "model": "sdxl",
   "name": "Thai Basil Chicken (Branner)",
@@ -19330,7 +19408,7 @@
   "image": "72e49702da36.webp",
   "ingredients": "pasta (wheat), white sauce (cream, butter, milk powder, flour [wheat], garlic, nutmeg, onion powder, white pepper, salt), mozzarella & parmesan cheese (milk)",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 5,
   "model": "sdxl",
   "name": "Pasta Alfredo",
@@ -19360,7 +19438,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Glazed chicken pieces served with white rice and a side of greens."
   },
-  "last_seen": "2026-11-13",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "Japanese Chicken Teriyaki",
@@ -19456,6 +19534,26 @@
   "seed": 1941479190,
   "station_only": false,
   "tags": []
+ },
+ "73c59dcc7100": {
+  "category": "vegan",
+  "first_seen": "2026-12-07",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "tofu, green beans, ginger root, sesame oil, black bean sauce, cilantro, garlic",
+  "is_station": false,
+  "last_seen": "2026-12-07",
+  "min_order": 1,
+  "name": "Tofu Stir Fry",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, potato, potatoes, sweet potato, sweet potato cubes, potato cubes, potato chunks, french fries, cheese cubes, yellow cheddar, noodles, pasta, shredded cabbage bed, white sauce base, puree, mash, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 1,
+  "prompt": "Tofu Stir Fry, crispy golden pan-seared firm tofu cubes with tender curd interior, made with tofu, green beans, ginger root, black bean sauce, cilantro, garlic, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": [
+   "vegan"
+  ]
  },
  "73f3ade2bfb7": {
   "brief_rev": 6,
@@ -19606,8 +19704,8 @@
   "image": "74e52cfbe05e.webp",
   "ingredients": "pinto beans, white onions, butter, colorado chile, milk, cheese, salt",
   "is_station": false,
-  "last_seen": "2026-10-20",
-  "min_order": 18,
+  "last_seen": "2026-12-04",
+  "min_order": 12,
   "model": "sdxl",
   "name": "Frijoles Maneados",
   "needs_image": true,
@@ -19926,8 +20024,8 @@
   "image": "76b5b53a9f9c.webp",
   "ingredients": "white rice, onions, canola/olive oil blend, poblano chili, cilantro, garlic, salt",
   "is_station": false,
-  "last_seen": "2026-11-20",
-  "min_order": 6,
+  "last_seen": "2026-12-08",
+  "min_order": 3,
   "model": "sdxl",
   "name": "Poblano Rice",
   "needs_image": true,
@@ -19985,7 +20083,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A white bowl filled with reddish-orange cooked rice topped with a small green leaf."
   },
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-12-10",
   "min_order": 2,
   "model": "sdxl",
   "name": "Mexican Rice",
@@ -20081,6 +20179,27 @@
   "station_only": false,
   "tags": [
    "vegetarian"
+  ]
+ },
+ "77df8512745a": {
+  "category": "vegan",
+  "first_seen": "2026-12-09",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "seasonal vegetables, prime roots tofu (mycoprotein, koji, water, rice vinegar, konjac root flour, rice bran oil, hydrated lime, brown rice flour), oil, garlic, coconut liquid aminos, mushroom seasoning, vegetarian stir fry sauce, corn starch",
+  "is_station": false,
+  "last_seen": "2026-12-09",
+  "min_order": 1,
+  "name": "Vegetable & Tofu Stir-Fry",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, potato, potatoes, sweet potato, sweet potato cubes, potato cubes, potato chunks, french fries, cheese cubes, yellow cheddar, noodles, pasta, shredded cabbage bed, white sauce base, puree, mash, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 1,
+  "prompt": "Vegetable & Tofu Stir-Fry, crispy golden pan-seared firm tofu cubes with tender curd interior, made with seasonal vegetables, prime roots tofu, garlic, coconut liquid aminos, mushroom seasoning, vegetarian stir fry sauce, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": [
+   "gluten-free",
+   "vegan"
   ]
  },
  "786074cf1eea": {
@@ -20216,7 +20335,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "The photo shows several golden-brown breaded rings on a white plate."
   },
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "min_order": 4,
   "model": "sdxl",
   "name": "Breaded Onion Rings",
@@ -21071,7 +21190,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of lentil soup with chunks of carrot and fresh parsley garnish."
   },
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Flavor Forward Legumes",
@@ -21300,7 +21419,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of crispy fried rolls filled with shredded orange vegetables and green leafy vegetables."
   },
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-11-07",
   "min_order": 3,
   "model": "sdxl",
   "name": "Spring Rolls",
@@ -21578,7 +21697,7 @@
   "image": "82b9200bbfd0.webp",
   "ingredients": "jasmine rice, spinach, garlic, onion, canola/olive oil blend, salt",
   "is_station": false,
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-10",
   "min_order": 2,
   "model": "cf-flux",
   "name": "Spinach Rice Pilaf",
@@ -21716,7 +21835,7 @@
   "image": "83d3e8b0b469.webp",
   "ingredients": "unbleached wheat flour, malted barley flour, sour culture, salt, yeast, sesame seeds, amaranth, poppy seeds, whole wheat flour, dark rye flour, malt powder (milk), honey, extra virgin olive oil, semolina (wheat), wheat germ",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Assorted Dinner Rolls",
@@ -21740,7 +21859,7 @@
   "image": "83dda16ad038.webp",
   "ingredients": "brown rice, rice bran, water",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 1,
   "model": "sdxl",
   "name": "Penne Pasta (Gluten-Free)",
@@ -21827,7 +21946,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of roasted halved potatoes garnished with fresh green herbs."
   },
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-05",
   "min_order": 2,
   "model": "sdxl",
   "name": "Paprika Roasted Potatoes",
@@ -22206,7 +22325,7 @@
   "image": "862d651b2688.webp",
   "ingredients": "bell peppers, onions, mushrooms, squash, canola/olive oil blend, cumin, garlic, salt, pepper",
   "is_station": false,
-  "last_seen": "2026-11-16",
+  "last_seen": "2026-12-10",
   "min_order": 2,
   "model": "sdxl",
   "name": "Charred Fajitas Vegetables",
@@ -22440,7 +22559,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of shredded, brown-colored food topped with fresh cilantro leaves, served with lime wedges on the side."
   },
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-10",
   "min_order": 1,
   "model": "sdxl",
   "name": "Jackfruit Carnitas",
@@ -23190,7 +23309,7 @@
   "image": "8a1606f95aa9.webp",
   "ingredients": "(assorted) breads (egg, soy, wheat), cheeses (milk), deli meats, lettuce, tomatoes, and onions",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Panini Station",
@@ -23595,7 +23714,7 @@
   "image": "8bb0fcd24945.webp",
   "ingredients": "brown rice, wild rice, cranberries, onions, carrot, vegetable soup base, apple cider vinegar, shallots, white wine vinegar, salt",
   "is_station": false,
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Wild Rice Pilaf with Cranberries",
@@ -23869,7 +23988,7 @@
   "image": "8d2aa577d0b7.webp",
   "ingredients": "white corn, lime, sodium propionate, cellulose gum, fumaric acid, sorbic acid",
   "is_station": false,
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-07",
   "min_order": 2,
   "model": "sdxl",
   "name": "Corn Tortilla",
@@ -23894,7 +24013,7 @@
   "image": "8d446ccc1ec4.webp",
   "ingredients": "** No Alliums: this includes garlic, onion, shallots, leeks, chives, scallions/ green onions, and any similar wild varieties, such as ramps. ** No Root vegetables/Tubers: this includes potatoes of any variety, beets, carrots, radishes, turnips, ginger, and fresh turmeric root. ** No Mushrooms/Fungi of any kind.",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Craveable Grains",
@@ -24082,7 +24201,7 @@
   "image": "8ebbffcc1ac9.webp",
   "ingredients": "Gluten-Free Penne Pasta (brown rice, rice bran, water) Sauce of the Day: Marinara Sauce (tomatoes, tomato paste, oil, sugar, salt, onion, garlic, spices, citric acid, natural flavor) Pesto Sauce (olive oil, basil, spinach, kale, nutritional yeast, sunflower seeds) Alfredo Sauce (allergen free vegan butter, garbanzo flour, oatmilk, nutritional yeast, lemon juice, salt)",
   "is_station": false,
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-10",
   "min_order": 2,
   "model": "sdxl",
   "name": "Allergen-Friendly Pasta Station",
@@ -24587,7 +24706,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Three brown sausage links on a white plate garnished with rosemary sprigs."
   },
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Pork Sausage Link",
@@ -24632,6 +24751,26 @@
   "station_only": false,
   "tags": []
  },
+ "9039d7617cec": {
+  "category": "poultry",
+  "first_seen": "2026-12-04",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "chicken, potatoes, onions, bell peppers, carrots, habanero chili, green onions, vegetable soup base (contains carrots, mushroom, celery), canola/olive oil blend, garlic, ginger, coconut milk, curry powder, allspice, thyme, turmeric, salt, pepper",
+  "is_station": false,
+  "last_seen": "2026-12-04",
+  "min_order": 0,
+  "name": "Coconut Curry Chicken",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, clear water, clear broth, watery soup, plain boiled vegetables, dry un-sauced vegetables, clear water, clear broth, plain boiled vegetables, dry vegetables, dry cubes, dry vegetables sitting on paste, watery liquid, soup without curry, salad, raw vegetables, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 0,
+  "prompt": "Coconut Curry Chicken, tender chicken pieces in rich fragrant spiced sauce, made with chicken, potatoes, onions, bell peppers, carrots, habanero chili, green onions, vegetable soup base, appetizing food photography, served in a simple white ceramic bowl, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": [
+   "gluten-free"
+  ]
+ },
  "90df5dee67e5": {
   "brief_rev": 6,
   "category": "poultry",
@@ -24646,7 +24785,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Breaded chicken cutlets topped with lemon slices, capers, and a light sauce, served with a side of green leafy vegetables."
   },
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "Chicken Piccata",
@@ -25165,7 +25304,7 @@
   "image": "93a94cedbc56.webp",
   "ingredients": "pasteurized milk, cream (milk), vinegar, enzymes",
   "is_station": false,
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Quebec-Style Cheese Curds",
@@ -25222,7 +25361,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of yellow vegetable curry topped with peas, diced carrots, and fresh herbs."
   },
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 10,
   "model": "sdxl",
   "name": "Masala Vegetables",
@@ -25342,7 +25481,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A slice of meatloaf topped with mushrooms and gravy, served with mashed potatoes and chives."
   },
-  "last_seen": "2026-10-15",
+  "last_seen": "2026-12-09",
   "min_order": 0,
   "model": "sdxl",
   "name": "Meatloaf",
@@ -25354,9 +25493,7 @@
   "prompt_rev": 2,
   "seed": 2487740216,
   "station_only": false,
-  "tags": [
-   "halal"
-  ]
+  "tags": []
  },
  "9470b9483845": {
   "brief_rev": 6,
@@ -25432,7 +25569,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of crispy, golden-brown spring rolls, some cut in half to show a filling of shredded cabbage and carrot."
   },
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-07",
   "min_order": 4,
   "model": "sdxl",
   "name": "Vegetable Spring Rolls",
@@ -25480,8 +25617,8 @@
   "image": "957ca3154d37.webp",
   "ingredients": "pasta (wheat), marinara sauce (soy), canola/olive oil blend",
   "is_station": false,
-  "last_seen": "2026-12-09",
-  "min_order": 7,
+  "last_seen": "2026-12-10",
+  "min_order": 4,
   "model": "sdxl",
   "name": "Pasta Marinara",
   "needs_image": true,
@@ -25596,7 +25733,7 @@
   "image": "96f238647ae5.webp",
   "ingredients": "seasonal roasted vegetables with olive/canola oil blend, salt, pepper",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "Seasonal Vegetable Board",
@@ -25798,14 +25935,14 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of noodles mixed with shredded carrots and sliced green onions."
   },
-  "last_seen": "2026-11-20",
-  "min_order": 4,
+  "last_seen": "2026-12-07",
+  "min_order": 3,
   "model": "sdxl",
   "name": "Vegetable Chow Mein Noodles",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
-  "priority": 2,
+  "priority": 1,
   "prompt": "Vegetable Chow Mein Noodles, made with chow mein noodles, carrots, celery, cabbage, green onions, stir fry sauce, vegetarian, no meat, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "prompt_rev": 9,
   "seed": 2554920780,
@@ -26026,7 +26163,7 @@
   "image": "989d4dfbbf03.webp",
   "ingredients": "black beans (beans, onions, garlic, canola oil, extra virgin olive oil, cumin, coriander, cilantro, salt), canola/olive oil blend, queso fresco, queso panela",
   "is_station": false,
-  "last_seen": "2026-10-16",
+  "last_seen": "2026-12-07",
   "min_order": 1,
   "model": "sdxl",
   "name": "Refried Black Beans",
@@ -26255,7 +26392,7 @@
   "image": "996064c87e2f.webp",
   "ingredients": "seasonal fresh fruit",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Seasonal Fruit",
@@ -26826,7 +26963,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A grilled mushroom cap topped with a green herb sauce and served on a bed of the same green sauce on a white plate."
   },
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-12-10",
   "min_order": 1,
   "model": "sdxl",
   "name": "Grilled Portobello with Herb Sauce",
@@ -26986,6 +27123,24 @@
    "vegan"
   ]
  },
+ "9d745b04cee6": {
+  "category": "pork",
+  "first_seen": "2026-12-07",
+  "icon": "pizza",
+  "image": null,
+  "ingredients": "ham, pineapple, pizza dough, canola/olive oil blend, mozzarella cheese, marinara sauce",
+  "is_station": false,
+  "last_seen": "2026-12-07",
+  "min_order": 7,
+  "name": "Hawaiian Pizza",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 0,
+  "prompt": "Hawaiian Pizza, tender cooked pork cuts, succulent meat texture, browned edges, made with ham, pineapple, pizza dough, mozzarella cheese, marinara sauce, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": []
+ },
  "9d8e9baf37aa": {
   "category": "vegan",
   "first_seen": "2026-10-02",
@@ -26994,7 +27149,7 @@
   "image": "9d8e9baf37aa.webp",
   "ingredients": "spaghetti (wheat), garlic, parsley, basil, lemon juice, red pepper flakes, olive/canola oil blend, salt, black pepper",
   "is_station": false,
-  "last_seen": "2026-11-06",
+  "last_seen": "2026-12-09",
   "min_order": 5,
   "model": "cf-flux",
   "name": "Garlic Herb Spaghetti",
@@ -27081,7 +27236,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of roasted or grilled chicken pieces with charred, dark seasoning."
   },
-  "last_seen": "2026-11-02",
+  "last_seen": "2026-12-07",
   "min_order": 0,
   "model": "cf-flux",
   "name": "Blackened Chicken",
@@ -27194,7 +27349,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A platter of toasted quesadilla triangles served with various bowls of guacamole, salsa, chips, and lime wedges."
   },
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-10",
   "min_order": 5,
   "model": "sdxl",
   "name": "Quesadilla Bar",
@@ -27571,7 +27726,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A slice of pizza with tomato sauce, topped with fresh green arugula and a dark balsamic glaze."
   },
-  "last_seen": "2026-11-16",
+  "last_seen": "2026-12-07",
   "min_order": 8,
   "model": "sdxl",
   "name": "Balsamic Glazed Cheese Pizza",
@@ -28249,7 +28404,7 @@
   "image": "a3d85625cb73.webp",
   "ingredients": "Japanese short-grain rice, water",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Steamed Japanese Rice",
@@ -28274,7 +28429,7 @@
   "image": "a44a9171eec0.webp",
   "ingredients": "squash, canola/olive oil blend, garlic, salt, pepper",
   "is_station": false,
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-10",
   "min_order": 2,
   "model": "sdxl",
   "name": "Roasted Chayote Squash",
@@ -28285,6 +28440,27 @@
   "prompt": "Roasted Chayote Squash, made with squash, garlic, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "prompt_rev": 2,
   "seed": 2756350321,
+  "station_only": false,
+  "tags": [
+   "gluten-free",
+   "vegan"
+  ]
+ },
+ "a470021e4852": {
+  "category": "vegan",
+  "first_seen": "2026-12-10",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "potatoes, sunflower oil, corn oil, canola oil, sea salt",
+  "is_station": false,
+  "last_seen": "2026-12-10",
+  "min_order": 6,
+  "name": "Kettle Cooked Potato Chips",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 2,
+  "prompt": "Kettle Cooked Potato Chips, made with potatoes, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "station_only": false,
   "tags": [
    "gluten-free",
@@ -28333,7 +28509,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Chunks of meat in brown gravy served over golden-brown pastry pieces, topped with melted cheese and a sprig of rosemary."
   },
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "Braised Beef Poutine (Topping)",
@@ -29084,7 +29260,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Chunks of meat in a green sauce with small round vegetables and fresh herbs."
   },
-  "last_seen": "2026-10-19",
+  "last_seen": "2026-12-04",
   "min_order": 0,
   "model": "sdxl",
   "name": "Pork Chile Verde",
@@ -29407,7 +29583,7 @@
   "image": "aa4923fd9336.webp",
   "ingredients": "pasta, spinach, butter, garlic, salt, pepper, white sauce (cream, milk powder, flour, butter, garlic, salt, black pepper, nutmeg, onion powder, white pepper)",
   "is_station": false,
-  "last_seen": "2026-11-10",
+  "last_seen": "2026-12-08",
   "min_order": 12,
   "model": "sdxl",
   "name": "Pasta Florentine",
@@ -29574,7 +29750,7 @@
   "image": "aaff57904b8c.webp",
   "ingredients": "mushrooms, onions, guajillo chili, orange juice, achiote paste, garlic, cilantro, pineapple, white vinegar, lime juice, canola/olive oil blend, cumin seeds, salt, pepper",
   "is_station": false,
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-12-07",
   "min_order": 1,
   "model": "sdxl",
   "name": "Mushroom Hongos Al Pastor",
@@ -29683,7 +29859,7 @@
   "image": "abd4d61b7f28.webp",
   "ingredients": "pinto beans, onions, garlic, canola oil, extra virgin olive oil, cumin, coriander, cilantro, salt",
   "is_station": false,
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "min_order": 1,
   "model": "sdxl",
   "name": "Refried Beans",
@@ -30095,7 +30271,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A stir-fry of glazed strips, sliced red and green peppers, and onions served over white rice and topped with sesame seeds."
   },
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-10",
   "min_order": 1,
   "model": "sdxl",
   "name": "Teriyaki Glazed Chick'n Strips",
@@ -30730,7 +30906,7 @@
   "image": "b02f5812d513.webp",
   "ingredients": "semolina flour, ricotta cheese (milk, whey, cream, vinegar, salt), romano cheese (milk, cheese culture, sea salt, enzymes), eggs, parmesan cheese (milk, cheese cultures, salt, enzymes), asiago cheese (milk, cheese culture, salt, enzymes), salt, dietary fiber, parsley, spices, garlic powder",
   "is_station": false,
-  "last_seen": "2026-09-22",
+  "last_seen": "2026-12-04",
   "min_order": 17,
   "model": "sdxl",
   "name": "Cheese Ravioli",
@@ -30743,8 +30919,7 @@
   "seed": 2955892754,
   "station_only": false,
   "tags": [
-   "vegetarian",
-   "halal"
+   "vegetarian"
   ]
  },
  "b0318fd4539a": {
@@ -31541,7 +31716,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of crumbled mince with potato chunks and fresh cilantro garnish, served with sliced bread on the side."
   },
-  "last_seen": "2026-09-29",
+  "last_seen": "2026-12-08",
   "min_order": 1,
   "model": "sdxl",
   "name": "Beyond Keema Aloo (Branner)",
@@ -31555,8 +31730,7 @@
   "station_only": false,
   "tags": [
    "gluten-free",
-   "vegan",
-   "halal"
+   "vegan"
   ]
  },
  "b428e75b3d6f": {
@@ -31777,6 +31951,27 @@
    "halal"
   ]
  },
+ "b57adc02bf83": {
+  "category": "vegetarian",
+  "first_seen": "2026-12-10",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "potato, milk, butter, sour cream, chive, salt, pepper",
+  "is_station": false,
+  "last_seen": "2026-12-10",
+  "min_order": 7,
+  "name": "Mashed Potatoes with Chives",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 2,
+  "prompt": "Mashed Potatoes with Chives, made with potato, milk, butter, sour cream, chive, vegetarian, no meat, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": [
+   "gluten-free",
+   "vegetarian"
+  ]
+ },
  "b5c82d78c302": {
   "brief_rev": 6,
   "category": "vegan",
@@ -31871,7 +32066,7 @@
   "generated_at": "2026-10-17T08:20:24+00:00",
   "icon": "plate",
   "image": "b5e89ef54d67.webp",
-  "ingredients": "beef, celery, carrot, onion, beef soup base, tomato, tomato paste, potato starch, canola/olive oil blend, salt, black pepper",
+  "ingredients": "[HALAL] beef, celery, carrot, onion, beef soup base, tomato, tomato paste, potato starch, canola/olive oil blend, salt, black pepper",
   "is_station": false,
   "judge": {
    "at": "2026-10-17T08:20:24+00:00",
@@ -32236,6 +32431,26 @@
   "prompt": null,
   "station_only": false,
   "tags": []
+ },
+ "b803ea841a40": {
+  "category": "beef",
+  "first_seen": "2026-12-10",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "beef, mushrooms, onions, canola/olive oil blend, parsley, salt, black pepper",
+  "is_station": false,
+  "last_seen": "2026-12-10",
+  "min_order": 7,
+  "name": "NY Steak & Crispy Mushrooms",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, lamb, mutton, chicken, chicken breast, turkey, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 0,
+  "prompt": "NY Steak & Crispy Mushrooms, juicy sliced seared steak with rich caramelized crust, made with beef, mushrooms, onions, parsley, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": [
+   "gluten-free"
+  ]
  },
  "b83eb4dece62": {
   "brief_rev": 6,
@@ -33225,7 +33440,7 @@
   "image": "bc30f5159611.webp",
   "ingredients": "eggs",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 2,
   "model": "sdxl",
   "name": "Hard Boiled Eggs",
@@ -33740,7 +33955,7 @@
   "image": "bf1974689202.webp",
   "ingredients": "tofu, canola oil, salt, and pepper",
   "is_station": false,
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-08",
   "min_order": 6,
   "model": "sdxl",
   "name": "Grilled Tofu Patty",
@@ -34336,7 +34551,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of seasoned brown rice mixed with green beans, red peppers, and green chilies."
   },
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-07",
   "min_order": 1,
   "model": "sdxl",
   "name": "Veggie Jambalaya",
@@ -34513,7 +34728,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Pan-seared tofu cubes served with sautéed mushrooms, white onion pieces, and fresh green herbs."
   },
-  "last_seen": "2026-11-03",
+  "last_seen": "2026-12-08",
   "min_order": 1,
   "model": "sdxl",
   "name": "Lemongrass Tofu & Mushrooms",
@@ -34537,7 +34752,7 @@
   "image": "c45a0e56c884.webp",
   "ingredients": "spaghetti pasta, watermelon radish, mushroom, unsalted butter, garlic, parmesan cheese, tamari, oyster sauce, pepper, green onion",
   "is_station": false,
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Garlic Noodle",
@@ -34867,7 +35082,7 @@
    "judge": "claude-sonnet",
    "seen": "The photo shows a plate of soft yellow scrambled eggs with a lemon wedge in the background on a light cloth-draped surface."
   },
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "min_order": 6,
   "model": "sdxl",
   "name": "Plant Powered \"Eggs”",
@@ -35041,9 +35256,9 @@
   "generated_at": "2026-09-20T09:23:22+00:00",
   "icon": "plate",
   "image": "c5e6dd7e354d.webp",
-  "ingredients": "rice, canola/olive oil blend, garlic, salt",
+  "ingredients": "rice, garlic, canola/olive oil blend",
   "is_station": false,
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-10",
   "min_order": 2,
   "model": "sdxl",
   "name": "Garlic Rice",
@@ -35415,7 +35630,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of thick bean stew garnished with fresh parsley leaves."
   },
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-10",
   "min_order": 1,
   "model": "cf-flux",
   "name": "Lentil Stew with Berbere Spices",
@@ -35502,7 +35717,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A large plate of shredded dark meat served with a small bowl of shredded white cheese on the side."
   },
-  "last_seen": "2026-11-03",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "BBQ Beef Brisket",
@@ -35752,6 +35967,26 @@
   "station_only": false,
   "tags": []
  },
+ "ca698759609c": {
+  "category": "vegan",
+  "first_seen": "2026-12-07",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "flour, water, yeast, sea salt",
+  "is_station": false,
+  "last_seen": "2026-12-07",
+  "min_order": 6,
+  "name": "Dutch Crunch Roll",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 2,
+  "prompt": "Dutch Crunch Roll, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": [
+   "vegan"
+  ]
+ },
  "cb302502718a": {
   "brief_rev": 6,
   "category": "vegan",
@@ -35885,7 +36120,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Slices of cooked eggplant in a dark sauce topped with chopped green herbs."
   },
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-11-06",
   "min_order": 1,
   "model": "sdxl",
   "name": "Eggplant with Black Bean Sauce",
@@ -35908,7 +36143,7 @@
   "image": "cb72cee636b4.webp",
   "ingredients": "chef's choice grilled vegan OR vegetarian option",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 1,
   "model": "sdxl",
   "name": "Grilled Vegan/Vegetarian",
@@ -36189,7 +36424,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Grilled chunks of meat on skewers served on a white plate with fresh parsley."
   },
-  "last_seen": "2026-11-02",
+  "last_seen": "2026-12-07",
   "min_order": 0,
   "model": "cf-flux",
   "name": "Beef Souvlaki",
@@ -36241,7 +36476,7 @@
   "image": "cd24a7cef6df.webp",
   "ingredients": "green beans, butter (milk), shallots, garlic, parsley, lemon juice, olive/canola oil blend, salt, black pepper",
   "is_station": false,
-  "last_seen": "2026-11-05",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Buttered Green Beans with Shallots",
@@ -36384,7 +36619,7 @@
   "image": "cd7bb0fc42af.webp",
   "ingredients": "ramen noodles (wheat), cabbage, carrots, onions, vegetarian oyster sauce (soy, wheat), A-1 steak sauce, ketchup, pickled ginger, mushrooms, mayonnaise (egg, soy), furikake seasoning (nori seaweed, sesame seeds, salt, sugar, korean red pepper, mushroom seasoning [sesame, tree nuts, wheat])",
   "is_station": false,
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Vegetable Yakisoba",
@@ -36857,6 +37092,27 @@
   "station_only": false,
   "tags": [
    "vegetarian"
+  ]
+ },
+ "cfc83d662680": {
+  "category": "vegan",
+  "first_seen": "2026-12-08",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "mushrooms, guajillo chili, ancho chili, tomatoes, onions, garlic, cuminseed, peppercorn, oregano, canola/olive oil blend, salt",
+  "is_station": false,
+  "last_seen": "2026-12-08",
+  "min_order": 1,
+  "name": "Cardinal Sage Asado Mushrooms",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 1,
+  "prompt": "Cardinal Sage Asado Mushrooms, made with mushrooms, guajillo chili, ancho chili, tomatoes, onions, garlic, cuminseed, oregano, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": [
+   "gluten-free",
+   "vegan"
   ]
  },
  "cfd6ef0cb952": {
@@ -37415,14 +37671,14 @@
   "generated_at": "2026-09-26T13:17:52+00:00",
   "icon": "plate",
   "image": "d3ad2fe14444.webp",
-  "ingredients": "pork carnitas (pork, garlic, bay leaf, canola oil, salt), orange juice, oranges, onions, garlic, bay leaf, sugar, salt",
+  "ingredients": "pork, oranges, brown sugar, garlic, star anise, cloves, oregano, bay leaf, salt",
   "is_station": false,
   "judge": {
    "at": "2026-09-27T04:53:09+00:00",
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of shredded meat in a reddish sauce topped with fresh cilantro and lime wedges."
   },
-  "last_seen": "2026-10-02",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "cf-flux",
   "name": "Pork Carnitas",
@@ -37430,7 +37686,7 @@
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, breaded, batter, fried balls, beef, steak, pot roast, dark meat, taco, taco shell, tortilla, wrap, chips, rice, noodles, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
-  "prompt": "Pork Carnitas, Mexican pork carnitas, juicy tender shredded and bite-sized pieces of slow-cooked pork shoulder, crispy golden-brown caramelized edges, glistening with natural savory juices, authentic Mexican carnitas, garnished with fresh chopped cilantro and a fresh lime wedge, made with pork carnitas, oranges, onions, garlic, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt": "Pork Carnitas, Mexican pork carnitas, juicy tender shredded and bite-sized pieces of slow-cooked pork shoulder, crispy golden-brown caramelized edges, glistening with natural savory juices, authentic Mexican carnitas, garnished with fresh chopped cilantro and a fresh lime wedge, made with pork, oranges, garlic, cloves, oregano, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "prompt_rev": 9,
   "seed": 829373664,
   "station_only": false,
@@ -37659,7 +37915,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of sliced zucchini and corn kernels mixed together."
   },
-  "last_seen": "2026-10-26",
+  "last_seen": "2026-12-07",
   "min_order": 2,
   "model": "sdxl",
   "name": "Zucchini & Corn",
@@ -37894,14 +38150,14 @@
   "generated_at": "2026-09-26T01:57:15+00:00",
   "icon": "plate",
   "image": "d598aca314a9.webp",
-  "ingredients": "chicken, lemongrass ginger marinade (tamari [soy], ginger root, chili, onion, lime, lemongrass, garlic, shallot, sugar), vietnamese spice rub (garlic powder, peppercorn, chinese five spice, espresso powder, salt)",
+  "ingredients": "chicken, lemongrass ginger marinade (tamari, ginger root, chili, onion, lime, lemongrass, garlic, shallot, sugar), vietnamese spice rub (garlic powder, peppercorn, chinese five spice, espresso powder, salt)",
   "is_station": false,
   "judge": {
    "at": "2026-09-27T04:50:11+00:00",
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Pieces of glazed chicken served over white rice and topped with long green stalks."
   },
-  "last_seen": "2026-11-17",
+  "last_seen": "2026-12-08",
   "min_order": 0,
   "model": "sdxl",
   "name": "Lemongrass Chicken",
@@ -37991,7 +38247,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of orange-colored sauce with chunks of protein, topped with white cream and a green herb leaf."
   },
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "Chicken Tikka Masala",
@@ -38298,7 +38554,7 @@
   "image": "d862a42ccb5e.webp",
   "ingredients": "root vegetables (carrots, parsnips, sweet potatoes, yukon gold or russet potatoes, red onions), maple syrup, thyme, rosemary, garlic, olive/canola oil blend, salt, black pepper",
   "is_station": false,
-  "last_seen": "2026-11-07",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "model": "sdxl",
   "name": "Maple Roasted Root Vegetables",
@@ -38691,7 +38947,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Roasted chicken drumsticks served over a bed of rice with pieces of roasted squash."
   },
-  "last_seen": "2026-11-04",
+  "last_seen": "2026-12-09",
   "min_order": 0,
   "model": "sdxl",
   "name": "Five Spice Chicken",
@@ -38714,14 +38970,14 @@
   "generated_at": "2026-09-26T01:50:18+00:00",
   "icon": "plate",
   "image": "da4943a847b4.webp",
-  "ingredients": "[HALAL] chicken thigh, Kashmiri red chili powder, Greek yogurt (milk), ginger, garlic, turmeric, garam masala, cumin powder, coriander powder, kasuri methi, ghee (milk), whole cinnamon, whole green cardamom, whole cloves, yellow onion, diced tomato, green chilies, sugar, heavy cream (milk), cilantro.",
+  "ingredients": "chicken, butter chicken sauce (coriander seed, garlic, oat milk, coconut yogurt, cumin seed, salt, chili powder, ginger, garam masala, oat milk, turmeric, canola/olive oil blend)",
   "is_station": false,
   "judge": {
    "at": "2026-09-26T23:07:51+00:00",
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of chunks of meat in a creamy orange sauce served with white rice and garnished with cilantro."
   },
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-08",
   "min_order": 0,
   "model": "sdxl",
   "name": "Butter Chicken",
@@ -38729,13 +38985,11 @@
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
-  "prompt": "Butter Chicken, tender cooked chicken, succulent poultry texture, made with chicken thigh, Kashmiri red chili powder, Greek yogurt, ginger, garlic, turmeric, garam masala, cumin powder, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt": "Butter Chicken, tender cooked chicken, succulent poultry texture, made with chicken, butter chicken sauce, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "prompt_rev": 9,
   "seed": 3662234536,
   "station_only": false,
-  "tags": [
-   "gluten-free"
-  ]
+  "tags": []
  },
  "dab26acddafd": {
   "category": "vegetarian",
@@ -38745,7 +38999,7 @@
   "image": "dab26acddafd.webp",
   "ingredients": "fruit, fruit juice, dairy alternative, and sugar",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 4,
   "model": "sdxl",
   "name": "Chef's Choice Smoothie",
@@ -39244,7 +39498,7 @@
   "image": "de146e293600.webp",
   "ingredients": "black beans, brown rice, onions, corn oil, canola oil, corn, soy flour, tomatoes, onion powder, wheat gluten, eggs, bulgur wheat, green chiles, calcium caseinate milk, cornstarch, spices, tomato powder, tomato juice, salt, garlic powder, natural flavor, soy sauce powder, jalapeno peppers, onion concentrate, gum arabic, carrot concentrate, citric acid, xanthan gum",
   "is_station": false,
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-07",
   "min_order": 6,
   "model": "sdxl",
   "name": "Black Bean Burger",
@@ -39298,7 +39552,7 @@
   "image": null,
   "ingredients": "",
   "is_station": true,
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-10",
   "min_order": 7,
   "name": "Wilbur Udon Station",
   "needs_image": false,
@@ -39354,7 +39608,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A plate of dark, glossy leafy greens."
   },
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-10",
   "min_order": 8,
   "model": "sdxl",
   "name": "Sauteed Kale",
@@ -40039,7 +40293,7 @@
   "ingredients": "romaine lettuce, kale, radish, tomato, roasted corn, balsamic vinaigrette (balsamic vinegar [wine vinegar, grape juice], vegetable oil [soybean oil, canola oil, and/or olive oil], sugar, salt, garlic, dijon mustard [vinegar, mustard seed, salt), fruit pectin, spice], xanthan gum, mustard flour, parsley, artificial flavor)",
   "is_station": false,
   "last_seen": "2026-12-04",
-  "min_order": 10,
+  "min_order": 9,
   "model": "sdxl",
   "name": "NorKale Salad",
   "needs_image": true,
@@ -40062,7 +40316,7 @@
   "image": null,
   "ingredients": "",
   "is_station": true,
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-10",
   "min_order": 3,
   "name": "Allergy Friendly Burger Bar",
   "needs_image": false,
@@ -40800,7 +41054,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Three small glass jars filled with chia pudding topped with oats and blueberries, served on a white plate alongside a bowl of oats."
   },
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 5,
   "model": "sdxl",
   "name": "Assorted Allergy-Friendly Items",
@@ -40999,7 +41253,7 @@
   "generated_at": "2026-09-20T08:56:05+00:00",
   "icon": "plate",
   "image": "e98a1914f2cc.webp",
-  "ingredients": "chicken, oil, salt pepper, gochujang chili paste, liquid coconut aminos, ginger, garlic, sugar,",
+  "ingredients": "HALAL chicken, oil, salt pepper, gochujang chili paste, liquid coconut aminos, ginger, garlic, sugar,",
   "is_station": false,
   "judge": {
    "at": "2026-09-27T04:48:37+00:00",
@@ -41014,7 +41268,7 @@
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
-  "prompt": "Korean Gochujang Chicken, tender cooked chicken, succulent poultry texture, made with chicken, salt pepper, gochujang chili paste, liquid coconut aminos, ginger, garlic, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt": "Korean Gochujang Chicken, tender cooked chicken, succulent poultry texture, made with HALAL chicken, salt pepper, gochujang chili paste, liquid coconut aminos, ginger, garlic, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "prompt_rev": 3,
   "seed": 3918141716,
   "station_only": false,
@@ -41235,7 +41489,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A white bowl filled with thin-cut fried potato strips."
   },
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-07",
   "min_order": 1,
   "model": "sdxl",
   "name": "French Fries",
@@ -41522,14 +41776,14 @@
   "generated_at": "2026-10-10T20:16:15+00:00",
   "icon": "plate",
   "image": "ecbebfcdae1d.webp",
-  "ingredients": "cauliflower, Frank's hot sauce, smoked paprika, garlic, powder, onion powder, all-purpose flour, oat milk, butter substitute, maple syrup, salt, and pepper",
+  "ingredients": "cauliflower, garbanzo flour, GF breadcrumbs, onion powder, garlic powder, chicken seasoning, Cajun seasoning, corn starch, oat milk, apple cider vinegar, buffalo sauce",
   "is_station": false,
   "judge": {
    "at": "2026-10-10T20:16:15+00:00",
    "judge": "gemma-4-26b-a4b-it",
    "seen": "Fried orange-colored cauliflower florets topped with a white sauce and chopped green onions on a white plate."
   },
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-07",
   "min_order": 1,
   "model": "sdxl",
   "name": "Buffalo Cauliflower",
@@ -41537,11 +41791,12 @@
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
-  "prompt": "Buffalo Cauliflower, made with cauliflower, Frank's hot sauce, smoked paprika, garlic, powder, all-purpose flour, oat milk, butter substitute, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt": "Buffalo Cauliflower, made with cauliflower, GF breadcrumbs, chicken seasoning, Cajun seasoning, oat milk, buffalo sauce, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "prompt_rev": 9,
   "seed": 3971923917,
   "station_only": false,
   "tags": [
+   "gluten-free",
    "vegan"
   ]
  },
@@ -41739,7 +41994,7 @@
    "judge": "claude-sonnet",
    "seen": "A white bowl of crumbled tofu simmered in a red-brown chili-style sauce, garnished with fresh green leaves and herbs."
   },
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-10",
   "min_order": 1,
   "model": "sdxl",
   "name": "Tofu Sofritas",
@@ -42073,7 +42328,7 @@
   "image": "eecde495ccdd.webp",
   "ingredients": "seasonal vegetables, oil blend, salt, pepper",
   "is_station": false,
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-10",
   "min_order": 0,
   "model": "sdxl",
   "name": "Seasonal Roasted Vegetables",
@@ -42366,8 +42621,8 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A stack of several flat, round, toasted unleavened breads on a white plate."
   },
-  "last_seen": "2026-10-29",
-  "min_order": 7,
+  "last_seen": "2026-12-08",
+  "min_order": 4,
   "model": "sdxl",
   "name": "Wheat Tortilla",
   "needs_image": true,
@@ -42727,6 +42982,24 @@
   "tags": [
    "vegetarian"
   ]
+ },
+ "f1028830bf10": {
+  "category": "beef",
+  "first_seen": "2026-12-04",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "ground beef and mushroom blend, onions, green onions, kombu, shiitake mushrooms, mushroom seasoning, tamari sauce, sugar, seasoned rice vinegar, apple juice, water, steamed rice, eggs, canola/olive oil blend",
+  "is_station": false,
+  "last_seen": "2026-12-04",
+  "min_order": 0,
+  "name": "Asian Beef Rice Bowl",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, lamb, mutton, chicken, chicken breast, turkey, raw rice, uncooked rice, dry rice grains, raw grains, sack of rice, paddy, field, raw rice, uncooked rice, dry rice grains, dry grains, uncooked, sack of rice, burlap sack, grain field, paddy, bulk rice, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 0,
+  "prompt": "Asian Beef Rice Bowl, tender cooked beef, succulent meat texture, rich caramelized sear, made with ground beef and mushroom blend, onions, green onions, kombu, shiitake mushrooms, mushroom seasoning, tamari sauce, seasoned rice vinegar, appetizing food photography, served in a simple white ceramic bowl, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "station_only": false,
+  "tags": []
  },
  "f11feb189299": {
   "category": "poultry",
@@ -43394,7 +43667,7 @@
   "image": "f56fa8c01e3f.webp",
   "ingredients": "Chef's Line gluten-free bread, Daiya sliced cheddar cheese, non allergen plant based butter Tomato, tomato paste, red onion, coconut milk, basil, veg base, salt",
   "is_station": false,
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-09",
   "min_order": 3,
   "model": "sdxl",
   "name": "Grilled Cheese & Tomato Basil Soup",
@@ -43448,7 +43721,7 @@
   "image": "f5ae57e18c42.webp",
   "ingredients": "white rice, salt",
   "is_station": false,
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-09",
   "min_order": 2,
   "model": "sdxl",
   "name": "Steamed Rice",
@@ -43944,7 +44217,7 @@
   "image": "f88b2185e9f0.webp",
   "ingredients": "enriched wheat flour, sugar, soybean oil, leavings, buckwheat flour, buttermilk (milk), natural flavors, artificial flavors, wheat bran, rice flour, yellow corn flour, whole oat flour, whey (milk), whole egg, salt, dextrose, wheat starch, natural flavors, artificial flavor, malted barley flour, lactic acid",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 2,
   "model": "sdxl",
   "name": "Waffles",
@@ -44231,7 +44504,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A green herb stew containing small yellow potatoes and red kidney beans, topped with fresh parsley."
   },
-  "last_seen": "2026-11-02",
+  "last_seen": "2026-12-07",
   "min_order": 1,
   "model": "sdxl",
   "name": "Ghormeh Sabzi",
@@ -44376,7 +44649,7 @@
    "judge": "claude-sonnet",
    "seen": "A white bowl of whole pinto beans in brothy bean liquid topped with fresh cilantro leaves, with a second bowl of beans and more cilantro and dried chiles beside it."
   },
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-12-08",
   "min_order": 1,
   "model": "sdxl",
   "name": "Frijoles Pintos",
@@ -44400,7 +44673,7 @@
   "image": null,
   "ingredients": "Seasonal Assortment of Fresh Vegetables, Salads, Beans, Whole Grains, Hard Boiled Eggs, Baked Chicken, Tofu, Hummus, Spinach",
   "is_station": false,
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "min_order": 2,
   "name": "Performance Bar",
   "needs_image": false,
@@ -44425,7 +44698,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A bowl of chicken noodle soup with peas and sliced carrots in a clear broth."
   },
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-07",
   "min_order": 5,
   "model": "sdxl",
   "name": "Chicken Noodle Soup",
@@ -45121,7 +45394,7 @@
    "judge": "gemma-4-26b-a4b-it",
    "seen": "A burger with a green patty, melted orange cheese, and lettuce on a sesame seed bun."
   },
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-07",
   "min_order": 5,
   "model": "sdxl",
   "name": "Turkey Burger with Bun",
@@ -45249,6 +45522,27 @@
   "prompt": "Creole Succotash, made with corn, lima beans, bell peppers, onions, tomatoes, celery, garlic, paprika, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "prompt_rev": 5,
   "seed": 4289341215,
+  "station_only": false,
+  "tags": [
+   "gluten-free",
+   "vegan"
+  ]
+ },
+ "ffaee5ecf603": {
+  "category": "vegan",
+  "first_seen": "2026-12-07",
+  "icon": "plate",
+  "image": null,
+  "ingredients": "oil, ginger, garlic, oyster mushroom, chicken seasoning, sunflower cream butter, liquid coconut aminos, maple syrup, rice vinegar, Sichuan peppercorns, chili oil, rice noodles, kale, green onions",
+  "is_station": false,
+  "last_seen": "2026-12-10",
+  "min_order": 3,
+  "name": "Spicy Dandan Noodles",
+  "needs_image": true,
+  "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
+  "placeholder": false,
+  "priority": 1,
+  "prompt": "Spicy Dandan Noodles, made with ginger, garlic, oyster mushroom, chicken seasoning, sunflower cream butter, liquid coconut aminos, maple syrup, Sichuan peppercorns, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
   "station_only": false,
   "tags": [
    "gluten-free",

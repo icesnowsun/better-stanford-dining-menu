@@ -4,6 +4,10 @@
    "en": "Char Siu Pork",
    "zh": "广式叉烧肉"
   },
+  "001a21268638": {
+   "en": "Salsa Mexicana",
+   "zh": "墨西哥莎莎酱"
+  },
   "0049d73a4656": {
    "en": "Barbecue Chicken wings",
    "zh": "烧烤鸡翅"
@@ -383,6 +387,10 @@
   "11fa78f982ba": {
    "en": "Lemon Garlic Cajun Chicken",
    "zh": "柠檬蒜香卡真鸡"
+  },
+  "120401ec2642": {
+   "en": "Creole Spiced Chicken",
+   "zh": "克里奥尔风味香料鸡"
   },
   "1233569a618a": {
    "en": "California Cobb Salad",
@@ -1936,6 +1944,10 @@
    "en": "Hawaiian Macaroni Salad",
    "zh": "夏威夷通心粉沙拉"
   },
+  "4e7cf253d68c": {
+   "en": "Fruited Couscous",
+   "zh": "水果库斯库斯"
+  },
   "4e7fbd0d3520": {
    "en": "SEARED COD VERACRUZ STYLE",
    "zh": "墨西哥风味煎鳕鱼"
@@ -2380,6 +2392,10 @@
    "en": "Cheesy Tater Tots",
    "zh": "芝士薯球"
   },
+  "62e3c5036ce0": {
+   "en": "Ancho Turkey",
+   "zh": "安乔辣椒火鸡"
+  },
   "62f88fb2423c": {
    "en": "Korean Spicy Cucumber Salad",
    "zh": "韩式辣黄瓜沙拉"
@@ -2744,6 +2760,10 @@
    "en": "Kale Caesar Salad",
    "zh": "羽衣甘蓝凯撒沙拉"
   },
+  "73c59dcc7100": {
+   "en": "Tofu Stir Fry",
+   "zh": "小炒豆腐"
+  },
   "73f3ade2bfb7": {
    "en": "Al Pastor Pork Burrito",
    "zh": "墨西哥烤猪肉卷饼"
@@ -2831,6 +2851,10 @@
   "77c88c2fc33e": {
    "en": "Sun-Dried Tomato Gruyere Quiche",
    "zh": "日晒番茄格鲁耶尔芝士蛋饼"
+  },
+  "77df8512745a": {
+   "en": "Vegetable & Tofu Stir-Fry",
+   "zh": "蔬菜炒豆腐"
   },
   "786074cf1eea": {
    "en": "Italian Sausage Crumble",
@@ -3476,6 +3500,10 @@
    "en": "Street Tacos, Beef or Chicken with Salsa, Crema, Pico de Gallo, Guacamole and Pickled Cabbage",
    "zh": "街头塔可（牛肉或鸡肉）配莎莎酱、奶油、波科德加洛、牛油果酱及腌卷心菜"
   },
+  "9039d7617cec": {
+   "en": "Coconut Curry Chicken",
+   "zh": "椰香咖喱鸡"
+  },
   "90df5dee67e5": {
    "en": "Chicken Piccata",
    "zh": "柠檬奶油鸡片"
@@ -3808,6 +3836,10 @@
    "en": "Mojo Tofu",
    "zh": "莫霍酱豆腐"
   },
+  "9d745b04cee6": {
+   "en": "Hawaiian Pizza",
+   "zh": "夏威夷披萨"
+  },
   "9d8e9baf37aa": {
    "en": "Garlic Herb Spaghetti",
    "zh": "蒜香草意大利面"
@@ -3991,6 +4023,10 @@
   "a44a9171eec0": {
    "en": "Roasted Chayote Squash",
    "zh": "烤佛手瓜"
+  },
+  "a470021e4852": {
+   "en": "Kettle Cooked Potato Chips",
+   "zh": "手工风味薯片"
   },
   "a4c19062c365": {
    "en": "Creole Meatloaf",
@@ -4472,6 +4508,10 @@
    "en": "Harvest Quinoa Salad",
    "zh": "时蔬藜麦沙拉"
   },
+  "b57adc02bf83": {
+   "en": "Mashed Potatoes with Chives",
+   "zh": "葱香土豆泥"
+  },
   "b5c82d78c302": {
    "en": "Golden Cilantro Rice",
    "zh": "黄金香菜饭"
@@ -4535,6 +4575,10 @@
   "b7e00f9bee4b": {
    "en": "Fried Fish Taco Bar",
    "zh": "炸鱼塔可窗口"
+  },
+  "b803ea841a40": {
+   "en": "NY Steak & Crispy Mushrooms",
+   "zh": "纽约牛排配脆蘑菇"
   },
   "b83eb4dece62": {
    "en": "Sauteed Garlic Broccolini",
@@ -5024,6 +5068,10 @@
    "en": "Brioche Stuffing",
    "zh": "布里欧修面包填料"
   },
+  "ca698759609c": {
+   "en": "Dutch Crunch Roll",
+   "zh": "荷兰脆皮面包卷"
+  },
   "cb302502718a": {
    "en": "Squash Medley Tacos",
    "zh": "什锦西葫芦塔可"
@@ -5179,6 +5227,10 @@
   "cfc7a7bda3f4": {
    "en": "Chilaquiles with Fried Egg",
    "zh": "墨西哥玉米饼配炸蛋"
+  },
+  "cfc83d662680": {
+   "en": "Cardinal Sage Asado Mushrooms",
+   "zh": "鼠尾草烤阿萨多蘑菇"
   },
   "cfd6ef0cb952": {
    "en": "Lemongrass Tofu & Shiitake Mushrooms",
@@ -5996,6 +6048,10 @@
    "en": "Hamburger Potato Bun",
    "zh": "土豆汉堡面包"
   },
+  "f1028830bf10": {
+   "en": "Asian Beef Rice Bowl",
+   "zh": "亚洲风味牛肉饭"
+  },
   "f11feb189299": {
    "en": "Chicken Tinga Tostada",
    "zh": "墨西哥提加辣鸡托斯塔达"
@@ -6352,6 +6408,10 @@
    "en": "Creole Succotash",
    "zh": "克里奥尔杂烩"
   },
+  "ffaee5ecf603": {
+   "en": "Spicy Dandan Noodles",
+   "zh": "香辣担担面"
+  },
   "ffbc671ba6f6": {
    "en": "Nola Dirty Rice",
    "zh": "新奥尔良脏米饭"
@@ -6569,6 +6629,7 @@
   "ancho chili pepper": "安乔辣椒",
   "ancho chili powder": "安可辣椒粉",
   "ancho chili seasoning": "安乔辣椒调味料",
+  "ancho chipotle powder": "安乔辣椒奇波雷粉",
   "anchovies": "鳀鱼",
   "anchovy": "凤尾鱼",
   "anchovy extract": "鳀鱼提取物",
@@ -7031,6 +7092,7 @@
   "chili flakes": "辣椒片",
   "chili garlic sauce": "辣椒大蒜酱",
   "chili guajillo": "瓜希略辣椒",
+  "chili oil": "辣椒油",
   "chili pasilla negro": "黑色帕西拉辣椒",
   "chili paste": "辣椒酱",
   "chili pepper": "辣椒",
@@ -7651,6 +7713,7 @@
   "grits": "玉米糊",
   "ground allspice": "小豆蔻粉",
   "ground beef": "牛绞肉",
+  "ground beef and mushroom blend": "牛肉蘑菇混合肉糜",
   "ground beef with mushroom": "蘑菇牛肉末",
   "ground black pepper": "黑胡椒粉",
   "ground chicken": "鸡肉碎",
@@ -7985,6 +8048,7 @@
   "mochi rice cake": "麻薯",
   "modified cellulose": "改性纤维素",
   "modified corn starch": "变性玉米淀粉",
+  "modified cornstarch": "变性玉米淀粉",
   "modified food starch": "变性淀粉",
   "modified tapioca starch": "改性木薯淀粉",
   "modified wheat starch": "变性小麦淀粉",
@@ -8113,6 +8177,7 @@
   "onion extract": "洋葱提取物",
   "onion juice": "洋葱汁",
   "onion powder": "洋葱粉",
+  "onion puree": "洋葱泥",
   "onion spice": "洋葱香料",
   "onion tomatillo": "洋葱酸浆果",
   "onions": "洋葱",
@@ -8445,6 +8510,7 @@
   "roasted garlic pesto sauce": "烤大蒜香醋酱",
   "roasted mushroom & tomato pasta": "烤蘑菇番茄面",
   "roasted onions": "烤洋葱",
+  "roasted pepper puree": "烤辣椒泥",
   "roasted pumpkin seeds": "烤南瓜子",
   "roasted red peppers": "烤红椒",
   "roasted red salsa": "烤红莎莎酱",
@@ -8595,6 +8661,7 @@
   "shredded lettuce": "生菜丝",
   "shrimp": "虾",
   "shrimp paste": "虾酱",
+  "sichuan peppercorns": "四川花椒",
   "silicon dioxide": "二氧化硅",
   "skim milk": "脱脂牛奶",
   "sliced beef": "牛肉片",
@@ -8750,6 +8817,7 @@
   "sundried tomatoes": "日晒番茄",
   "sunflower": "葵花籽",
   "sunflower butter": "葵花籽酱",
+  "sunflower cream butter": "葵花籽奶油黄油",
   "sunflower lecithin": "向日葵卵磷脂",
   "sunflower oil": "葵花籽油",
   "sunflower oils": "葵花籽油",
