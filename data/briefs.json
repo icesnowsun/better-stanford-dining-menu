@@ -62,6 +62,42 @@
   "vessel": "plate",
   "written_at": "2026-10-09T04:10:00+00:00"
  },
+ "001a21268638": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "tortilla chips",
+   "tacos",
+   "pureed salsa",
+   "canned salsa"
+  ],
+  "checks": [
+   {
+    "q": "Is the food a bowl of chunky chopped raw tomato salsa?",
+    "yes": true
+   },
+   {
+    "q": "Is the salsa completely pureed and smooth?",
+    "yes": false
+   },
+   {
+    "q": "Are there tortilla chips served in or alongside the salsa?",
+    "yes": false
+   }
+  ],
+  "dish": "pico de gallo",
+  "look": "fresh chunky salsa, finely diced ripe red tomatoes, finely chopped white onions, minced green serrano chilis, chopped fresh cilantro leaves, light coating of clear natural tomato juices",
+  "model": "gemini-flash-latest",
+  "name": "Salsa Mexicana",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-04T22:42:50+00:00"
+ },
  "0049d73a4656": {
   "avoid": [
    "raw chicken",
@@ -2367,6 +2403,38 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-10-18T22:30:07+00:00"
+ },
+ "120401ec2642": {
+  "avoid": [
+   "breaded fried chicken",
+   "curry sauce",
+   "shredded chicken",
+   "chicken wings",
+   "pasta",
+   "rice bowl"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item roasted spiced chicken pieces?",
+    "yes": true
+   },
+   {
+    "q": "Is the chicken deep-fried in thick breading or batter?",
+    "yes": false
+   },
+   {
+    "q": "Is the meat submerged in a creamy stew or curry sauce?",
+    "yes": false
+   }
+  ],
+  "dish": "Creole spiced roast chicken",
+  "look": "roasted bone-in chicken breast and thigh, deeply browned reddish-orange paprika and herb spice crust, glistening seasoned skin, tender juicy meat visible at the edge",
+  "model": "gemini-flash-latest",
+  "name": "Creole Spiced Chicken",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-04T22:41:32+00:00"
  },
  "1233569a618a": {
   "avoid": [
@@ -13270,6 +13338,41 @@
   "vessel": "bowl",
   "written_at": "2026-09-27T05:20:07+00:00"
  },
+ "4e7cf253d68c": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "curry stew",
+   "large vegetable chunks",
+   "raw couscous"
+  ],
+  "checks": [
+   {
+    "q": "Is the food cooked granular couscous mixed with dried fruit?",
+    "yes": true
+   },
+   {
+    "q": "Are there pieces of meat or poultry in the dish?",
+    "yes": false
+   },
+   {
+    "q": "Is the couscous swimming in a soupy liquid?",
+    "yes": false
+   }
+  ],
+  "dish": "cranberry and raisin couscous",
+  "look": "fluffy steamed semolina couscous grains, translucent diced sauteed onions, plump dark raisins, wrinkled dried ruby-red cranberries, flecks of fresh chopped mint leaves",
+  "model": "gemini-flash-latest",
+  "name": "Fruited Couscous",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-04T22:42:50+00:00"
+ },
  "4e7fbd0d3520": {
   "avoid": [
    "salmon",
@@ -16501,6 +16604,40 @@
   "vessel": "plate",
   "written_at": "2026-10-24T08:20:42+00:00"
  },
+ "62e3c5036ce0": {
+  "avoid": [
+   "whole turkey",
+   "ground turkey",
+   "shredded turkey",
+   "stuffing",
+   "cranberry sauce",
+   "gravy boat",
+   "tacos",
+   "tortillas"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item sliced poultry meat?",
+    "yes": true
+   },
+   {
+    "q": "Is the meat ground or crumbled like mince?",
+    "yes": false
+   },
+   {
+    "q": "Is there a whole uncut roast bird?",
+    "yes": false
+   }
+  ],
+  "dish": "ancho chili roast turkey",
+  "look": "thick slices of roasted turkey breast, deep reddish-brown ancho chili glaze coating the exterior, moist white meat interior, glistening rich chili paste sheen, sprinkle of chopped garlic",
+  "model": "gemini-flash-latest",
+  "name": "Ancho Turkey",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-04T22:41:32+00:00"
+ },
  "6365c6d5ff7b": {
   "avoid": [
    "meat",
@@ -18927,6 +19064,41 @@
   "vessel": "bowl",
   "written_at": "2026-10-05T10:51:19+00:00"
  },
+ "73c59dcc7100": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "noodles",
+   "rice",
+   "soup broth"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food seared tofu cubes with green beans?",
+    "yes": true
+   },
+   {
+    "q": "Are there visible pieces of meat or seafood in the stir fry?",
+    "yes": false
+   },
+   {
+    "q": "Is the tofu submerged in a watery noodle soup?",
+    "yes": false
+   }
+  ],
+  "dish": "tofu and green bean stir fry",
+  "look": "golden seared firm tofu cubes, crisp bright green whole beans, glistening savory dark black bean sauce, minced ginger and garlic flecks, fresh green cilantro garnish",
+  "model": "gemini-flash-latest",
+  "name": "Tofu Stir Fry",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-04T22:41:32+00:00"
+ },
  "73f3ade2bfb7": {
   "avoid": [
    "tacos",
@@ -19573,6 +19745,42 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-12-03T17:34:10+00:00"
+ },
+ "77df8512745a": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "white rice",
+   "noodles",
+   "raw tofu",
+   "broth soup"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a stir-fry of tofu cubes and mixed vegetables?",
+    "yes": true
+   },
+   {
+    "q": "Is there visible meat, poultry, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Is the food submerged in soup broth?",
+    "yes": false
+   }
+  ],
+  "dish": "tofu and vegetable stir-fry",
+  "look": "cubes of golden pan-fried tofu, tender-crisp broccoli florets, sliced red bell peppers, snap peas, sliced shiitake mushrooms, glossy dark brown savory glaze coating every piece, scattered sliced green onions",
+  "model": "gemini-flash-latest",
+  "name": "Vegetable & Tofu Stir-Fry",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-04T22:42:50+00:00"
  },
  "786074cf1eea": {
   "avoid": [
@@ -23736,6 +23944,38 @@
   "vessel": "plate",
   "written_at": "2026-10-27T09:37:08+00:00"
  },
+ "9039d7617cec": {
+  "avoid": [
+   "whole chicken",
+   "bone-in chicken legs",
+   "skewers",
+   "dry fried chicken",
+   "rice",
+   "naan bread"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish chicken pieces simmered in a creamy curry sauce?",
+    "yes": true
+   },
+   {
+    "q": "Is the chicken dry or breaded without a curry sauce?",
+    "yes": false
+   },
+   {
+    "q": "Is the dish served completely dry on a flat plate?",
+    "yes": false
+   }
+  ],
+  "dish": "chicken coconut curry",
+  "look": "tender bite-sized chicken chunks simmered in a creamy golden-yellow coconut curry sauce, diced potatoes, sliced carrots, tender red bell pepper strips, chopped scallions on top",
+  "model": "gemini-flash-latest",
+  "name": "Coconut Curry Chicken",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-04T22:41:32+00:00"
+ },
  "90df5dee67e5": {
   "avoid": [
    "pasta",
@@ -25669,12 +25909,13 @@
  },
  "9c00cc148f90": {
   "avoid": [
+   "salad without tortillas",
+   "cheese crumbles",
+   "cotija cheese",
    "hard shell taco",
-   "ground beef",
-   "pork",
-   "raw fish",
-   "sashimi",
    "breaded fish sticks",
+   "ground meat",
+   "raw fish",
    "flour tortilla wrap"
   ],
   "checks": [
@@ -25692,13 +25933,13 @@
    }
   ],
   "dish": "Fish tacos",
-  "look": "two warm soft yellow corn tortillas open-faced, flaked achiote-marinated grilled fish pieces, shredded green cabbage, finely diced white onion garnish",
-  "model": "gemini-3.6-flash",
+  "look": "three soft yellow corn tortillas folded into tacos, filled with flaked grilled white fish fillets showing reddish-orange spice edges, topped with shredded green cabbage, finely diced raw white onion, fresh lime wedge on the side",
+  "model": "gemini-flash-latest",
   "name": "Tacos de Pescado",
   "rev": 6,
-  "revisions": 0,
+  "revisions": 1,
   "vessel": "plate",
-  "written_at": "2026-12-03T17:34:10+00:00"
+  "written_at": "2026-12-04T23:37:00+00:00"
  },
  "9c2074f141e8": {
   "avoid": [
@@ -25978,6 +26219,39 @@
   "revisions": 1,
   "vessel": "plate",
   "written_at": "2026-09-27T07:13:56+00:00"
+ },
+ "9d745b04cee6": {
+  "avoid": [
+   "pepperoni",
+   "sausage",
+   "whole pineapple",
+   "raw dough",
+   "folded calzone",
+   "burger",
+   "pasta"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food a slice or whole flat pizza?",
+    "yes": true
+   },
+   {
+    "q": "Are there pepperoni or beef crumbles on the pizza?",
+    "yes": false
+   },
+   {
+    "q": "Is the food folded into a calzone or wrapped like a burrito?",
+    "yes": false
+   }
+  ],
+  "dish": "Hawaiian pizza",
+  "look": "golden brown baked pizza crust, melted blistered mozzarella cheese, tomato marinara sauce, diced pink ham squares, tender roasted yellow pineapple chunks, lightly caramelized edges",
+  "model": "gemini-flash-latest",
+  "name": "Hawaiian Pizza",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-04T22:41:32+00:00"
  },
  "9dcbae95ec5a": {
   "avoid": [
@@ -27156,6 +27430,42 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-12-03T17:34:10+00:00"
+ },
+ "a470021e4852": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "french fries",
+   "dip",
+   "salsa",
+   "foil bag"
+  ],
+  "checks": [
+   {
+    "q": "Is the food a mound of crisp potato chips?",
+    "yes": true
+   },
+   {
+    "q": "Are the potatoes cut as french fries or wedges?",
+    "yes": false
+   },
+   {
+    "q": "Are the chips inside a branded snack bag?",
+    "yes": false
+   }
+  ],
+  "dish": "kettle-cooked potato chips",
+  "look": "a pile of thick-cut wavy kettle potato chips, golden brown and deep yellow hue, blistered bubbly crisp surface, curled crispy edges, light dusting of fine salt crystals",
+  "model": "gemini-flash-latest",
+  "name": "Kettle Cooked Potato Chips",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-04T22:42:50+00:00"
  },
  "a4c19062c365": {
   "avoid": [
@@ -30593,6 +30903,41 @@
   "vessel": "plate",
   "written_at": "2026-10-10T08:41:25+00:00"
  },
+ "b57adc02bf83": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "bacon bits",
+   "fish",
+   "shrimp",
+   "brown gravy",
+   "cheese sauce"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food creamy mashed potatoes?",
+    "yes": true
+   },
+   {
+    "q": "Is there brown gravy poured over the potatoes?",
+    "yes": false
+   },
+   {
+    "q": "Are there bacon bits or crumbled meat on top?",
+    "yes": false
+   }
+  ],
+  "dish": "mashed potatoes with chives",
+  "look": "a mound of creamy white mashed potatoes, soft swirling peaks, pool of melted golden butter in the center, generous sprinkle of finely snipped vibrant green chives",
+  "model": "gemini-flash-latest",
+  "name": "Mashed Potatoes with Chives",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-04T22:42:50+00:00"
+ },
  "b5c82d78c302": {
   "avoid": [
    "chicken",
@@ -31046,6 +31391,39 @@
   "revisions": 1,
   "vessel": "plate",
   "written_at": "2026-09-27T05:00:57+00:00"
+ },
+ "b803ea841a40": {
+  "avoid": [
+   "ground beef",
+   "burger patty",
+   "stew",
+   "gravy sauce",
+   "french fries",
+   "pasta",
+   "rice"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a seared beef steak?",
+    "yes": true
+   },
+   {
+    "q": "Is the beef ground into a patty or crumbled like mince?",
+    "yes": false
+   },
+   {
+    "q": "Is the meat served submerged in a bowl of stew?",
+    "yes": false
+   }
+  ],
+  "dish": "New York strip steak with sautéed mushrooms",
+  "look": "thick sliced seared New York strip steak, charred dark exterior, pink medium-rare center, topped with browned sautéed button and shiitake mushrooms, caramelized onions, fresh chopped parsley",
+  "model": "gemini-flash-latest",
+  "name": "NY Steak & Crispy Mushrooms",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-04T22:41:32+00:00"
  },
  "b83eb4dece62": {
   "avoid": [
@@ -34651,6 +35029,42 @@
   "vessel": "plate",
   "written_at": "2026-11-08T19:51:31+00:00"
  },
+ "ca698759609c": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "sandwich fillings",
+   "sliced bread",
+   "burger patty",
+   "butter pat"
+  ],
+  "checks": [
+   {
+    "q": "Is the item a bread roll with a crackled tiger crust?",
+    "yes": true
+   },
+   {
+    "q": "Is the roll sliced open and prepared as a sandwich?",
+    "yes": false
+   },
+   {
+    "q": "Is the bread pre-sliced into sandwich loaf slices?",
+    "yes": false
+   }
+  ],
+  "dish": "Dutch crunch roll",
+  "look": "a rounded individual bread roll, crackled mottled golden-brown rice paste crust on top, pale fissures revealing soft bread underneath, golden baked sides, smooth rounded underside",
+  "model": "gemini-flash-latest",
+  "name": "Dutch Crunch Roll",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-04T22:42:50+00:00"
+ },
  "cb302502718a": {
   "avoid": [
    "meat",
@@ -35764,6 +36178,42 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-09-27T04:33:15+00:00"
+ },
+ "cfc83d662680": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "tortilla chips",
+   "rice",
+   "cheese",
+   "sour cream"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food mushrooms in a rich red sauce?",
+    "yes": true
+   },
+   {
+    "q": "Are there visible pieces of meat, chicken, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Is the dish topped with shredded cheese or sour cream?",
+    "yes": false
+   }
+  ],
+  "dish": "Mexican chili braised mushrooms",
+  "look": "plump whole and halved mushrooms braised in a rich deep-red guajillo and ancho chili adobo sauce, stewed diced tomatoes, tender sautéed onions, glossy reddish-brown sauce coating",
+  "model": "gemini-flash-latest",
+  "name": "Cardinal Sage Asado Mushrooms",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-04T22:41:32+00:00"
  },
  "cfd6ef0cb952": {
   "avoid": [
@@ -41460,6 +41910,39 @@
   "vessel": "plate",
   "written_at": "2026-10-15T08:38:16+00:00"
  },
+ "f1028830bf10": {
+  "avoid": [
+   "beef steak",
+   "thick meat slices",
+   "noodles",
+   "sushi rolls",
+   "skewers",
+   "broth soup",
+   "lettuce wraps"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a rice bowl topped with ground or crumbled beef?",
+    "yes": true
+   },
+   {
+    "q": "Is the beef in large sliced steaks or chunks instead of crumbled mince?",
+    "yes": false
+   },
+   {
+    "q": "Is the dish served on a flat plate without a rice base?",
+    "yes": false
+   }
+  ],
+  "dish": "Japanese beef and egg rice bowl",
+  "look": "steamed white rice topped with seasoned minced ground beef and sliced shiitake mushrooms simmered in dark savory sauce, soft scrambled or poached egg in the center, sliced scallions garnish",
+  "model": "gemini-flash-latest",
+  "name": "Asian Beef Rice Bowl",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-04T22:41:32+00:00"
+ },
  "f13bc4e91841": {
   "avoid": [
    "meat",
@@ -43967,6 +44450,41 @@
   "revisions": 0,
   "vessel": "bowl",
   "written_at": "2026-09-27T08:19:18+00:00"
+ },
+ "ffaee5ecf603": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "ground pork",
+   "fish",
+   "shrimp",
+   "fried egg",
+   "clear soup broth"
+  ],
+  "checks": [
+   {
+    "q": "Is the main dish a bowl of noodles tossed with sauce, greens, and minced mushrooms?",
+    "yes": true
+   },
+   {
+    "q": "Is there ground meat such as pork or beef?",
+    "yes": false
+   },
+   {
+    "q": "Is the dish served as a clear noodle soup?",
+    "yes": false
+   }
+  ],
+  "dish": "vegan dan dan noodles",
+  "look": "cooked rice noodles, rich reddish-brown chili sauce, finely minced browned oyster mushrooms, wilted dark green kale leaves, vibrant sliced scallions, sprinkle of ground Sichuan peppercorn",
+  "model": "gemini-flash-latest",
+  "name": "Spicy Dandan Noodles",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-04T22:42:50+00:00"
  },
  "ffbc671ba6f6": {
   "avoid": [
