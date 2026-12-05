@@ -1492,6 +1492,10 @@
    "en": "Smothered Steak and Gravy",
    "zh": "牛排浇汁"
   },
+  "3c4b887fa7b0": {
+   "en": "Roasted Turmeric Tofu",
+   "zh": "姜黄烤豆腐"
+  },
   "3c4c777a6541": {
    "en": "Crispy Korean Chicken Wings",
    "zh": "韩式脆皮鸡翅"
@@ -2544,6 +2548,10 @@
    "en": "Curry Chicken",
    "zh": "咖喱鸡"
   },
+  "69c4c2d46c43": {
+   "en": "Sweet & Sour Tofu",
+   "zh": "糖醋豆腐"
+  },
   "69dd99e63b55": {
    "en": "Steamed Bok Choy",
    "zh": "清蒸小白菜"
@@ -3444,6 +3452,10 @@
    "en": "Lemon Herbed Chicken",
    "zh": "柠檬香草鸡"
   },
+  "8f00389e40df": {
+   "en": "Garlic Napa Cabbage",
+   "zh": "蒜蓉大白菜"
+  },
   "8f0329f6beea": {
    "en": "Fried Fish Plate",
    "zh": "炸鱼拼盘"
@@ -3907,6 +3919,10 @@
   "9fbf83fc6102": {
    "en": "Beef Nihari",
    "zh": "牛肉尼哈里咖喱"
+  },
+  "9fc448974c4a": {
+   "en": "Spicy Fried Cauliflower",
+   "zh": "香辣炸花菜"
   },
   "9fc7014a8431": {
    "en": "Herb-Marinated Lemon Tofu",
@@ -4420,6 +4436,10 @@
    "en": "Coconut Rice",
    "zh": "椰子饭"
   },
+  "b1f4622c8aef": {
+   "en": "Sundried Tomato Tortellini",
+   "zh": "日晒番茄意式饺子"
+  },
   "b21b97379996": {
    "en": "Huevos Rancheros",
    "zh": "墨西哥农场风味蛋"
@@ -4483,6 +4503,10 @@
   "b4548565ca34": {
    "en": "Crispy Fish Sandwich",
    "zh": "酥脆炸鱼三明治"
+  },
+  "b471a8bfd4c6": {
+   "en": "Turmeric Roasted Chicken",
+   "zh": "姜黄烤鸡"
   },
   "b475ab3bada9": {
    "en": "Sweet & Spicy Chicken",
@@ -4631,6 +4655,10 @@
   "b9fa6e1de1d6": {
    "en": "Salsa Roja",
    "zh": "红莎莎酱"
+  },
+  "ba27e63e152b": {
+   "en": "Chicken Wings with Green Sauce",
+   "zh": "青酱鸡翅"
   },
   "ba352d0b24ee": {
    "en": "Citrus Roasted Root Vegetables",
@@ -5212,6 +5240,10 @@
    "en": "Homestyle Chicken Soup",
    "zh": "家常鸡汤"
   },
+  "ced5b9c8b10c": {
+   "en": "Summer French Toast",
+   "zh": "夏季法式吐司"
+  },
   "ced668d6aecc": {
    "en": "S'mores Bar",
    "zh": "S'mores 烤棉花糖甜点吧"
@@ -5728,6 +5760,10 @@
    "en": "Creole Shrimp",
    "zh": "克里奥尔风味虾"
   },
+  "e5996cae8dea": {
+   "en": "Red Beans & Rice",
+   "zh": "红豆饭"
+  },
   "e5b335e732a5": {
    "en": "Honey Thyme Glazed Carrots",
    "zh": "蜜汁百里香胡萝卜"
@@ -5960,6 +5996,10 @@
    "en": "Seasonal Roasted Vegetables",
    "zh": "时令烤蔬菜"
   },
+  "ef10f88b4fae": {
+   "en": "Chicken with Ginger Scallion Oil",
+   "zh": "姜葱油鸡"
+  },
   "ef1552985343": {
    "en": "Chipotle Chicken",
    "zh": "奇波雷辣椒鸡"
@@ -6007,6 +6047,10 @@
   "efe63b23db6f": {
    "en": "Oyster Mushroom & Jackfruit Taquitos",
    "zh": "平菇波罗蜜塔可卷"
+  },
+  "eff6c5e93196": {
+   "en": "Roasted Chicken with Bravas Sauce",
+   "zh": "烤鸡配Bravas酱"
   },
   "f0173d429d11": {
    "en": "Caprese Focaccia Pizza",
@@ -6630,6 +6674,7 @@
   "ancho chili powder": "安可辣椒粉",
   "ancho chili seasoning": "安乔辣椒调味料",
   "ancho chipotle powder": "安乔辣椒奇波雷粉",
+  "ancho dried chili pepper": "干安乔辣椒",
   "anchovies": "鳀鱼",
   "anchovy": "凤尾鱼",
   "anchovy extract": "鳀鱼提取物",
@@ -6987,6 +7032,7 @@
   "carmine": "胭脂红",
   "carne asada": "烤牛肉",
   "carnitas": "墨西哥炖猪肉",
+  "carob bean gum": "刺槐豆胶",
   "carolina rice": "卡罗莱纳大米",
   "carom seeds": "香菜籽",
   "carrageenan": "卡拉胶",
@@ -7011,6 +7057,7 @@
   "celery extract": "芹菜提取物",
   "celery leaves": "芹菜叶",
   "celery powder": "芹菜粉",
+  "celery salt": "芹菜盐",
   "celery seed": "芹菜籽",
   "celery seeds": "芹菜籽",
   "cellulose": "纤维素",
@@ -7102,6 +7149,7 @@
   "chili sauce": "辣椒酱",
   "chili seasoning": "辣椒调味料",
   "chili serrano": "塞拉诺辣椒",
+  "chilli pepper": "辣椒",
   "chimichurri": "奇米丘里酱",
   "chimichurri sauce": "奇米丘里酱",
   "chinese 5 spice": "五香粉",
@@ -7206,6 +7254,8 @@
   "contains mushrooms": "含蘑菇",
   "contains oyster extracts": "含有牡蛎提取物",
   "contains paprika oleoresin": "含辣椒油树脂",
+  "contains rennet": "含有凝乳酶",
+  "contains sunflower lecithin": "含有向日葵卵磷脂",
   "cooked black beans": "熟黑豆",
   "cooked brown rice": "熟糙米",
   "cooked italian-style beef meatballs": "熟意式牛肉丸",
@@ -7538,6 +7588,7 @@
   "flank steak": "侧腹牛排",
   "flavoring": "香精",
   "flavorings": "调味料",
+  "flaxseed meal": "亚麻籽粉",
   "flour": "面粉",
   "flour blend": "混合面粉",
   "flour tortilla": "面粉薄饼",
@@ -7903,6 +7954,7 @@
   "lasagna sheet": "千层面片",
   "latin coleslaw": "拉丁风味卷心菜沙拉",
   "lavash": "拉瓦什饼",
+  "lavender": "薰衣草",
   "leavening": "膨松剂",
   "leavening agent": "发酵剂",
   "leavening sodium bicarbonate": "发酵剂碳酸氢钠",
@@ -8234,6 +8286,7 @@
   "parmesan cheese": "帕玛森奶酪",
   "parmesan cheese blend": "帕玛森芝士混合酱",
   "parsley": "欧芹",
+  "parsley flakes": "欧芹碎",
   "parsnips": "欧防风",
   "partially hydrogenated soybean oil": "部分氢化豆油",
   "pasilla": "帕西拉辣椒",
@@ -8323,6 +8376,7 @@
   "plant forward italian sausage": "植物基意大利香肠",
   "plant powered \"eggs\"": "植物基\"鸡蛋\"",
   "plant-based \"butter\"": "植物黄油",
+  "plant-based \"butter\" spread": "植物基“黄油”涂抹酱",
   "plant-based cheese": "植物基奶酪",
   "plant-based chick'n": "植物基鸡肉",
   "plant-based egg substitute": "植物基蛋替代品",
@@ -8470,6 +8524,7 @@
   "red wine": "红葡萄酒",
   "red wine vinegar": "红酒醋",
   "red yeast rice": "红曲米",
+  "reduced fat milk": "低脂牛奶",
   "reduced iron": "还原铁",
   "refined coconut oil": "精炼椰子油",
   "refined vegetable oil": "精炼植物油",
@@ -8524,6 +8579,7 @@
   "roma tomatoes": "罗马番茄",
   "romaine lettuce": "罗马生菜",
   "romano cheese": "罗马诺奶酪",
+  "romano cheese made from sheep's milk": "羊奶制罗马诺干酪",
   "romesco sauce": "罗梅斯科酱",
   "root vegetables": "根茎蔬菜",
   "rose water": "玫瑰水",
@@ -8813,6 +8869,7 @@
   "sunchokes": "菊芋",
   "sundried tomato": "日晒番茄干",
   "sundried tomato garlic and pesto sauce": "日晒番茄大蒜青酱",
+  "sundried tomato pesto": "日晒番茄青酱",
   "sundried tomato pesto sauce": "日晒番茄香蒜酱",
   "sundried tomatoes": "日晒番茄",
   "sunflower": "葵花籽",

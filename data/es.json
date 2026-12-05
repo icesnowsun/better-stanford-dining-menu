@@ -1484,6 +1484,10 @@
    "en": "Smothered Steak and Gravy",
    "es": "Bistec en salsa"
   },
+  "3c4b887fa7b0": {
+   "en": "Roasted Turmeric Tofu",
+   "es": "Tofu asado con cúrcuma"
+  },
   "3c4c777a6541": {
    "en": "Crispy Korean Chicken Wings",
    "es": "Alitas de pollo coreanas crujientes"
@@ -2532,6 +2536,10 @@
    "en": "Curry Chicken",
    "es": "Pollo al curry"
   },
+  "69c4c2d46c43": {
+   "en": "Sweet & Sour Tofu",
+   "es": "Tofu agridulce"
+  },
   "69dd99e63b55": {
    "en": "Steamed Bok Choy",
    "es": "Bok choy al vapor"
@@ -3432,6 +3440,10 @@
    "en": "Lemon Herbed Chicken",
    "es": "Pollo con hierbas y limón"
   },
+  "8f00389e40df": {
+   "en": "Garlic Napa Cabbage",
+   "es": "Col china con ajo"
+  },
   "8f0329f6beea": {
    "en": "Fried Fish Plate",
    "es": "Plato de pescado frito"
@@ -3895,6 +3907,10 @@
   "9fbf83fc6102": {
    "en": "Beef Nihari",
    "es": "Nihari de res"
+  },
+  "9fc448974c4a": {
+   "en": "Spicy Fried Cauliflower",
+   "es": "Coliflor frita picante"
   },
   "9fc7014a8431": {
    "en": "Herb-Marinated Lemon Tofu",
@@ -4408,6 +4424,10 @@
    "en": "Coconut Rice",
    "es": "Arroz con coco"
   },
+  "b1f4622c8aef": {
+   "en": "Sundried Tomato Tortellini",
+   "es": "Tortellini con tomates secos"
+  },
   "b21b97379996": {
    "en": "Huevos Rancheros",
    "es": "Huevos rancheros"
@@ -4471,6 +4491,10 @@
   "b4548565ca34": {
    "en": "Crispy Fish Sandwich",
    "es": "Sándwich de pescado crujiente"
+  },
+  "b471a8bfd4c6": {
+   "en": "Turmeric Roasted Chicken",
+   "es": "Pollo asado con cúrcuma"
   },
   "b475ab3bada9": {
    "en": "Sweet & Spicy Chicken",
@@ -4619,6 +4643,10 @@
   "b9fa6e1de1d6": {
    "en": "Salsa Roja",
    "es": "Salsa roja"
+  },
+  "ba27e63e152b": {
+   "en": "Chicken Wings with Green Sauce",
+   "es": "Alitas de pollo con salsa verde"
   },
   "ba352d0b24ee": {
    "en": "Citrus Roasted Root Vegetables",
@@ -5200,6 +5228,10 @@
    "en": "Homestyle Chicken Soup",
    "es": "Sopa de pollo casera"
   },
+  "ced5b9c8b10c": {
+   "en": "Summer French Toast",
+   "es": "Tostadas francesas de verano"
+  },
   "ced668d6aecc": {
    "en": "S'mores Bar",
    "es": "Barra de s'mores"
@@ -5716,6 +5748,10 @@
    "en": "Creole Shrimp",
    "es": "Camarones criollos"
   },
+  "e5996cae8dea": {
+   "en": "Red Beans & Rice",
+   "es": "Frijoles rojos con arroz"
+  },
   "e5b335e732a5": {
    "en": "Honey Thyme Glazed Carrots",
    "es": "Zanahorias glaseadas con miel y tomillo"
@@ -5948,6 +5984,10 @@
    "en": "Seasonal Roasted Vegetables",
    "es": "Vegetales asados de temporada"
   },
+  "ef10f88b4fae": {
+   "en": "Chicken with Ginger Scallion Oil",
+   "es": "Pollo con aceite de jengibre y cebollín"
+  },
   "ef1552985343": {
    "en": "Chipotle Chicken",
    "es": "Pollo al chipotle"
@@ -5995,6 +6035,10 @@
   "efe63b23db6f": {
    "en": "Oyster Mushroom & Jackfruit Taquitos",
    "es": "Taquitos de setas ostra y jackfruit"
+  },
+  "eff6c5e93196": {
+   "en": "Roasted Chicken with Bravas Sauce",
+   "es": "Pollo asado con salsa brava"
   },
   "f0173d429d11": {
    "en": "Caprese Focaccia Pizza",
@@ -6607,6 +6651,7 @@
   "ancho chili powder": "chile ancho en polvo",
   "ancho chili seasoning": "sazonador de chile ancho",
   "ancho chipotle powder": "chile ancho y chipotle en polvo",
+  "ancho dried chili pepper": "chile ancho deshidratado",
   "anchovies": "anchoas",
   "anchovy": "anchoa",
   "ancient grains flour": "harina de granos ancestrales",
@@ -6972,6 +7017,7 @@
   "celery extract": "extracto de apio",
   "celery leaves": "hojas de apio",
   "celery powder": "apio en polvo",
+  "celery salt": "sal de apio",
   "celery seed": "semilla de apio",
   "celery seeds": "semillas de apio",
   "cellulose": "celulosa",
@@ -7062,6 +7108,7 @@
   "chili sauce": "salsa de chile",
   "chili seasoning": "sazonador de chile",
   "chili serrano": "chile serrano",
+  "chilli pepper": "chile",
   "chimichurri": "chimichurri",
   "chimichurri sauce": "salsa chimichurri",
   "chinese 5 spice": "cinco especias chinas",
@@ -7165,6 +7212,8 @@
   "contains mushrooms": "contiene champiñones",
   "contains oyster extracts": "contiene extractos de ostra",
   "contains paprika oleoresin": "contiene oleorresina de pimentón",
+  "contains rennet": "contiene cuajo",
+  "contains sunflower lecithin": "contiene lecitina de girasol",
   "cooked italian-style beef meatballs": "albóndigas de res estilo italiano cocidas",
   "cooked rice": "arroz cocido",
   "cooked spaetzle dumplings": "dumplings de spaetzle cocidos",
@@ -7479,6 +7528,7 @@
   "flank steak": "vacío",
   "flavoring": "saborizante",
   "flavorings": "saborizantes",
+  "flaxseed meal": "harina de linaza",
   "flour": "harina",
   "flour blend": "mezcla de harinas",
   "flour tortilla": "tortilla de harina",
@@ -7831,6 +7881,7 @@
   "lasagna sheet": "lámina de lasaña",
   "latin coleslaw": "ensalada de col latina",
   "lavash": "lavash",
+  "lavender": "lavanda",
   "leavening": "leudante",
   "leavening agent": "agente leudante",
   "leavening sodium bicarbonate": "leudante bicarbonato de sodio",
@@ -8148,6 +8199,7 @@
   "parmesan cheese": "queso parmesano",
   "parmesan cheese blend": "mezcla de queso parmesano",
   "parsley": "perejil",
+  "parsley flakes": "perejil seco",
   "parsnips": "chirivías",
   "partially hydrogenated soybean oil": "aceite de soja parcialmente hidrogenado",
   "pasilla": "pasilla",
@@ -8232,6 +8284,7 @@
   "plant forward italian sausage": "salchicha italiana a base de plantas",
   "plant powered \"eggs\"": "\"huevos\" a base de plantas",
   "plant-based \"butter\"": "\"mantequilla\" a base de plantas",
+  "plant-based \"butter\" spread": "mantequilla vegetal para untar",
   "plant-based cheese": "queso a base de plantas",
   "plant-based chick'n": "pollo a base de plantas",
   "plant-based egg substitute": "sustituto de huevo a base de plantas",
@@ -8253,6 +8306,7 @@
   "plant-forward philly \"cheesesteak\"": "philly \"cheesesteak\" a base de plantas",
   "plantain": "plátano macho",
   "plantains": "plátanos",
+  "please refer to dining hall chef or manager": "por favor consulte al chef o al gerente del comedor",
   "please refer to dining hall chef or manager for ingredient and allergen information": "consulte al chef o al gerente del comedor para obtener información sobre ingredientes y alérgenos",
   "plum": "ciruela",
   "plum jelly": "jalea de ciruela",
@@ -8373,6 +8427,7 @@
   "red wine": "vino tinto",
   "red wine vinegar": "vinagre de vino tinto",
   "red yeast rice": "arroz rojo de levadura",
+  "reduced fat milk": "leche semidescremada",
   "reduced iron": "hierro reducido",
   "refined coconut oil": "aceite de coco refinado",
   "refined vegetable oil": "aceite vegetal refinado",
@@ -8425,6 +8480,7 @@
   "roma tomatoes": "tomates roma",
   "romaine lettuce": "lechuga romana",
   "romano cheese": "queso romano",
+  "romano cheese made from sheep's milk": "queso romano hecho de leche de oveja",
   "romesco sauce": "salsa romesco",
   "root vegetables": "vegetales de raíz",
   "rose water": "agua de rosas",
@@ -8703,6 +8759,7 @@
   "sunchokes": "topinambur",
   "sundried tomato": "tomate deshidratado al sol",
   "sundried tomato garlic and pesto sauce": "salsa de pesto con ajo y tomate deshidratado al sol",
+  "sundried tomato pesto": "pesto de tomate deshidratado al sol",
   "sundried tomato pesto sauce": "salsa pesto de tomate deshidratado al sol",
   "sundried tomatoes": "tomates secados al sol",
   "sunflower": "girasol",
