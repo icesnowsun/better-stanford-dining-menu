@@ -775,14 +775,14 @@
    "pork",
    "fish",
    "shrimp",
-   "side of peas",
-   "extra peas",
-   "raw onion slices",
-   "thick pancake"
+   "soup",
+   "chutney",
+   "scrambled eggs",
+   "loose peas"
   ],
   "checks": [
    {
-    "q": "Is the main food a thin crispy folded crepe stuffed with potato masala?",
+    "q": "Is the main food a thin folded crepe?",
     "yes": true
    },
    {
@@ -795,13 +795,13 @@
    }
   ],
   "dish": "Masala Dosa",
-  "look": "stuffed golden-brown dosa crepe, large and crispy, folded, yellow turmeric-spiced mashed potato filling, visible green peas and diced onions inside the filling, filling peeking out from the edges",
-  "model": "gemma-4-26b-a4b-it",
+  "look": "Golden-brown crispy folded dosa, large thin rice crepe, mottled browned surface, chunky yellow mashed potato filling inside, soft translucent diced onions, bright green peas visible inside the potato mixture, filling peeking from open fold ends",
+  "model": "gemini-flash-latest",
   "name": "Aloo Bhaji Dosa",
   "rev": 6,
-  "revisions": 1,
+  "revisions": 2,
   "vessel": "plate",
-  "written_at": "2026-12-03T19:06:14+00:00"
+  "written_at": "2026-12-05T23:47:21+00:00"
  },
  "05f91c62f0af": {
   "avoid": [
@@ -10165,6 +10165,41 @@
   "vessel": "plate",
   "written_at": "2026-09-27T05:33:17+00:00"
  },
+ "3c4b887fa7b0": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "soup",
+   "noodles",
+   "rice"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food cooked tofu cubes?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain visible meat, poultry, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Is the tofu submerged in a liquid soup or broth?",
+    "yes": false
+   }
+  ],
+  "dish": "lemongrass turmeric roasted tofu",
+  "look": "golden-yellow pan-roasted tofu cubes, crispy seared edges, sauteed red and green bell pepper strips, caramelized onion slices, fragrant dark green thai basil leaves, glossy dark tamari glaze",
+  "model": "gemini-flash-latest",
+  "name": "Roasted Turmeric Tofu",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-05T22:26:59+00:00"
+ },
  "3c4c777a6541": {
   "avoid": [
    "raw chicken",
@@ -17548,6 +17583,41 @@
   "vessel": "bowl",
   "written_at": "2026-09-26T23:12:45+00:00"
  },
+ "69c4c2d46c43": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "white rice",
+   "fried rice",
+   "noodles"
+  ],
+  "checks": [
+   {
+    "q": "Is the main component tofu in sweet and sour sauce?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain chunks of meat, chicken, or shrimp?",
+    "yes": false
+   },
+   {
+    "q": "Is the tofu served dry without sauce?",
+    "yes": false
+   }
+  ],
+  "dish": "sweet and sour tofu",
+  "look": "crisp golden-brown tofu cubes, glossy translucent red-orange sweet and sour sauce, sauteed yellow pineapple chunks, diced red and green bell peppers, sliced orange carrots, chopped green scallions",
+  "model": "gemini-flash-latest",
+  "name": "Sweet & Sour Tofu",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-05T22:26:59+00:00"
+ },
  "69dd99e63b55": {
   "avoid": [
    "meat",
@@ -23533,6 +23603,42 @@
   "vessel": "plate",
   "written_at": "2026-10-30T12:56:00+00:00"
  },
+ "8f00389e40df": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "raw whole cabbage",
+   "kimchi",
+   "soup",
+   "noodles"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item cooked cabbage?",
+    "yes": true
+   },
+   {
+    "q": "Is there meat, poultry, or seafood mixed into the dish?",
+    "yes": false
+   },
+   {
+    "q": "Is the cabbage served floating in a soup or broth?",
+    "yes": false
+   }
+  ],
+  "dish": "stir-fried napa cabbage",
+  "look": "tender wilted napa cabbage leaves and stalks, pale green leafy ruffles, translucent white ribbed stems, slivers of minced golden garlic, fine matchsticks of fresh ginger, light glistening surface",
+  "model": "gemini-flash-latest",
+  "name": "Garlic Napa Cabbage",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-05T22:27:31+00:00"
+ },
  "8f0329f6beea": {
   "avoid": [
    "raw fish",
@@ -25909,7 +26015,8 @@
  },
  "9c00cc148f90": {
   "avoid": [
-   "salad without tortillas",
+   "corn kernels",
+   "tofu cubes",
    "cheese crumbles",
    "cotija cheese",
    "hard shell taco",
@@ -25920,7 +26027,7 @@
   ],
   "checks": [
    {
-    "q": "Is the main dish tacos containing cooked fish?",
+    "q": "Are the tacos filled with cooked fish?",
     "yes": true
    },
    {
@@ -25933,13 +26040,13 @@
    }
   ],
   "dish": "Fish tacos",
-  "look": "three soft yellow corn tortillas folded into tacos, filled with flaked grilled white fish fillets showing reddish-orange spice edges, topped with shredded green cabbage, finely diced raw white onion, fresh lime wedge on the side",
+  "look": "large flaky chunks of seared white fish showing reddish-orange spice marinade edges, piled inside three soft yellow corn tortillas, topped with finely shredded green cabbage and diced white onion, served on a plate with lime wedges",
   "model": "gemini-flash-latest",
   "name": "Tacos de Pescado",
   "rev": 6,
-  "revisions": 1,
+  "revisions": 2,
   "vessel": "plate",
-  "written_at": "2026-12-04T23:37:00+00:00"
+  "written_at": "2026-12-05T23:22:06+00:00"
  },
  "9c2074f141e8": {
   "avoid": [
@@ -26690,6 +26797,41 @@
   "revisions": 0,
   "vessel": "bowl",
   "written_at": "2026-10-05T10:46:18+00:00"
+ },
+ "9fc448974c4a": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "chicken wings",
+   "waffles",
+   "french fries"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item fried cauliflower florets?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain real chicken or meat?",
+    "yes": false
+   },
+   {
+    "q": "Is the cauliflower raw or unbattered?",
+    "yes": false
+   }
+  ],
+  "dish": "Nashville hot fried cauliflower",
+  "look": "battered deep-fried cauliflower florets, crunchy craggy dark golden crust, spicy reddish-orange chili glaze, topped with crinkle-cut dill pickle slices, flecks of chopped parsley",
+  "model": "gemini-flash-latest",
+  "name": "Spicy Fried Cauliflower",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-05T22:26:59+00:00"
  },
  "9fc7014a8431": {
   "avoid": [
@@ -30272,6 +30414,40 @@
   "vessel": "plate",
   "written_at": "2026-10-02T10:04:59+00:00"
  },
+ "b1f4622c8aef": {
+  "avoid": [
+   "spaghetti",
+   "penne",
+   "ravioli",
+   "meatballs",
+   "chicken breast",
+   "ground beef",
+   "clear broth",
+   "raw pasta"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food ring-shaped tortellini pasta?",
+    "yes": true
+   },
+   {
+    "q": "Is the pasta an elongated shape like spaghetti or penne?",
+    "yes": false
+   },
+   {
+    "q": "Is the dish served as a watery soup or broth?",
+    "yes": false
+   }
+  ],
+  "dish": "sundried tomato pesto tortellini",
+  "look": "plump ring-shaped cheese tortellini pasta, coated in thick reddish-orange sundried tomato pesto sauce, translucent diced shallots, fine dusting of grated parmesan cheese, torn fresh green basil leaves",
+  "model": "gemini-flash-latest",
+  "name": "Sundried Tomato Tortellini",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-05T22:27:31+00:00"
+ },
  "b21b97379996": {
   "avoid": [
    "meat",
@@ -30797,6 +30973,39 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-09-27T06:03:50+00:00"
+ },
+ "b471a8bfd4c6": {
+  "avoid": [
+   "curry stew",
+   "soup",
+   "rice",
+   "naan bread",
+   "yellow rice",
+   "deep-fried chicken",
+   "raw chicken"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food roasted chicken pieces?",
+    "yes": true
+   },
+   {
+    "q": "Is the chicken submerged in a soup or watery curry sauce?",
+    "yes": false
+   },
+   {
+    "q": "Is the chicken breaded and deep-fried?",
+    "yes": false
+   }
+  ],
+  "dish": "turmeric roasted chicken",
+  "look": "roasted bone-in chicken thighs, vibrant yellow-orange turmeric yogurt crust, caramelized charred spots, crisp skin, savory natural pan juices, scatter of chopped fresh cilantro",
+  "model": "gemini-flash-latest",
+  "name": "Turmeric Roasted Chicken",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-05T22:26:59+00:00"
  },
  "b475ab3bada9": {
   "avoid": [
@@ -31802,6 +32011,40 @@
   "revisions": 0,
   "vessel": "bowl",
   "written_at": "2026-10-13T20:50:13+00:00"
+ },
+ "ba27e63e152b": {
+  "avoid": [
+   "celery sticks",
+   "carrot sticks",
+   "blue cheese dressing",
+   "french fries",
+   "ranch cup",
+   "raw chicken",
+   "breading",
+   "battered wings"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item cooked chicken wings?",
+    "yes": true
+   },
+   {
+    "q": "Are the wings boneless nuggets or tenders?",
+    "yes": false
+   },
+   {
+    "q": "Is the sauce red buffalo wing sauce?",
+    "yes": false
+   }
+  ],
+  "dish": "Cajun chicken wings with green sauce",
+  "look": "crispy browned cajun spiced chicken wings, drumettes and flats, reddish seasoning rub, charred edges, creamy pastel-green cilantro jalapeno sauce drizzled over top, thinly sliced green scallions",
+  "model": "gemini-flash-latest",
+  "name": "Chicken Wings with Green Sauce",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-05T22:26:59+00:00"
  },
  "ba352d0b24ee": {
   "avoid": [
@@ -36079,6 +36322,42 @@
   "vessel": "bowl",
   "written_at": "2026-09-30T10:02:25+00:00"
  },
+ "ced5b9c8b10c": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "bacon",
+   "sausage",
+   "pancakes",
+   "waffles"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food slices of French toast?",
+    "yes": true
+   },
+   {
+    "q": "Is there bacon, sausage, or any breakfast meat on the plate?",
+    "yes": false
+   },
+   {
+    "q": "Are the items pancakes or waffles instead of sliced bread?",
+    "yes": false
+   }
+  ],
+  "dish": "French toast",
+  "look": "thick slices of golden-yellow French toast cut diagonally, browned griddled surface with toasted edges, soft custardy bread crumb, light dusting of powdered sugar, small pat of melting butter",
+  "model": "gemini-flash-latest",
+  "name": "Summer French Toast",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-05T22:27:31+00:00"
+ },
  "ced668d6aecc": {
   "avoid": [
    "marshmallows on skewers",
@@ -39666,6 +39945,41 @@
   "vessel": "plate",
   "written_at": "2026-10-02T10:09:55+00:00"
  },
+ "e5996cae8dea": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "andouille sausage",
+   "ham hock",
+   "bacon"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food red beans with cooked rice?",
+    "yes": true
+   },
+   {
+    "q": "Are there slices of sausage or chunks of meat?",
+    "yes": false
+   },
+   {
+    "q": "Is the dish a dry rice pilaf without stewed beans?",
+    "yes": false
+   }
+  ],
+  "dish": "Louisiana red beans and rice",
+  "look": "thick creamy simmered red kidney bean stew, tender whole and mashed beans, rich brick-red tomato gravy, diced cooked onions and bell peppers, mound of fluffy white rice, chopped fresh parsley",
+  "model": "gemini-flash-latest",
+  "name": "Red Beans & Rice",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-05T22:26:59+00:00"
+ },
  "e5b335e732a5": {
   "avoid": [
    "meat",
@@ -41248,6 +41562,39 @@
   "vessel": "plate",
   "written_at": "2026-10-21T09:04:04+00:00"
  },
+ "ef10f88b4fae": {
+  "avoid": [
+   "fried chicken",
+   "breaded chicken",
+   "noodles",
+   "rice",
+   "soup broth",
+   "dumplings",
+   "stir fry vegetables"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food sliced cooked chicken?",
+    "yes": true
+   },
+   {
+    "q": "Is the chicken deep-fried or breaded?",
+    "yes": false
+   },
+   {
+    "q": "Is the chicken submerged in soup broth?",
+    "yes": false
+   }
+  ],
+  "dish": "Cantonese ginger scallion chicken",
+  "look": "sliced poached chicken breast and thigh meat, pale tender flesh, warm aromatic minced ginger and green scallion oil spooned over top, flecks of fresh red chili, dark tamari sauce pooling beneath",
+  "model": "gemini-flash-latest",
+  "name": "Chicken with Ginger Scallion Oil",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-05T22:26:59+00:00"
+ },
  "ef1552985343": {
   "avoid": [
    "tortilla",
@@ -41600,6 +41947,39 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-10-16T18:54:33+00:00"
+ },
+ "eff6c5e93196": {
+  "avoid": [
+   "patatas bravas",
+   "french fries",
+   "potatoes",
+   "pasta",
+   "rice",
+   "shredded chicken",
+   "battered chicken"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a piece of roasted chicken?",
+    "yes": true
+   },
+   {
+    "q": "Are fried potatoes or fries the main component?",
+    "yes": false
+   },
+   {
+    "q": "Is the meat shredded or minced?",
+    "yes": false
+   }
+  ],
+  "dish": "roasted chicken with bravas sauce",
+  "look": "roasted bone-in chicken quarter, golden-brown crispy skin, rich reddish-orange smoky bravas tomato sauce spooned over the meat, gloss of savory pan juices, sprinkle of chopped fresh parsley",
+  "model": "gemini-flash-latest",
+  "name": "Roasted Chicken with Bravas Sauce",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-05T22:26:59+00:00"
  },
  "f0173d429d11": {
   "avoid": [
