@@ -2570,6 +2570,42 @@
   "vessel": "plate",
   "written_at": "2026-11-29T22:17:06+00:00"
  },
+ "127de209fdec": {
+  "avoid": [
+   "meat",
+   "bacon",
+   "sausage",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "waffles",
+   "crepes"
+  ],
+  "checks": [
+   {
+    "q": "Are the main items cooked pancakes?",
+    "yes": true
+   },
+   {
+    "q": "Are there strips of bacon or breakfast meats on the plate?",
+    "yes": false
+   },
+   {
+    "q": "Are the items waffles or crepes instead of pancakes?",
+    "yes": false
+   }
+  ],
+  "dish": "blueberry pancakes",
+  "look": "a stack of three golden-brown round multigrain pancakes, visible cooked dark purple blueberries studded throughout, textured surface with visible flecks of whole grains, melting square pat of yellow butter on the warm top pancake",
+  "model": "gemini-flash-latest",
+  "name": "Multigrain Blueberry Pancakes",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-06T22:29:14+00:00"
+ },
  "12913259bfbe": {
   "avoid": [
    "sandwich bun",
@@ -35280,10 +35316,10 @@
    "pork",
    "fish",
    "shrimp",
-   "sandwich fillings",
-   "sliced bread",
-   "burger patty",
-   "butter pat"
+   "sauce",
+   "seeds",
+   "smooth crust",
+   "sandwich fillings"
   ],
   "checks": [
    {
@@ -35300,13 +35336,13 @@
    }
   ],
   "dish": "Dutch crunch roll",
-  "look": "a rounded individual bread roll, crackled mottled golden-brown rice paste crust on top, pale fissures revealing soft bread underneath, golden baked sides, smooth rounded underside",
+  "look": "tiger bread roll with prominent cracked Dutch crunch topping, deeply fractured variegated golden-brown crispy rice paste crust, pale yellow crevasses between raised crunchy geometric patches, golden-baked rounded individual bread bun, matte dry surface, rustic artisan texture",
   "model": "gemini-flash-latest",
   "name": "Dutch Crunch Roll",
   "rev": 6,
-  "revisions": 0,
+  "revisions": 1,
   "vessel": "plate",
-  "written_at": "2026-12-04T22:42:50+00:00"
+  "written_at": "2026-12-06T23:24:28+00:00"
  },
  "cb302502718a": {
   "avoid": [
