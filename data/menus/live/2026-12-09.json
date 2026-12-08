@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "scraped_at": "2026-12-06T14:24:00-08:00",
+ "scraped_at": "2026-12-07T20:28:37-08:00",
  "halls": {
   "arrillaga": {
    "Breakfast": [
@@ -1078,18 +1078,19 @@
    ],
    "Dinner": [
     {
-     "name": "Hawaiian Teriyaki Short Ribs",
-     "recipe_id": "HawShortRibs1",
+     "name": "Chicken Katsu Curry",
+     "recipe_id": "4094509",
      "description": "",
-     "ingredients": "[HALAL] beef short ribs, teriyaki sauce (tamari [soy], pineapple juice, brown sugar, ginger, garlic, apple cider vinegar, cornstarch, sesame oil), ginger, green onions, orange juice, orange zest, garlic, jalapeño, toasted sesame seeds, olive/canola oil blend, salt, black pepper",
+     "ingredients": "chicken , mushroom, jasmine rice, cole slaw, curry powder, dairy cream, carrot, celery and onion mix, flour, garlic, ginger, tamari, demi glace sauce, bread crumb, worcestershire sauce, mayonnaise, eggs, dark brown sugar, red pepper flake",
      "allergens": [
-      "SESAME",
-      "SOY"
+      "EGG",
+      "FISH",
+      "MILK",
+      "SOY",
+      "WHEAT"
      ],
      "trace_allergens": [],
-     "tags": [
-      "gluten-free"
-     ],
+     "tags": [],
      "order": 0
     },
     {
@@ -2903,6 +2904,37 @@
       "vegetarian"
      ],
      "order": 15
+    },
+    {
+     "name": "Chicken Tinga Tostada",
+     "recipe_id": "3514990",
+     "description": "",
+     "ingredients": "[HALAL] chicken tinga (chicken, tinga sauce (onions, pasilla chili, tomatoes, garlic, chipotle, bell peppers), adobo mix (oregano, cumin seed, cloves, allspice, garlic, onions, ancho chili, guajillo chili, guajillo), tostada shell, refried beans (beans, salt, water [soy]), salsa roja (garlic, onions, jalapeno, puya chili, cilantro, lime juice, salt, beets, tomatoes), mexican crema (milk), avocado, canola/olive oil blend",
+     "allergens": [
+      "MILK",
+      "SOY",
+      "WHEAT"
+     ],
+     "trace_allergens": [],
+     "tags": [
+      "vegetarian"
+     ],
+     "order": 16
+    },
+    {
+     "name": "Soyrizo Cauliflower Tinga Tostada",
+     "recipe_id": "SoyrizoCauliTost1",
+     "description": "",
+     "ingredients": "cauliflower, soyrizo (soy), tomatoes, onions, garlic, chipotle peppers, adobo sauce, vegetable soup base, cumin, oregano, paprika, olive/canola oil blend, salt, black pepper",
+     "allergens": [
+      "SOY"
+     ],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ],
+     "order": 17
     }
    ]
   },
@@ -4644,11 +4676,13 @@
      "order": 0
     },
     {
-     "name": "Beyond Italian Sausage & Peppers",
-     "recipe_id": "1223210",
+     "name": "Beyond Bolognese Pasta Bake",
+     "recipe_id": "1231123",
      "description": "",
-     "ingredients": "oil, garlic, onion, crushed tomatoes, bell peppers, Italian seasoning, veg base, grape juice, red pepper flakes, plant forward Italian sausage",
-     "allergens": [],
+     "ingredients": "GF Corn Pasta, marinara sauce, beyond crumble pea protein, Italian seasoning, onion, garlic, red pepper flakes, daiya \"cheese\", oil",
+     "allergens": [
+      "COCONUT"
+     ],
      "trace_allergens": [],
      "tags": [
       "gluten-free",

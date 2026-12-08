@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "scraped_at": "2026-12-06T14:24:00-08:00",
+ "scraped_at": "2026-12-07T20:28:37-08:00",
  "halls": {
   "arrillaga": {
    "Breakfast": [
@@ -757,18 +757,15 @@
    ],
    "Dinner": [
     {
-     "name": "Chicken Parmesan",
-     "recipe_id": "4383016",
+     "name": "Garlic Herb Roasted Chicken",
+     "recipe_id": "4257219",
      "description": "",
-     "ingredients": "[HALAL] chicken, italian seasoning, garlic powder, eggs, milk, breadcrumbs, flour (wheat), mozzarella cheese, parmesan cheese (milk), canola/olive oil blend, garlic powder, italian seasoning, salt, marinara sauce (soy)",
-     "allergens": [
-      "EGG",
-      "MILK",
-      "SOY",
-      "WHEAT"
-     ],
+     "ingredients": "chicken, garlic, black pepper, salt, oregano, thyme",
+     "allergens": [],
      "trace_allergens": [],
-     "tags": [],
+     "tags": [
+      "gluten-free"
+     ],
      "order": 0
     },
     {
@@ -862,14 +859,24 @@
      "order": 6
     },
     {
-     "name": "Creole Chicken",
-     "recipe_id": "5778498",
+     "name": "Fried Catfish",
+     "recipe_id": "6383940",
      "description": "",
-     "ingredients": "chicken, creole spice",
+     "ingredients": "catfish, cornmeal, cornstarch, eggs, creole spice mix (salt, herb de provence, cumin, cayenne pepper, pepper, paprika), canola shortening, canola/olive oil blend, salt",
      "allergens": [
+      "EGG",
+      "FISH"
+     ],
+     "trace_allergens": [
+      "COCONUT",
+      "MILK",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "SOY",
+      "TREENUTS",
       "WHEAT"
      ],
-     "trace_allergens": [],
      "tags": [],
      "order": 7
     },
@@ -2330,12 +2337,11 @@
    ],
    "Dinner": [
     {
-     "name": "Chicken Parmesan",
-     "recipe_id": "4383016",
+     "name": "Spaghetti with Beef & Pork Meatballs",
+     "recipe_id": "6337932",
      "description": "",
-     "ingredients": "[HALAL] chicken, italian seasoning, garlic powder, eggs, milk, breadcrumbs, flour (wheat), mozzarella cheese, parmesan cheese (milk), canola/olive oil blend, garlic powder, italian seasoning, salt, marinara sauce (soy)",
+     "ingredients": "[NON-HALAL] meatballs (beef, pork, breadcrumbs [wheat], romano cheese [milk], garlic powder, oregano, basil, parsley, vegetable oil)spaghetti (wheat), marinara sauce (soy), salt, parsley, parmesan cheese, canola/olive oil blend",
      "allergens": [
-      "EGG",
       "MILK",
       "SOY",
       "WHEAT"
@@ -2345,18 +2351,18 @@
      "order": 0
     },
     {
-     "name": "Eggplant Parmesan",
-     "recipe_id": "4464496",
+     "name": "Vegan \"Meatballs\" in Red Sauce",
+     "recipe_id": "VGNMeatballMar1",
      "description": "",
-     "ingredients": "eggplant, mushrooms, onions, marinara sauce (soy), bread crumbs (wheat), mozzarella cheese & parmesan cheese (milk), canola/olive oil blend, oregano, pepper",
+     "ingredients": "marinara sauce (soy), meatless \"meatballs\" (pea protein, sunflower oil, coconut oil, vegetable juice, fruit juice, yeast extract, rice bran extract, sugar, onion powder, garlic powder, gum arabic, parsley, canola oil [wheat]), onions, garlic, salt, pepper",
      "allergens": [
-      "MILK",
+      "COCONUT",
       "SOY",
       "WHEAT"
      ],
      "trace_allergens": [],
      "tags": [
-      "vegetarian"
+      "vegan"
      ],
      "order": 1
     },
@@ -2434,14 +2440,16 @@
      "order": 6
     },
     {
-     "name": "Rosemary Garlic White Bean Stew",
-     "recipe_id": "RoseWhiteStew1",
+     "name": "Spaghetti Marinara",
+     "recipe_id": "SpagMarinara1",
      "description": "",
-     "ingredients": "white beans, stewed tomatoes, onions, carrots, celery, garlic, vegetable base, rosemary, bay leaf, crushed red pepper flakes, oil, salt, and pepper",
-     "allergens": [],
+     "ingredients": "spaghetti (wheat), marinara sauce (soy), olive/canola oil blend, salt",
+     "allergens": [
+      "SOY",
+      "WHEAT"
+     ],
      "trace_allergens": [],
      "tags": [
-      "gluten-free",
       "vegan"
      ],
      "order": 7

@@ -436,6 +436,10 @@
    "en": "Crimson Lentils with Spinach",
    "es": "Lentejas con espinacas"
   },
+  "13bfd9ea19d5": {
+   "en": "Edamame Dumplings",
+   "es": "Dumplings de edamame"
+  },
   "13d7bb8eea9f": {
    "en": "Mashed Sweet Potatoes (Branner)",
    "es": "Puré de camote (Branner)"
@@ -1100,6 +1104,10 @@
    "en": "Chicken Gyro",
    "es": "Gyro de pollo"
   },
+  "2cc9dc3ba695": {
+   "en": "Hot Fruit Punch with Assorted Cookies",
+   "es": "Ponche de frutas caliente con galletas surtidas"
+  },
   "2cd1bb486126": {
    "en": "Plant-Forward \"Bolognese\" Pasta",
    "es": "Pasta con boloñesa vegetal"
@@ -1524,6 +1532,10 @@
    "en": "Veggie Hot Dog",
    "es": "Hot dog vegetal"
   },
+  "3d900239d9df": {
+   "en": "Cardamom Hot Chocolate served with Cookies & Donut Holes",
+   "es": "Chocolate caliente con cardamomo con galletas y bolitas de dona"
+  },
   "3db06a960d33": {
    "en": "Ricotta Cheese & Pesto Pizza",
    "es": "Pizza de queso ricotta y pesto"
@@ -1799,6 +1811,10 @@
   "488e08982bae": {
    "en": "Truffle Parmesan Fries",
    "es": "Papas fritas con trufa y parmesano"
+  },
+  "48b87d45f2ff": {
+   "en": "Meatless \"Beef\" Crumbles",
+   "es": "Migas de \"carne\" vegetal"
   },
   "490687d05e3f": {
    "en": "Tacos De Carne Asada",
@@ -2820,6 +2836,10 @@
    "en": "Halal All-Beef Hot Dogs",
    "es": "Hot dogs de res halal"
   },
+  "765350cdec83": {
+   "en": "Spicy Dan Dan Noodles",
+   "es": "Fideos Dan Dan picantes"
+  },
   "769bc6de495a": {
    "en": "Roasted Acorn Squash",
    "es": "Calabaza de bellota asada"
@@ -3175,6 +3195,10 @@
   "8663130cf9c9": {
    "en": "Braised Red Cabbage",
    "es": "Repollo morado braseado"
+  },
+  "867d22741339": {
+   "en": "Tamales con Arroz y Frijoles",
+   "es": "Tamales con arroz y frijoles"
   },
   "86ab20d5a48c": {
    "en": "Garlic Roasted Carrots",
@@ -3903,6 +3927,10 @@
   "9fa367ebfbac": {
    "en": "Jeera Rice",
    "es": "Arroz jeera"
+  },
+  "9fb6f14d884b": {
+   "en": "Chicken Tikka Masala, Masala Vegetables, Naan Bread, Steamed Basmati Rice",
+   "es": "Chicken tikka masala, vegetales masala, pan naan y arroz basmati al vapor"
   },
   "9fbe96b1bc47": {
    "en": "Garden Salad",
@@ -4812,6 +4840,10 @@
    "en": "Grilled Tofu Patty",
    "es": "Medallón de tofu a la parrilla"
   },
+  "bf2d21cc818b": {
+   "en": "Chicken Katsu Curry",
+   "es": "Curry de pollo katsu"
+  },
   "bf2d3e810d6e": {
    "en": "Pizookie Dessert Bar",
    "es": "Barra de postres Pizookie"
@@ -5283,6 +5315,10 @@
   "d1102c756972": {
    "en": "Bolognese Sauce",
    "es": "Salsa boloñesa"
+  },
+  "d1141a2c476b": {
+   "en": "Grilled Cheese and Tomato Soup",
+   "es": "Sándwich de queso a la plancha y sopa de tomate"
   },
   "d1bf15a7c58a": {
    "en": "Vegetable Jhalfrezi",
@@ -5856,6 +5892,10 @@
    "en": "Spanish-Style Garlic Mushroom Tofu",
    "es": "Tofu con champiñones al ajo estilo español"
   },
+  "eb0e8f38e89d": {
+   "en": "S’mores Dessert",
+   "es": "Postre de s'mores"
+  },
   "eb13cc0ddf29": {
    "en": "Simmered Onions",
    "es": "Cebollas guisadas"
@@ -5951,6 +5991,10 @@
   "ed92eb2c228b": {
    "en": "Charred Corn & Okra Succotash",
    "es": "Succotash de maíz asado y okra"
+  },
+  "ee074d7bdd83": {
+   "en": "Crunchy Corn Taco Shell",
+   "es": "Taco de concha de maíz crujiente"
   },
   "ee2aeee45b10": {
    "en": "Roasted Sweet Potatoes with Chili & Lime",
@@ -6235,6 +6279,10 @@
   "f7b6d5499609": {
    "en": "Artichoke & Shiitake Mushroom Taco",
    "es": "Taco de alcachofa y champiñones shiitake"
+  },
+  "f7d100759fdc": {
+   "en": "Grilled Huli Huli Chicken",
+   "es": "Pollo huli huli a la parrilla"
   },
   "f7dce61b9b39": {
    "en": "Mongolian Beef & Broccoli Bowl",

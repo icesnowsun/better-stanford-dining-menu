@@ -436,6 +436,10 @@
    "en": "Crimson Lentils with Spinach",
    "zh": "深红色扁豆菠菜"
   },
+  "13bfd9ea19d5": {
+   "en": "Edamame Dumplings",
+   "zh": "毛豆饺"
+  },
   "13d7bb8eea9f": {
    "en": "Mashed Sweet Potatoes (Branner)",
    "zh": "红薯泥（Branner）"
@@ -1104,6 +1108,10 @@
    "en": "Chicken Gyro",
    "zh": "希腊鸡肉卷"
   },
+  "2cc9dc3ba695": {
+   "en": "Hot Fruit Punch with Assorted Cookies",
+   "zh": "热水果宾治配什锦饼干"
+  },
   "2cd1bb486126": {
    "en": "Plant-Forward \"Bolognese\" Pasta",
    "zh": "植物基“肉酱”意面"
@@ -1532,6 +1540,10 @@
    "en": "Veggie Hot Dog",
    "zh": "蔬菜热狗"
   },
+  "3d900239d9df": {
+   "en": "Cardamom Hot Chocolate served with Cookies & Donut Holes",
+   "zh": "豆蔻热巧克力配饼干及小甜甜圈"
+  },
   "3db06a960d33": {
    "en": "Ricotta Cheese & Pesto Pizza",
    "zh": "里科塔芝士香蒜披萨"
@@ -1807,6 +1819,10 @@
   "488e08982bae": {
    "en": "Truffle Parmesan Fries",
    "zh": "松露帕玛森炸薯条"
+  },
+  "48b87d45f2ff": {
+   "en": "Meatless \"Beef\" Crumbles",
+   "zh": "植物基“牛肉”碎"
   },
   "490687d05e3f": {
    "en": "Tacos De Carne Asada",
@@ -2832,6 +2848,10 @@
    "en": "Halal All-Beef Hot Dogs",
    "zh": "清真纯牛肉热狗"
   },
+  "765350cdec83": {
+   "en": "Spicy Dan Dan Noodles",
+   "zh": "香辣担担面"
+  },
   "769bc6de495a": {
    "en": "Roasted Acorn Squash",
    "zh": "烤橡果南瓜"
@@ -3187,6 +3207,10 @@
   "8663130cf9c9": {
    "en": "Braised Red Cabbage",
    "zh": "炖紫甘蓝"
+  },
+  "867d22741339": {
+   "en": "Tamales con Arroz y Frijoles",
+   "zh": "墨西哥粽配米饭豆类"
   },
   "86ab20d5a48c": {
    "en": "Garlic Roasted Carrots",
@@ -3915,6 +3939,10 @@
   "9fa367ebfbac": {
    "en": "Jeera Rice",
    "zh": "孜然饭"
+  },
+  "9fb6f14d884b": {
+   "en": "Chicken Tikka Masala, Masala Vegetables, Naan Bread, Steamed Basmati Rice",
+   "zh": "印度香料鸡丁、香料蔬菜、烤饼及香米饭"
   },
   "9fbe96b1bc47": {
    "en": "Garden Salad",
@@ -4824,6 +4852,10 @@
    "en": "Grilled Tofu Patty",
    "zh": "烤豆腐饼"
   },
+  "bf2d21cc818b": {
+   "en": "Chicken Katsu Curry",
+   "zh": "日式炸鸡排咖喱"
+  },
   "bf2d3e810d6e": {
    "en": "Pizookie Dessert Bar",
    "zh": "Pizookie 甜点吧"
@@ -5295,6 +5327,10 @@
   "d1102c756972": {
    "en": "Bolognese Sauce",
    "zh": "博洛尼亚酱"
+  },
+  "d1141a2c476b": {
+   "en": "Grilled Cheese and Tomato Soup",
+   "zh": "烤奶酪三明治配番茄汤"
   },
   "d1bf15a7c58a": {
    "en": "Vegetable Jhalfrezi",
@@ -5868,6 +5904,10 @@
    "en": "Spanish-Style Garlic Mushroom Tofu",
    "zh": "西班牙风味蒜香蘑菇豆腐"
   },
+  "eb0e8f38e89d": {
+   "en": "S’mores Dessert",
+   "zh": "S'mores 甜点"
+  },
   "eb13cc0ddf29": {
    "en": "Simmered Onions",
    "zh": "炖洋葱"
@@ -5963,6 +6003,10 @@
   "ed92eb2c228b": {
    "en": "Charred Corn & Okra Succotash",
    "zh": "炭烤玉米秋葵烩豆"
+  },
+  "ee074d7bdd83": {
+   "en": "Crunchy Corn Taco Shell",
+   "zh": "脆玉米塔可壳"
   },
   "ee2aeee45b10": {
    "en": "Roasted Sweet Potatoes with Chili & Lime",
@@ -6248,6 +6292,10 @@
    "en": "Artichoke & Shiitake Mushroom Taco",
    "zh": "朝鲜蓟香菇塔可"
   },
+  "f7d100759fdc": {
+   "en": "Grilled Huli Huli Chicken",
+   "zh": "Huli Huli 烤鸡"
+  },
   "f7dce61b9b39": {
    "en": "Mongolian Beef & Broccoli Bowl",
    "zh": "蒙古牛肉西兰花盖饭"
@@ -6511,11 +6559,13 @@
   "Boudin Bombs": "路易斯安那肉丸炸球（Boudin Bombs）",
   "Butter Chicken and Butter Vegetables with Steamed Basmati Rice and Naan Bread": "黄油咖喱鸡配黄油时蔬、印度香米饭及烤饼（Naan Bread）",
   "Buñuelos & Piloncillo Syrup": "墨西哥炸甜饼配红糖浆（Piloncillo Syrup）",
+  "Cardamom Hot Chocolate served with Cookies & Donut Holes": "豆蔻热巧克力配饼干及迷你甜甜圈",
   "Champurrado with Pan Dulce": "墨西哥巧克力糊（Champurrado）配墨西哥甜面包（Pan Dulce）",
   "Cheesy Ramen with Chili Crisp and Egg": "芝士拉面配油泼辣子和鸡蛋",
   "Chha Trob - Cambodian Minced Pork and Eggplant Stir-Fry Over Turmeric Rice": "柬埔寨碎猪肉茄子炒饭（Chha Trob）配姜黄饭",
   "Chicken & Wild Rice Soup": "鸡肉野米汤",
   "Chicken Pineapple Fried Rice": "菠萝鸡肉炒饭",
+  "Chicken Tikka Masala, Masala Vegetables, Naan Bread, Steamed Basmati Rice": "玛莎拉咖喱鸡、玛莎拉风味蔬菜、烤馕、清蒸印度香米",
   "Chicken Tikka Masala, Paneer Tikka Masala, Naan Bread, Steamed Basmati Rice": "玛莎拉咖喱鸡、玛莎拉咖喱印度奶酪（Paneer）、印度烤饼（Naan）、巴斯马蒂香米饭",
   "Chicken Wing Bar": "鸡翅自助吧",
   "Chilaquiles": "墨西哥酱汁玉米片（Chilaquiles）",
@@ -6535,9 +6585,11 @@
   "Ginger Apple Cider with Assorted Sweets": "姜味苹果汁配各式甜点",
   "Ginger Jook Bar with Chicken and Tofu": "姜味鸡肉豆腐粥档",
   "Ginger Rice Congree with Toppings: Scallions, Chili Crisp, Fried Garlic, Fried Shallot, Chicken or Tofu": "姜味生滚粥，配料：葱花、油泼辣子、炸蒜酥、炸干葱、鸡肉或豆腐",
+  "Grilled Cheese and Tomato Soup": "烤奶酪三明治配番茄汤",
   "Homemade Paletas": "手工冰棒（Paletas）",
   "Honey Citrus Glazed Pork Belly, Steamed Jasmine Rice and Roasted Broccoli": "蜜汁柑橘烤五花肉、茉莉香米饭、烤西兰花",
   "Honey Garlic Pork Belly, Steamed Jasmine Rice, Seasonal Steamed Vegetables": "蜜汁蒜香五花肉、清蒸茉莉香米、时令蒸蔬菜",
+  "Hot Fruit Punch with Assorted Cookies": "热水果宾治配什锦饼干",
   "Hot Spiced Chai Tea w/Sweet Treats": "热香料印度奶茶配甜点",
   "Hot Spiced Chai Tea with Assorted Sweet Treats": "热香料印度奶茶配精选甜点",
   "Imitation Crab Louis Lettuce Cups": "路易斯风味蟹柳生菜包",
@@ -6578,12 +6630,15 @@
   "Spam Musubi Bowl": "午餐肉饭团风味饭碗（Spam Musubi）",
   "Spiced Cider": "香料苹果酒",
   "Spiced Hot Chocolate with Churros": "香料热巧克力配西班牙油条（Churros）",
+  "Spicy Dan Dan Noodles": "香辣担担面",
   "Stewed Beef, Garlic Mashed Potatoes, Roasted Seasonal Vegetables": "炖牛肉、蒜香土豆泥、烤时蔬",
   "Street Tacos, Beef or Chicken with Salsa, Crema, Pico de Gallo, Guacamole and Pickled Cabbage": "墨西哥街头塔可（牛肉或鸡肉）、莎莎酱、奶油酱、墨西哥鲜蔬酱（Pico de Gallo）、牛油果酱、腌卷心菜",
   "Sweet And Sour Braised Chicken, Steamed Jasmine Rice and Roasted Green Beans": "糖醋焖鸡、茉莉香米饭、烤四季豆",
   "Sweet Soy Chicken, Steam Jasmine Rice, Chinese Long Beans": "照烧鸡、清蒸茉莉香米、豆角",
+  "S’mores Dessert": "烤棉花糖夹心饼干（S’mores）",
   "Tacos de Papa": "墨西哥土豆塔可",
   "Tamales": "墨西哥粽（Tamales）",
+  "Tamales con Arroz y Frijoles": "墨西哥粽（Tamales）配米饭和豆类",
   "Taquitos with Sour Cream & Salsa": "墨西哥炸卷饼（Taquitos）配酸奶油和莎莎酱",
   "Thai Basil Chicken, Steamed Jasmine Rice and Garlic Green Beans": "泰式罗勒炒鸡肉、茉莉香米饭、蒜蓉四季豆",
   "Thai Red Curry Beef with Steamed Jasmine Rice and Garlic Green Beans": "泰式红咖喱牛肉配茉莉香米饭及蒜蓉四季豆",
@@ -7058,6 +7113,7 @@
   "cayenne pepper": "卡宴辣椒粉",
   "cayenne peppers": "卡宴辣椒",
   "celery": "芹菜",
+  "celery and onion mix": "芹菜洋葱混合碎",
   "celery extract": "芹菜提取物",
   "celery leaves": "芹菜叶",
   "celery powder": "芹菜粉",
@@ -7377,9 +7433,11 @@
   "daikon": "白萝卜",
   "daikon radish": "白萝卜",
   "dairy alternative": "乳制品替代品",
+  "dairy cream": "乳脂奶油",
   "daiya \"cheese\"": "Daiya植物奶酪",
   "daiya cheese": "Daiya奶酪",
   "daiya sliced cheddar cheese": "Daiya切达干酪片",
+  "dark brown sugar": "红糖",
   "dark chicken meat": "黑鸡肉",
   "dark rye flour": "深色黑麦粉",
   "dark soy sauce": "老抽",
@@ -7462,6 +7520,7 @@
   "dried red pepper": "干红辣椒",
   "dried rosemary": "干迷迭香",
   "dried sage": "干鼠尾草",
+  "dried shiitake mushroom": "干香菇",
   "dried strawberries": "干草莓",
   "dried thyme": "干百里香",
   "dried vinegar": "醋粉",
@@ -7569,6 +7628,7 @@
   "feta cheese": "菲达奶酪",
   "fettuccini": "意大利宽面",
   "filipino adobo sauce": "菲律宾阿多波酱",
+  "filling": "馅料",
   "filling: chicken": "馅料：鸡肉",
   "filling: pork": "馅料：猪肉",
   "filling: spinach": "馅料：菠菜",
@@ -7844,6 +7904,7 @@
   "house-made red curry paste": "自制红咖喱酱",
   "huli huli chicken": "huli huli 鸡肉",
   "huli huli glaze": "huli huli 酱汁",
+  "huli huli marinade": "Huli Huli 腌料",
   "huli huli sauce": "huli huli酱",
   "hummus": "鹰嘴豆泥",
   "hungarian paprika": "匈牙利红椒粉",
@@ -8535,6 +8596,7 @@
   "refried beans": "墨西哥炒豆泥",
   "refried black beans": "豆泥黑豆",
   "refried pinto beans": "豆泥",
+  "rehydrated shiitake mushroom water": "香菇泡发水",
   "relish": "酸黄瓜酱",
   "remoulade": "雷慕拉德酱",
   "remoulade sauce": "雷莫拉酱",
