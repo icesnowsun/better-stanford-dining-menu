@@ -19030,6 +19030,40 @@
   "vessel": "plate",
   "written_at": "2026-09-27T04:53:30+00:00"
  },
+ "7042b427692e": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "dairy cheese curds",
+   "burger bun"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item french fries topped with gravy and toppings?",
+    "yes": true
+   },
+   {
+    "q": "Is there real meat or pork bacon on top?",
+    "yes": false
+   },
+   {
+    "q": "Are the fries served inside a bun or wrap?",
+    "yes": false
+   }
+  ],
+  "dish": "vegan poutine",
+  "look": "crispy golden shoestring french fries, smothered in savory brown vegetable gravy, melted vegan cheese shreds, sliced vegan hot dog rounds, diced sauteed bell peppers, chopped celery, flecks of garlic, reddish cajun spice dusting",
+  "model": "gemini-flash-latest",
+  "name": "Garlic Fries “Poutine”",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-10T05:54:13+00:00"
+ },
  "70446c063eaf": {
   "avoid": [
    "salmon",
@@ -22116,6 +22150,41 @@
   "vessel": "plate",
   "written_at": "2026-12-08T04:41:30+00:00"
  },
+ "86a7500e85d7": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "white rice",
+   "raw rice",
+   "vegetables"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish yellow-tinted cooked rice?",
+    "yes": true
+   },
+   {
+    "q": "Is the rice plain white without yellow coloring?",
+    "yes": false
+   },
+   {
+    "q": "Does the dish contain pieces of meat or seafood?",
+    "yes": false
+   }
+  ],
+  "dish": "turmeric yellow rice",
+  "look": "fluffy steamed long-grain rice grains, vibrant bright yellow turmeric color throughout, separated tender rice kernels, soft steaming texture, glistening slightly",
+  "model": "gemini-flash-latest",
+  "name": "Turmeric Rice",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-10T05:54:13+00:00"
+ },
  "86ab20d5a48c": {
   "avoid": [
    "meat",
@@ -25133,6 +25202,41 @@
   "revisions": 1,
   "vessel": "plate",
   "written_at": "2026-10-02T12:29:21+00:00"
+ },
+ "954cdc52e7e5": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "raw eggplant",
+   "rice",
+   "noodles"
+  ],
+  "checks": [
+   {
+    "q": "Is the main dish cooked eggplant and peppers coated in a dark sauce?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain meat, poultry, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Is the eggplant raw and uncooked?",
+    "yes": false
+   }
+  ],
+  "dish": "tamarind glazed eggplant and peppers",
+  "look": "tender roasted eggplant chunks, glossy dark brown tamarind chutney glaze, sauteed sliced red and green bell peppers, caramelized golden-brown edges, coated uniformly in rich sticky sauce",
+  "model": "gemini-flash-latest",
+  "name": "Tamarind Eggplant & Peppers",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-10T05:54:13+00:00"
  },
  "95932d2288db": {
   "avoid": [
@@ -41692,10 +41796,10 @@
    "pork",
    "fish",
    "shrimp",
-   "soft tortilla",
-   "burrito",
-   "filled taco",
-   "salsa"
+   "filling",
+   "toppings",
+   "corn kernels",
+   "herbs"
   ],
   "checks": [
    {
@@ -41711,14 +41815,14 @@
     "yes": false
    }
   ],
-  "dish": "hard corn taco shell",
-  "look": "a crisp golden-yellow hard corn taco shell, distinct U-shape fold, toasted corn tortilla texture with subtle blistered spots, hollow center",
-  "model": "gemini-3.6-flash",
+  "dish": "crispy corn taco shell",
+  "look": "an empty golden-yellow hard corn taco shell, wide open bare interior, visible smooth inner curve, rigid U-shape fold, toasted crunchy corn tortilla texture, tiny blistered bubbles, single cut lime wedge placed on the side",
+  "model": "gemini-3.7-flash",
   "name": "Crunchy Corn Taco Shell",
   "rev": 6,
-  "revisions": 0,
+  "revisions": 1,
   "vessel": "plate",
-  "written_at": "2026-12-08T04:41:30+00:00"
+  "written_at": "2026-12-10T07:05:24+00:00"
  },
  "ee2aeee45b10": {
   "avoid": [
@@ -44739,6 +44843,41 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-09-27T05:36:06+00:00"
+ },
+ "fd22b82f97b1": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "steak",
+   "mayonnaise",
+   "smooth puree"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a vibrant green herb sauce?",
+    "yes": true
+   },
+   {
+    "q": "Is the sauce served over a steak or cut of meat?",
+    "yes": false
+   },
+   {
+    "q": "Is the sauce a thick creamy white or pink dressing?",
+    "yes": false
+   }
+  ],
+  "dish": "chimichurri sauce",
+  "look": "finely chopped fresh green flat-leaf parsley, minced cilantro, flecks of crushed white garlic, tart red wine vinegar, vibrant emerald green loose herb sauce, glistening oily texture",
+  "model": "gemini-flash-latest",
+  "name": "Chimichurri Sauce",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-10T05:54:13+00:00"
  },
  "fd6502cd7003": {
   "avoid": [
