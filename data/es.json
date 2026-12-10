@@ -2732,6 +2732,10 @@
    "en": "Roasted Pork with Tomato Gravy",
    "es": "Cerdo asado con salsa de tomate"
   },
+  "7042b427692e": {
+   "en": "Garlic Fries “Poutine”",
+   "es": "Poutine de papas al ajo"
+  },
   "70446c063eaf": {
    "en": "Seared Cod",
    "es": "Bacalao sellado"
@@ -3200,6 +3204,10 @@
    "en": "Tamales con Arroz y Frijoles",
    "es": "Tamales con arroz y frijoles"
   },
+  "86a7500e85d7": {
+   "en": "Turmeric Rice",
+   "es": "Arroz con cúrcuma"
+  },
   "86ab20d5a48c": {
    "en": "Garlic Roasted Carrots",
    "es": "Zanahorias asadas al ajo"
@@ -3651,6 +3659,10 @@
   "94af4096b626": {
    "en": "Tandoori Style Naan",
    "es": "Pan naan estilo tandoori"
+  },
+  "954cdc52e7e5": {
+   "en": "Tamarind Eggplant & Peppers",
+   "es": "Berenjena y pimientos al tamarindo"
   },
   "957ca3154d37": {
    "en": "Pasta Marinara",
@@ -6428,6 +6440,10 @@
    "en": "All Beef Hot Dog",
    "es": "Hot dog de pura res"
   },
+  "fd22b82f97b1": {
+   "en": "Chimichurri Sauce",
+   "es": "Salsa chimichurri"
+  },
   "fd6502cd7003": {
    "en": "Philly Cheesesteak Station",
    "es": "Estación de Philly cheesesteak"
@@ -7332,6 +7348,7 @@
   "crabmeat": "carne de cangrejo",
   "cranberries": "arándanos rojos",
   "cranberry": "arándano rojo",
+  "cranberry sauce": "salsa de arándanos",
   "crawfish": "cangrejo de río",
   "cream": "crema",
   "cream & butter": "crema y mantequilla",
@@ -8207,6 +8224,7 @@
   "olives": "aceitunas",
   "olives stuffed with minced pimiento chili peppers": "aceitunas rellenas de pimiento picado",
   "onion": "cebolla",
+  "onion and oil": "cebolla y aceite",
   "onion concentrate": "concentrado de cebolla",
   "onion diced": "cebolla picada",
   "onion extract": "extracto de cebolla",
@@ -8246,6 +8264,7 @@
   "pad thai noodles": "fideos pad thai",
   "pad thai sauce": "salsa pad thai",
   "palm": "palma",
+  "palm fruit oil": "aceite de fruto de palma",
   "palm oil": "aceite de palma",
   "palm shortening": "manteca de palma",
   "palm soy": "soja de palma",
@@ -8356,6 +8375,7 @@
   "plant-based cheese": "queso a base de plantas",
   "plant-based chick'n": "pollo a base de plantas",
   "plant-based egg substitute": "sustituto de huevo a base de plantas",
+  "plant-based hotdog": "hot dog a base de plantas",
   "plant-forward \"beef\" crumbles": "desmenuzado de \"carne\" a base de plantas",
   "plant-forward \"beef\" fajitas": "fajitas de \"carne\" a base de plantas",
   "plant-forward \"beef\" strips": "tiras de \"carne\" a base de plantas",
@@ -8562,10 +8582,12 @@
   "russet potatoes": "papas russet",
   "rye flour": "harina de centeno",
   "sablefish": "sablefish",
+  "safflower oil": "aceite de cártamo",
   "saffron": "azafrán",
   "sage": "salvia",
   "sage extract": "extracto de salvia",
   "sage oil": "aceite de salvia",
+  "sal": "sal",
   "salads": "ensaladas",
   "salmon": "salmón",
   "salsa": "salsa",
@@ -8667,6 +8689,7 @@
   "shiitake mushrooms": "hongos shiitake",
   "shiitake sliced": "shiitake rebanado",
   "shishito peppers": "chiles shishito",
+  "shoestring french fries": "papas fritas tipo bastón",
   "short-grain rice": "arroz de grano corto",
   "shortening": "manteca vegetal",
   "shred carrots": "zanahorias ralladas",
@@ -8872,6 +8895,7 @@
   "tamari & white miso paste": "pasta de tamari y miso blanco",
   "tamari sauce": "salsa tamari",
   "tamarind": "tamarindo",
+  "tamarind chutney": "chutney de tamarindo",
   "tamarind concentrate": "concentrado de tamarindo",
   "tamarind paste": "pasta de tamarindo",
   "tamarind puree": "puré de tamarindo",
@@ -9022,6 +9046,7 @@
   "vegetable shortening": "manteca vegetal",
   "vegetable soup": "sopa de verduras",
   "vegetable soup base": "base para sopa de vegetales",
+  "vegetable soup broth": "caldo de sopa de verduras",
   "vegetable stock": "caldo de verduras",
   "vegetables": "vegetales",
   "vegetarian enzymes": "enzimas vegetarianas",
