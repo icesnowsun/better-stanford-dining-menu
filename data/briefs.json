@@ -34381,6 +34381,42 @@
   "vessel": "plate",
   "written_at": "2026-09-27T06:57:19+00:00"
  },
+ "c4447603315a": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "sausage",
+   "andouille sausage",
+   "fish",
+   "shrimp",
+   "hummus",
+   "puree"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a stew containing whole chickpeas?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain pieces of meat, sausage, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Is the food smooth and blended like hummus?",
+    "yes": false
+   }
+  ],
+  "dish": "Cajun chickpea stew",
+  "look": "tender whole beige chickpeas simmered in a rich reddish-brown tomato stew, chunky diced stewed red tomatoes, translucent diced onions, flecks of black pepper and dried herbs, thick savory spiced broth",
+  "model": "gemini-flash-latest",
+  "name": "Cajun Chickpea Stew",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-13T06:05:16+00:00"
+ },
  "c460a09a7385": {
   "avoid": [
    "full size hamburger patty",
