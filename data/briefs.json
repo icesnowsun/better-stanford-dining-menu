@@ -17431,6 +17431,39 @@
   "vessel": "bowl",
   "written_at": "2026-11-25T23:52:10+00:00"
  },
+ "67380b888671": {
+  "avoid": [
+   "ground beef",
+   "raw beef",
+   "skewers",
+   "t-bone steak",
+   "soup",
+   "whole uncut roast",
+   "gravy boat"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item sliced cooked meat?",
+    "yes": true
+   },
+   {
+    "q": "Is the meat ground or minced?",
+    "yes": false
+   },
+   {
+    "q": "Is the beef served as a soup or stew?",
+    "yes": false
+   }
+  ],
+  "dish": "tri-tip steak with peppercorn sauce",
+  "look": "thick slices of seared beef tri-tip steak, pink medium-rare center, dark browned crust, rich creamy brown peppercorn sauce drizzled over top, whole green peppercorns, chopped fresh parsley",
+  "model": "gemini-3.6-flash",
+  "name": "Tri Tip Steak with Peppercorn Sauce",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-26T19:50:52+00:00"
+ },
  "67c03c7cee92": {
   "avoid": [
    "fried egg",
