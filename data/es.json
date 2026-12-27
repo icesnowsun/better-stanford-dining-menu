@@ -996,6 +996,10 @@
    "en": "Veggies in Adobo Sauce",
    "es": "Vegetales en salsa adobo"
   },
+  "294ef72eea62": {
+   "en": "Creamy Blackened Tofu",
+   "es": "Tofu cremoso blackened"
+  },
   "2982efcb0387": {
    "en": "Assorted Pies",
    "es": "Pay variado"
@@ -1828,6 +1832,10 @@
    "en": "Chicken Pad Thai (FloMo)",
    "es": "Pad Thai de pollo (FloMo)"
   },
+  "49268ef6e554": {
+   "en": "Steamed Broccolini with Crispy Shallots",
+   "es": "Broccolini al vapor con chalotas crujientes"
+  },
   "4928bd35dae8": {
    "en": "Teriyaki Beef",
    "es": "Res teriyaki"
@@ -2496,6 +2504,10 @@
    "en": "Honey Butter Biscuit",
    "es": "Biscuit de mantequilla y miel"
   },
+  "67380b888671": {
+   "en": "Tri Tip Steak with Peppercorn Sauce",
+   "es": "Filete tri tip con salsa de pimienta"
+  },
   "67542e2fa979": {
    "en": "French Herb Rice Pilaf",
    "es": "Pilaf de arroz con hierbas francesas"
@@ -2863,6 +2875,10 @@
   "76de274cd428": {
    "en": "Mexican Rice",
    "es": "Arroz mexicano"
+  },
+  "76e780f433ca": {
+   "en": "Seared Salmon with Lemon Herb Butter",
+   "es": "Salmón sellado con mantequilla de limón y hierbas"
   },
   "76e925fd257c": {
    "en": "Tacos de Jamaica y Hongos",
@@ -4140,6 +4156,10 @@
    "en": "Braised Bok Choy",
    "es": "Bok choy braseado"
   },
+  "a6fb717c414c": {
+   "en": "Pollo En Barbacoa Estilo Oaxaqueño",
+   "es": "Pollo en barbacoa estilo oaxaqueño"
+  },
   "a7246fde99a0": {
    "en": "Shrimp Linguine al Limone",
    "es": "Linguine con camarones al limón"
@@ -4299,6 +4319,10 @@
   "ac9401fb87ff": {
    "en": "Magnolia Boil",
    "es": "Magnolia boil"
+  },
+  "aca6107c1a45": {
+   "en": "Balsamic Butternut Squash",
+   "es": "Calabaza butternut al balsámico"
   },
   "ace7d14ae0a3": {
    "en": "Thai Mushroom Curry with Nori",
@@ -6816,6 +6840,7 @@
   "balsamic vinegar": "vinagre balsámico",
   "bamboo shoots": "brotes de bambú",
   "banana": "plátano",
+  "banana leaf": "hoja de plátano",
   "banana leaves": "hojas de plátano",
   "bananas": "bananos",
   "banh mi baguette": "baguette banh mi",
@@ -7478,6 +7503,7 @@
   "dried garlic": "ajo deshidratado",
   "dried ginger": "jengibre seco",
   "dried guajillo chiles": "chiles guajillo secos",
+  "dried guajillo chili": "chile guajillo seco",
   "dried makrut lime": "lima kaffir deshidratada",
   "dried mushroom": "hongo seco",
   "dried onion": "cebolla deshidratada",
@@ -8191,6 +8217,7 @@
   "no soy tamari sauce": "salsa tamari sin soja",
   "non allergen plant based butter tomato": "mantequilla de tomate a base de plantas sin alérgenos",
   "non allergen vegan butter": "mantequilla vegana libre de alérgenos",
+  "non edible": "no comestible",
   "non fat milk": "leche descremada",
   "non-gmo modified food starch": "fécula de maíz modificada no transgénica",
   "non-halal": "no halal",
