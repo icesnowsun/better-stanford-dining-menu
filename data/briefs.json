@@ -6594,6 +6594,40 @@
   "vessel": "bowl",
   "written_at": "2026-11-02T11:25:41+00:00"
  },
+ "294ef72eea62": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "noodles",
+   "white tofu blocks in broth"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item sliced or slab tofu with a dark crust?",
+    "yes": true
+   },
+   {
+    "q": "Is there poultry, meat, or seafood in the dish?",
+    "yes": false
+   },
+   {
+    "q": "Is the sauce clear like soup broth?",
+    "yes": false
+   }
+  ],
+  "dish": "blackened tofu in cream sauce",
+  "look": "thick rectangular tofu slabs, charred dark cajun-spiced crust, golden-brown interior flesh, coated in a glossy rich creamy off-white oat milk sauce",
+  "model": "gemini-flash-latest",
+  "name": "Creamy Blackened Tofu",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-27T20:00:12+00:00"
+ },
  "2985e2d195ea": {
   "avoid": [
    "meat",
@@ -12658,6 +12692,41 @@
   "revisions": 1,
   "vessel": "plate",
   "written_at": "2026-11-16T22:44:56+00:00"
+ },
+ "49268ef6e554": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "broccoli florets",
+   "cheese sauce",
+   "pasta"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item whole green broccolini stems and florets?",
+    "yes": true
+   },
+   {
+    "q": "Are there standard stubby broccoli florets instead of long-stemmed broccolini?",
+    "yes": false
+   },
+   {
+    "q": "Is there any meat, bacon, or cheese sauce on top?",
+    "yes": false
+   }
+  ],
+  "dish": "steamed broccolini with fried shallots",
+  "look": "whole steamed broccolini stalks, tender slender bright green stems, dark green leafy florets, glistening with moisture, topped with a generous scatter of crispy golden-brown fried shallot rings",
+  "model": "gemini-flash-latest",
+  "name": "Steamed Broccolini with Crispy Shallots",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-27T20:00:12+00:00"
  },
  "4928bd35dae8": {
   "avoid": [
@@ -19980,6 +20049,39 @@
   "revisions": 0,
   "vessel": "bowl",
   "written_at": "2026-10-10T13:12:00+00:00"
+ },
+ "76e780f433ca": {
+  "avoid": [
+   "white fish",
+   "chicken breast",
+   "salmon patties",
+   "creamy white sauce",
+   "rice",
+   "mashed potatoes",
+   "asparagus"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a cooked salmon fillet?",
+    "yes": true
+   },
+   {
+    "q": "Is the fish white-fleshed like cod or tilapia?",
+    "yes": false
+   },
+   {
+    "q": "Does the salmon look raw or uncooked?",
+    "yes": false
+   }
+  ],
+  "dish": "pan-seared salmon with herb butter",
+  "look": "pan-seared salmon fillet, crisp golden-brown top crust, moist flaky pink-orange fish flesh, melted pool of golden herb butter with chopped dill and parsley, thin lemon wheel garnish",
+  "model": "gemini-flash-latest",
+  "name": "Seared Salmon with Lemon Herb Butter",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-27T20:00:12+00:00"
  },
  "76e925fd257c": {
   "avoid": [
@@ -28541,6 +28643,40 @@
   "vessel": "bowl",
   "written_at": "2026-09-30T20:17:36+00:00"
  },
+ "a6fb717c414c": {
+  "avoid": [
+   "tacos",
+   "tortillas",
+   "shredded beef",
+   "pork ribs",
+   "rice",
+   "beans",
+   "lime wedges",
+   "avocado slices"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item braised chicken pieces in red sauce?",
+    "yes": true
+   },
+   {
+    "q": "Is the chicken served in tacos or tortillas?",
+    "yes": false
+   },
+   {
+    "q": "Is the meat raw or pink inside?",
+    "yes": false
+   }
+  ],
+  "dish": "Oaxacan chicken barbacoa",
+  "look": "braised chicken leg quarter, coated in rich dark red-brown guajillo chili sauce, tender glistening shredded meat edges, resting on a scorched green banana leaf lining",
+  "model": "gemini-flash-latest",
+  "name": "Pollo En Barbacoa Estilo Oaxaqueño",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-27T20:00:12+00:00"
+ },
  "a7246fde99a0": {
   "avoid": [
    "tomato sauce",
@@ -29670,6 +29806,41 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-10-28T03:28:51+00:00"
+ },
+ "aca6107c1a45": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "sweet potato fries",
+   "soup",
+   "puree"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item roasted squash cubes?",
+    "yes": true
+   },
+   {
+    "q": "Is the dish pureed or a smooth soup?",
+    "yes": false
+   },
+   {
+    "q": "Is there any meat, poultry, or fish present?",
+    "yes": false
+   }
+  ],
+  "dish": "roasted balsamic butternut squash",
+  "look": "roasted butternut squash cubes, caramelized dark golden edges, vibrant orange flesh, glossy dark brown balsamic glaze, flecks of dark green fried sage leaves",
+  "model": "gemini-flash-latest",
+  "name": "Balsamic Butternut Squash",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-27T20:00:12+00:00"
  },
  "ace7d14ae0a3": {
   "avoid": [
