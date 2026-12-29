@@ -2244,6 +2244,10 @@
    "en": "Ras Malai",
    "es": "Ras malai"
   },
+  "5aa87315781c": {
+   "en": "Sweet Potato Hash",
+   "es": "Hash de camote"
+  },
   "5ae253d097e4": {
    "en": "Vietnamese Tofu",
    "es": "Tofu vietnamita"
@@ -2524,6 +2528,10 @@
    "en": "Chickpea Masala",
    "es": "Masala de garbanzos"
   },
+  "67fee729eb47": {
+   "en": "Hot Honey",
+   "es": "Miel picante"
+  },
   "680307861d74": {
    "en": "Jollof Rice",
    "es": "Arroz jollof"
@@ -2627,6 +2635,10 @@
   "6baa74529746": {
    "en": "Kung Pao Tofu",
    "es": "Tofu Kung Pao"
+  },
+  "6bc6298f5be8": {
+   "en": "Sweet Potato Waffle Fries",
+   "es": "Papas waffle de camote"
   },
   "6be9bb6705b6": {
    "en": "Pommes Gratin",
@@ -2743,6 +2755,10 @@
   "700a7bdb30a4": {
    "en": "Roasted Pork with Tomato Gravy",
    "es": "Cerdo asado con salsa de tomate"
+  },
+  "70180920b82d": {
+   "en": "Peas & Carrots",
+   "es": "Guisantes con zanahoria"
   },
   "7042b427692e": {
    "en": "Garlic Fries “Poutine”",
@@ -3792,6 +3808,10 @@
    "en": "Seasonal Fruit",
    "es": "Fruta de temporada"
   },
+  "9966408d449f": {
+   "en": "Turkey Patty",
+   "es": "Medallón de pavo"
+  },
   "998e85b27032": {
    "en": "Charred Squash with Ras el Hanout",
    "es": "Calabaza asada con ras el hanout"
@@ -4023,6 +4043,10 @@
   "a1774e128d54": {
    "en": "Corn on the Cobb",
    "es": "Mazorca de maíz"
+  },
+  "a17eaabeab96": {
+   "en": "Egg Rolls",
+   "es": "Rollitos de primavera"
   },
   "a18b04db0aac": {
    "en": "Louisiana Smoked Ribs",
@@ -4683,6 +4707,10 @@
   "b9171048e5a9": {
    "en": "Saag Kumbh",
    "es": "Saag kumbh"
+  },
+  "b91940857bdb": {
+   "en": "Garlic Roasted Brussels Sprouts",
+   "es": "Coles de Bruselas al ajo"
   },
   "b91b6ed40a40": {
    "en": "Chilaquiles",
@@ -7339,6 +7367,7 @@
   "corn dextrose": "dextrosa de maíz",
   "corn flour": "harina de maíz",
   "corn germ": "germen de maíz",
+  "corn grit": "sémola de maíz",
   "corn grits": "granos de maíz",
   "corn maltodextrin": "maltodextrina de maíz",
   "corn maltodextrins": "maltodextrinas de maíz",
@@ -7526,6 +7555,7 @@
   "dry buttermilk": "suero de leche seco",
   "dry ginger": "jengibre seco",
   "dry mango": "mango deshidratado",
+  "dry milk powder": "leche en polvo",
   "dry mustard": "mostaza seca",
   "dry oregano": "orégano seco",
   "dry red chilies": "chiles rojos secos",
@@ -7866,6 +7896,7 @@
   "herbs de provence": "hierbas de provenza",
   "hibiscus flower": "flor de hibisco",
   "high fructose corn syrup": "jarabe de maíz de alta fructosa",
+  "high oleic canola oil": "aceite de canola alto oleico",
   "hoisin": "salsa hoisin",
   "hoisin sauce": "salsa hoisin",
   "hoja santa leaves": "hojas de hoja santa",
@@ -8140,6 +8171,7 @@
   "modified corn starch": "fécula de maíz modificada",
   "modified cornstarch": "fécula de maíz modificada",
   "modified food starch": "almidón modificado",
+  "modified potato starch": "fécula de papa modificada",
   "modified tapioca starch": "fécula de tapioca modificada",
   "modified wheat starch": "fécula de trigo modificada",
   "molasses": "melaza",
@@ -8845,6 +8877,7 @@
   "spicy tomato sauce": "salsa de tomate picante",
   "spinach": "espinacas",
   "spinach powder": "espinaca en polvo",
+  "spinach ricotta filling": "relleno de espinacas y ricotta",
   "spinach tortilla": "tortilla de espinaca",
   "split black beans": "frijoles negros partidos",
   "split chickpea": "garbanzo partido",
