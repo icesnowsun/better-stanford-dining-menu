@@ -15637,6 +15637,41 @@
   "vessel": "bowl",
   "written_at": "2026-10-30T10:30:01+00:00"
  },
+ "5aa87315781c": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "fried eggs",
+   "bacon",
+   "melted cheese"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish made of diced cooked sweet potatoes?",
+    "yes": true
+   },
+   {
+    "q": "Are there fried eggs or breakfast meats on top?",
+    "yes": false
+   },
+   {
+    "q": "Are the sweet potatoes mashed into a puree?",
+    "yes": false
+   }
+  ],
+  "dish": "sweet potato hash",
+  "look": "diced sweet potato hash, roasted orange sweet potato cubes with crisp browned edges, sautéed diced green bell peppers, red bell pepper squares, sliced scallions, roasted minced garlic",
+  "model": "gemini-flash-latest",
+  "name": "Sweet Potato Hash",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-29T00:20:43+00:00"
+ },
  "5ae253d097e4": {
   "avoid": [
    "meat",
@@ -17571,6 +17606,42 @@
   "vessel": "plate",
   "written_at": "2026-09-27T05:17:39+00:00"
  },
+ "67fee729eb47": {
+  "avoid": [
+   "whole chili peppers",
+   "chili pods",
+   "dark red sauce",
+   "hot sauce bottle",
+   "barbecue sauce",
+   "ketchup",
+   "fried chicken",
+   "pizza slice",
+   "biscuits",
+   "waffles"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a thick amber-colored honey sauce?",
+    "yes": true
+   },
+   {
+    "q": "Is the sauce drizzled over chicken, pizza, or pastries?",
+    "yes": false
+   },
+   {
+    "q": "Does the liquid look like an opaque creamy dressing?",
+    "yes": false
+   }
+  ],
+  "dish": "hot honey",
+  "look": "thick golden-amber liquid honey, clear translucent golden syrup texture, glossy reflective surface, slight warm amber-orange hue, fine tiny flecks of crushed chili pepper, viscous sweet honey consistency",
+  "model": "gemini-flash-latest",
+  "name": "Hot Honey",
+  "rev": 6,
+  "revisions": 1,
+  "vessel": "bowl",
+  "written_at": "2026-12-29T01:39:17+00:00"
+ },
  "6814ebec2ce2": {
   "avoid": [
    "meat",
@@ -18316,6 +18387,41 @@
   "revisions": 0,
   "vessel": "bowl",
   "written_at": "2026-10-14T08:53:40+00:00"
+ },
+ "6bc6298f5be8": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "cheese sauce",
+   "regular yellow french fries",
+   "curly fries"
+  ],
+  "checks": [
+   {
+    "q": "Are the items lattice-cut waffle fries made of sweet potato?",
+    "yes": true
+   },
+   {
+    "q": "Are the fries standard straight-cut yellow potato fries?",
+    "yes": false
+   },
+   {
+    "q": "Are the fries covered in chili, ground beef, or cheese sauce?",
+    "yes": false
+   }
+  ],
+  "dish": "sweet potato waffle fries",
+  "look": "a mound of crisp sweet potato waffle fries, perforated lattice-cut crosshatch pattern, vibrant deep-orange color, blistered golden-brown toasted ridges, crunchy puffed exterior edges",
+  "model": "gemini-flash-latest",
+  "name": "Sweet Potato Waffle Fries",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-29T00:20:43+00:00"
  },
  "6be9bb6705b6": {
   "avoid": [
@@ -19131,6 +19237,41 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-09-27T04:53:30+00:00"
+ },
+ "70180920b82d": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "bacon",
+   "corn kernels",
+   "creamy sauce"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a mix of cooked peas and diced carrots?",
+    "yes": true
+   },
+   {
+    "q": "Are there meat chunks or bacon mixed in?",
+    "yes": false
+   },
+   {
+    "q": "Is the food submerged in a thick white soup or gravy?",
+    "yes": false
+   }
+  ],
+  "dish": "steamed peas and carrots",
+  "look": "a mixture of steamed sweet green peas and tender small-diced orange carrots, tossed together evenly, plump glossy rounded peas, soft carrot cubes, vibrant orange and green colors",
+  "model": "gemini-flash-latest",
+  "name": "Peas & Carrots",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-29T00:20:43+00:00"
  },
  "7042b427692e": {
   "avoid": [
@@ -26102,6 +26243,40 @@
   "vessel": "bowl",
   "written_at": "2026-11-01T11:41:55+00:00"
  },
+ "9966408d449f": {
+  "avoid": [
+   "burger bun",
+   "bread",
+   "cheese slice",
+   "lettuce leaf",
+   "tomato slice",
+   "beef patty",
+   "bacon strips",
+   "french fries"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a cooked poultry patty?",
+    "yes": true
+   },
+   {
+    "q": "Is the patty served inside a bun or sandwich?",
+    "yes": false
+   },
+   {
+    "q": "Is the meat pink or dark red like beef?",
+    "yes": false
+   }
+  ],
+  "dish": "grilled turkey burger patty",
+  "look": "a thick round grilled ground turkey patty, golden-brown seared crust, faint parallel grill marks, textured poultry mince surface, moist browned edges, glistening savory finish",
+  "model": "gemini-flash-latest",
+  "name": "Turkey Patty",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-29T00:20:43+00:00"
+ },
  "998e85b27032": {
   "avoid": [
    "meat",
@@ -27725,6 +27900,40 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-10-03T08:46:53+00:00"
+ },
+ "a17eaabeab96": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "rice paper spring rolls",
+   "dipping sauce bowl"
+  ],
+  "checks": [
+   {
+    "q": "Are the main items crispy fried egg rolls?",
+    "yes": true
+   },
+   {
+    "q": "Is there ground pork or meat visible in the filling?",
+    "yes": false
+   },
+   {
+    "q": "Are they wrapped in soft translucent rice paper?",
+    "yes": false
+   }
+  ],
+  "dish": "vegetable egg rolls",
+  "look": "crisp golden-brown vegetable egg rolls, diagonally sliced, blistered crunchy egg roll wrappers, visible filling of shredded green cabbage, bright orange sweet potato shreds, julienned carrots, tender bean sprouts",
+  "model": "gemini-flash-latest",
+  "name": "Egg Rolls",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-29T00:20:43+00:00"
  },
  "a18b04db0aac": {
   "avoid": [
@@ -32379,6 +32588,40 @@
   "revisions": 0,
   "vessel": "bowl",
   "written_at": "2026-10-08T10:52:45+00:00"
+ },
+ "b91940857bdb": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "bacon pieces",
+   "shredded parmesan cheese"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food roasted halved Brussels sprouts?",
+    "yes": true
+   },
+   {
+    "q": "Are there bacon bits or meat pieces mixed into the dish?",
+    "yes": false
+   },
+   {
+    "q": "Do the Brussels sprouts look raw and unroasted?",
+    "yes": false
+   }
+  ],
+  "dish": "garlic roasted Brussels sprouts",
+  "look": "halved roasted Brussels sprouts, deeply charred caramelized outer leaf edges, tender bright green cores, scattered golden minced garlic bits, light glossy sheen",
+  "model": "gemini-flash-latest",
+  "name": "Garlic Roasted Brussels Sprouts",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-29T00:20:43+00:00"
  },
  "b91b6ed40a40": {
   "avoid": [
