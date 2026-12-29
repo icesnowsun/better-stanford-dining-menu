@@ -3764,6 +3764,39 @@
   "vessel": "plate",
   "written_at": "2026-09-27T14:22:11+00:00"
  },
+ "19bea783b647": {
+  "avoid": [
+   "meat",
+   "ground pork",
+   "ground beef",
+   "chicken",
+   "fish",
+   "shrimp",
+   "noodles"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item tofu cubes in red chili sauce?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain minced pork or ground meat?",
+    "yes": false
+   },
+   {
+    "q": "Is the main item a slice of poultry or fish?",
+    "yes": false
+   }
+  ],
+  "dish": "vegan mapo tofu",
+  "look": "cubed soft white tofu, simmering spicy red chili Szechuan sauce, diced green zucchini, sliced mushrooms, chopped green onions, red chili flakes",
+  "model": "gemini-3.6-flash",
+  "name": "Mapo Tofu",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-29T22:04:08+00:00"
+ },
  "19dc59952f8c": {
   "avoid": [
    "chicken",
@@ -4146,6 +4179,39 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-09-30T20:17:36+00:00"
+ },
+ "1b7f87fd9478": {
+  "avoid": [
+   "meat",
+   "real chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "skewers"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food glazed stir-fried strips with peppers?",
+    "yes": true
+   },
+   {
+    "q": "Is the dish made of real chicken with skin or bones?",
+    "yes": false
+   },
+   {
+    "q": "Is the main item meat on skewers?",
+    "yes": false
+   }
+  ],
+  "dish": "teriyaki vegan chicken stir-fry",
+  "look": "plant-based chicken strips, dark shiny teriyaki glaze, sliced red bell peppers, sliced green bell peppers, sauteed mushrooms, sliced onions, toasted sesame seeds",
+  "model": "gemini-3.6-flash",
+  "name": "Teriyaki Meatless \"Chicken\"",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-29T22:04:08+00:00"
  },
  "1b9eb41c168b": {
   "avoid": [
@@ -8967,6 +9033,40 @@
   "vessel": "bowl",
   "written_at": "2026-09-27T04:40:44+00:00"
  },
+ "354e73832ad4": {
+  "avoid": [
+   "meat",
+   "pork",
+   "beef",
+   "chicken",
+   "fish",
+   "shrimp",
+   "raw cabbage",
+   "noodles"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food cooked stir-fried napa cabbage?",
+    "yes": true
+   },
+   {
+    "q": "Is the cabbage raw or uncooked whole heads?",
+    "yes": false
+   },
+   {
+    "q": "Are there chunks of meat or poultry in the dish?",
+    "yes": false
+   }
+  ],
+  "dish": "stir-fried napa cabbage",
+  "look": "tender stir-fried napa cabbage leaves, glistening translucent white stalks, soft leafy green tips, light mushroom gravy coating, cooked vegetable texture",
+  "model": "gemini-3.6-flash",
+  "name": "Chinese Cabbage Stir Fry",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-29T22:04:08+00:00"
+ },
  "356d32b8f0b9": {
   "avoid": [
    "meat",
@@ -10713,6 +10813,41 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-10-26T20:39:43+00:00"
+ },
+ "3e332582c90c": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "curry",
+   "gravy",
+   "raw rice"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food cooked yellow rice?",
+    "yes": true
+   },
+   {
+    "q": "Are there pieces of meat or fish mixed in?",
+    "yes": false
+   },
+   {
+    "q": "Does the rice look raw and uncooked?",
+    "yes": false
+   }
+  ],
+  "dish": "lemon rice",
+  "look": "fluffy steamed yellow rice grains, bright lemon zest ribbons, glistening rice texture, scattered green herbs, delicate lemon curl garnish",
+  "model": "gemini-3.6-flash",
+  "name": "Lemon Rice (FloMo)",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-29T22:04:08+00:00"
  },
  "3e3a996bd7b9": {
   "avoid": [
@@ -16291,6 +16426,39 @@
   "vessel": "bowl",
   "written_at": "2026-12-03T17:34:10+00:00"
  },
+ "5ee5b160f476": {
+  "avoid": [
+   "raw salmon",
+   "sushi",
+   "tofu",
+   "white fish",
+   "soup",
+   "fried fish",
+   "beef"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a piece of cooked salmon?",
+    "yes": true
+   },
+   {
+    "q": "Is the salmon raw like sushi or sashimi?",
+    "yes": false
+   },
+   {
+    "q": "Is the main item white-fleshed fish or tofu?",
+    "yes": false
+   }
+  ],
+  "dish": "baked salmon fillet",
+  "look": "baked salmon fillet, glossy orange-pink flaky flesh, golden roasted surface, crisp salmon skin, slice of fresh lemon, sprig of fresh dill",
+  "model": "gemini-3.6-flash",
+  "name": "Baked Salmon",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-29T22:04:08+00:00"
+ },
  "5f78ede6761e": {
   "avoid": [
    "meat",
@@ -17999,6 +18167,38 @@
   "vessel": "plate",
   "written_at": "2026-10-05T23:12:14+00:00"
  },
+ "69f272e59a85": {
+  "avoid": [
+   "beef",
+   "pork",
+   "raw chicken",
+   "deep fried chicken wings",
+   "noodles",
+   "soup bowl"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item chicken in brown gravy?",
+    "yes": true
+   },
+   {
+    "q": "Is the chicken raw or uncooked?",
+    "yes": false
+   },
+   {
+    "q": "Is the meat red meat like beef or pork?",
+    "yes": false
+   }
+  ],
+  "dish": "smothered chicken",
+  "look": "tender cooked chicken thigh, rich creamy brown gravy coating, seared golden skin, braised sliced onions, chopped fresh parsley, scattered thyme",
+  "model": "gemini-3.6-flash",
+  "name": "Smothered Chicken",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-29T22:04:08+00:00"
+ },
  "69f4d2219aea": {
   "avoid": [
    "meat",
@@ -19133,6 +19333,39 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-09-26T23:15:26+00:00"
+ },
+ "6f024db98295": {
+  "avoid": [
+   "meat",
+   "pork sausage",
+   "bacon",
+   "dairy cheese",
+   "beef",
+   "chicken",
+   "seafood"
+  ],
+  "checks": [
+   {
+    "q": "Is there a bowl of corn soup served with flatbread?",
+    "yes": true
+   },
+   {
+    "q": "Does the flatbread contain real meat sausage?",
+    "yes": false
+   },
+   {
+    "q": "Is the soup a clear broth?",
+    "yes": false
+   }
+  ],
+  "dish": "corn chowder with flatbread",
+  "look": "thick yellow corn chowder, golden sweet corn kernels, diced red bell pepper, chopped chives, toasted flatbread slice on the side, plant-based sausage crumbles, green jalapeno slices",
+  "model": "gemini-3.6-flash",
+  "name": "Corn Chowder & Beyond Jalapeno Flatbread",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-29T22:04:08+00:00"
  },
  "6f477dbab410": {
   "avoid": [
@@ -26245,18 +26478,20 @@
  },
  "9966408d449f": {
   "avoid": [
-   "burger bun",
+   "bun",
    "bread",
-   "cheese slice",
-   "lettuce leaf",
-   "tomato slice",
-   "beef patty",
-   "bacon strips",
-   "french fries"
+   "sandwich",
+   "lettuce",
+   "stacked patties",
+   "multiple patties",
+   "cheese",
+   "cutlery",
+   "french fries",
+   "beef patty"
   ],
   "checks": [
    {
-    "q": "Is the main item a cooked poultry patty?",
+    "q": "Is the main item a cooked patty?",
     "yes": true
    },
    {
@@ -26268,14 +26503,14 @@
     "yes": false
    }
   ],
-  "dish": "grilled turkey burger patty",
-  "look": "a thick round grilled ground turkey patty, golden-brown seared crust, faint parallel grill marks, textured poultry mince surface, moist browned edges, glistening savory finish",
+  "dish": "grilled turkey patty",
+  "look": "one round grilled ground turkey patty, pale golden-brown seared crust, dark brown parallel grill marks, visible coarse poultry mince texture, caramelized moist edges, savory glistening surface",
   "model": "gemini-flash-latest",
   "name": "Turkey Patty",
   "rev": 6,
-  "revisions": 0,
+  "revisions": 1,
   "vessel": "plate",
-  "written_at": "2026-12-29T00:20:43+00:00"
+  "written_at": "2026-12-29T22:45:10+00:00"
  },
  "998e85b27032": {
   "avoid": [
@@ -36581,6 +36816,41 @@
   "vessel": "plate",
   "written_at": "2026-10-10T13:12:00+00:00"
  },
+ "cc54e39ca7b1": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "raw salad",
+   "soup",
+   "cream sauce"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food cooked mixed vegetables?",
+    "yes": true
+   },
+   {
+    "q": "Are there pieces of meat, poultry, or seafood mixed in?",
+    "yes": false
+   },
+   {
+    "q": "Are the vegetables raw like a cold salad?",
+    "yes": false
+   }
+  ],
+  "dish": "buttered vegetables",
+  "look": "a vibrant mix of bite-sized steamed broccoli florets, tender crinkle-cut carrot coins, sliced yellow squash, bright green snap peas, glossy coat of melted golden butter glaze, glistening highlights",
+  "model": "gemini-3.6-flash",
+  "name": "Butter Vegetables",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-29T22:04:22+00:00"
+ },
  "cca0f08411d3": {
   "avoid": [
    "whole pig",
@@ -37313,6 +37583,37 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-11-10T11:38:47+00:00"
+ },
+ "cf4f7994ab29": {
+  "avoid": [
+   "raw noodles",
+   "uncooked pasta",
+   "noodle package",
+   "soup broth",
+   "rice bowl"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food cooked noodles mixed with vegetables?",
+    "yes": true
+   },
+   {
+    "q": "Are the noodles dry and uncooked like instant noodles?",
+    "yes": false
+   },
+   {
+    "q": "Is the dish cooked rice instead of noodles?",
+    "yes": false
+   }
+  ],
+  "dish": "stir-fried noodles with vegetables",
+  "look": "stir-fried wheat noodles, glossy brown savory sauce, tender broccoli florets, julienned orange carrots, seared tofu cubes, sliced green scallions",
+  "model": "gemini-3.6-flash",
+  "name": "Branner's Noodle Bar",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-29T22:04:08+00:00"
  },
  "cfbec1603e6f": {
   "avoid": [

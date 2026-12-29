@@ -4529,20 +4529,30 @@
   ]
  },
  "1b7f87fd9478": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2027-01-04",
+  "generated_at": "2026-12-29T22:32:54+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "1b7f87fd9478.webp",
   "ingredients": "plant-forward \"chicken\", onion, green bell pepper, red bell pepper, mushroom, canola olive oil, corn starch, salt, pepper, mushroom powder, allergen friendly teriyaki sauce",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-29T22:32:54+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A bowl containing brown rice alongside a stir-fry of mushrooms, green snap peas, red peppers, and sesame seeds."
+  },
   "last_seen": "2027-01-04",
   "min_order": 1,
+  "model": "sdxl",
   "name": "Teriyaki Meatless \"Chicken\"",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
   "prompt": "Teriyaki Meatless \"Chicken\", made with plant-forward \"chicken\", onion, green bell pepper, red bell pepper, mushroom, mushroom powder, allergen friendly teriyaki sauce, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 461342717,
   "station_only": false,
   "tags": [
    "gluten-free",
@@ -11146,20 +11156,30 @@
   ]
  },
  "3e332582c90c": {
+  "brief_rev": 6,
   "category": "other",
   "first_seen": "2027-01-04",
+  "generated_at": "2026-12-29T22:23:09+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "3e332582c90c.webp",
   "ingredients": "rice, lemon juice, lemon zest, salt",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-29T22:23:09+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A bowl of yellow rice garnished with fresh herbs and a lemon slice."
+  },
   "last_seen": "2027-01-04",
   "min_order": 2,
+  "model": "sdxl",
   "name": "Lemon Rice (FloMo)",
   "needs_image": true,
   "negative": "raw rice, uncooked rice, dry rice grains, raw grains, sack of rice, paddy, field, sliced lemons, lemon wheels, citrus slices, whole lemons, raw rice, uncooked rice, dry rice grains, dry grains, uncooked, sack of rice, burlap sack, grain field, paddy, bulk rice, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Lemon Rice (FloMo), steamed fluffy cooked rice grains, glistening and tender, served warm in a ceramic bowl, made with rice, lemon zest, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1043539330,
   "station_only": false,
   "tags": []
  },
@@ -16053,20 +16073,30 @@
   ]
  },
  "5aa87315781c": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2027-01-03",
+  "generated_at": "2026-12-29T23:19:58+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "5aa87315781c.webp",
   "ingredients": "sweet potatoes, bell peppers, green onions, canola/olive oil blend, garlic, salt, pepper",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-29T23:19:58+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A bowl of diced cooked sweet potatoes mixed with green beans and green onions."
+  },
   "last_seen": "2027-01-03",
   "min_order": 6,
+  "model": "sdxl",
   "name": "Sweet Potato Hash",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Sweet Potato Hash, made with sweet potatoes, bell peppers, green onions, garlic, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1520988949,
   "station_only": false,
   "tags": [
    "gluten-free",
@@ -16658,20 +16688,30 @@
   ]
  },
  "5ee5b160f476": {
+  "brief_rev": 6,
   "category": "seafood",
   "first_seen": "2027-01-04",
+  "generated_at": "2026-12-29T22:25:12+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "5ee5b160f476.webp",
   "ingredients": "salmon (fish), lemon juice, sea salt",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-29T22:25:12+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A cooked salmon fillet served on a white plate with lemon slices and a sprig of rosemary."
+  },
   "last_seen": "2027-01-04",
   "min_order": 0,
+  "model": "sdxl",
   "name": "Baked Salmon",
   "needs_image": true,
   "negative": "pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Baked Salmon, delicate flaky fish fillet or fresh seafood, glistening glaze, made with salmon, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1592111456,
   "station_only": false,
   "tags": [
    "gluten-free"
@@ -18086,20 +18126,30 @@
   ]
  },
  "67fee729eb47": {
+  "brief_rev": 6,
   "category": "other",
   "first_seen": "2027-01-03",
+  "generated_at": "2026-12-29T23:21:22+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "67fee729eb47.webp",
   "ingredients": "honey, hot sauce",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-29T23:21:22+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A clear glass bowl containing a thick, amber-colored liquid being lifted by a metal spoon."
+  },
   "last_seen": "2027-01-03",
   "min_order": 7,
+  "model": "sdxl",
   "name": "Hot Honey",
   "needs_image": true,
   "negative": "text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Hot Honey, made with honey, hot sauce, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1744766488,
   "station_only": false,
   "tags": [
    "gluten-free"
@@ -18484,20 +18534,30 @@
   ]
  },
  "69f272e59a85": {
+  "brief_rev": 6,
   "category": "poultry",
   "first_seen": "2027-01-04",
+  "generated_at": "2026-12-29T22:32:09+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "69f272e59a85.webp",
   "ingredients": "chicken, all-purpose flour, onions, garlic powder, onion powder, poultry seasoning, smoked paprika, canola oil, chicken soup base, chicken broth, heavy cream, cornstarch, parsley, thyme, salt, and pepper.",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-29T22:32:09+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A piece of chicken covered in brown gravy and garnished with green herbs on a white plate."
+  },
   "last_seen": "2027-01-04",
   "min_order": 6,
+  "model": "sdxl",
   "name": "Smothered Chicken",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Smothered Chicken, tender cooked chicken, succulent poultry texture, made with chicken, all-purpose flour, onions, poultry seasoning, smoked paprika, heavy cream, parsley, thyme, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1777496805,
   "station_only": false,
   "tags": []
  },
@@ -27217,20 +27277,30 @@
   ]
  },
  "9966408d449f": {
+  "brief_rev": 6,
   "category": "poultry",
   "first_seen": "2027-01-03",
+  "generated_at": "2026-12-29T23:02:31+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "9966408d449f.webp",
   "ingredients": "turkey, dextrose, salt, potassium chloride, spices, sodium phosphate, sugar, bht, citric acid, caramel color",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-29T23:02:31+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A single grilled patty on a white plate."
+  },
   "last_seen": "2027-01-03",
   "min_order": 11,
+  "model": "sdxl",
   "name": "Turkey Patty",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Turkey Patty, tender cooked chicken, succulent poultry texture, made with turkey, bht, caramel color, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 2573631083,
   "station_only": false,
   "tags": [
    "gluten-free"
@@ -37584,20 +37654,30 @@
   ]
  },
  "cc54e39ca7b1": {
+  "brief_rev": 6,
   "category": "vegetarian",
   "first_seen": "2027-01-04",
+  "generated_at": "2026-12-29T22:37:58+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "cc54e39ca7b1.webp",
   "ingredients": "seasonal vegetables, butter sauce (coriander seed, garlic, sour cream, cumin seed, salt, chili powder, ginger, garam masala, plain greek yogurt, turmeric, canola/olive oil blend) salt, pepper",
   "is_station": false,
+  "judge": {
+   "at": "2026-12-29T22:37:58+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A bowl of mixed steamed or sautéed vegetables including broccoli, green beans, carrots, and peas."
+  },
   "last_seen": "2027-01-04",
   "min_order": 9,
+  "model": "sdxl",
   "name": "Butter Vegetables",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Butter Vegetables, made with seasonal vegetables, butter sauce salt, vegetarian, no meat, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3428115356,
   "station_only": false,
   "tags": [
    "gluten-free",
