@@ -580,6 +580,10 @@
    "en": "Sausage Power Scramble",
    "es": "Huevos revueltos con salchicha"
   },
+  "19bea783b647": {
+   "en": "Mapo Tofu",
+   "es": "Mapo tofu"
+  },
   "19dc59952f8c": {
    "en": "Japanese Tofu with Red Beans",
    "es": "Tofu japonés con frijoles rojos"
@@ -639,6 +643,10 @@
   "1b2e26686213": {
    "en": "Roasted Brussel Sprouts",
    "es": "Coles de Bruselas asadas"
+  },
+  "1b7f87fd9478": {
+   "en": "Teriyaki Meatless \"Chicken\"",
+   "es": "Pollo vegetal teriyaki"
   },
   "1b9eb41c168b": {
    "en": "Cumin Spiced Rice Pilaf",
@@ -1316,6 +1324,10 @@
    "en": "Jamaican Chicken Curry",
    "es": "Curry de pollo jamaiquino"
   },
+  "354e73832ad4": {
+   "en": "Chinese Cabbage Stir Fry",
+   "es": "Salteado de col china"
+  },
   "356d32b8f0b9": {
    "en": "Cheddar Cheese Cornbread",
    "es": "Pan de maíz con queso cheddar"
@@ -1559,6 +1571,10 @@
   "3debb6a99299": {
    "en": "Vegetable Lumpia",
    "es": "Lumpia de vegetales"
+  },
+  "3e332582c90c": {
+   "en": "Lemon Rice (FloMo)",
+   "es": "Arroz al limón (FloMo)"
   },
   "3e3a996bd7b9": {
    "en": "Plain Hot Dog Bun",
@@ -2328,6 +2344,10 @@
    "en": "Jeweled Basmati Rice",
    "es": "Arroz basmati decorado"
   },
+  "5ee5b160f476": {
+   "en": "Baked Salmon",
+   "es": "Salmón al horno"
+  },
   "5eefdef392a5": {
    "en": "Hot Dog Bar",
    "es": "Barra de hot dogs"
@@ -2584,6 +2604,10 @@
    "en": "Steamed Bok Choy",
    "es": "Bok choy al vapor"
   },
+  "69f272e59a85": {
+   "en": "Smothered Chicken",
+   "es": "Pollo en salsa"
+  },
   "69f4d2219aea": {
    "en": "Slow-Braised Collard Greens",
    "es": "Col rizada braseada"
@@ -2743,6 +2767,10 @@
   "6edc6e707f13": {
    "en": "Breakfast Burrito",
    "es": "Burrito de desayuno"
+  },
+  "6f024db98295": {
+   "en": "Corn Chowder & Beyond Jalapeno Flatbread",
+   "es": "Crema de maíz y pan plano de jalapeño"
   },
   "6f477dbab410": {
    "en": "Soy Garlic Chicken",
@@ -5248,6 +5276,10 @@
    "en": "Baked Beans",
    "es": "Frijoles horneados"
   },
+  "cc54e39ca7b1": {
+   "en": "Butter Vegetables",
+   "es": "Vegetales a la mantequilla"
+  },
   "cca0f08411d3": {
    "en": "Kalua Pork",
    "es": "Cerdo kalua"
@@ -5343,6 +5375,10 @@
   "cedd744dd3b4": {
    "en": "Garlicy Green Beans",
    "es": "Ejotes al ajo"
+  },
+  "cf4f7994ab29": {
+   "en": "Branner's Noodle Bar",
+   "es": "Bar de fideos (Branner)"
   },
   "cfbec1603e6f": {
    "en": "Pot Roast with Root Veggies",
@@ -6759,6 +6795,7 @@
   "allergen free pie shell": "base de pay libre de alérgenos",
   "allergen free teriyaki sauce": "salsa teriyaki libre de alérgenos",
   "allergen free vegan butter": "mantequilla vegana libre de alérgenos",
+  "allergen friendly teriyaki sauce": "salsa teriyaki apta para alérgicos",
   "allergy friendly bbq sauce": "salsa barbacoa apta para alérgicos",
   "allergy-friendly bbq sauce": "salsa barbacoa apta para alérgicos",
   "allspice": "pimienta gorda",
@@ -7047,6 +7084,7 @@
   "butter": "mantequilla",
   "butter & cotija cheese": "mantequilla y queso cotija",
   "butter chicken sauce": "salsa butter chicken",
+  "butter sauce": "salsa de mantequilla",
   "butter substitute": "sustituto de mantequilla",
   "buttermilk": "suero de leche",
   "buttermilk biscuit": "panecillo de suero de leche",
@@ -7079,6 +7117,7 @@
   "calamansi": "calamansi",
   "calamari": "calamar",
   "calcium alginate casing.": "envoltura de alginato de calcio.",
+  "calcium caseinate": "caseinato de calcio",
   "calcium caseinate milk": "leche con caseinato de calcio",
   "calcium chloride": "cloruro de calcio",
   "calcium disodium edta": "EDTA disódico cálcico",
@@ -7135,6 +7174,7 @@
   "carrot extractives": "extractos de zanahoria",
   "carrot fiber": "fibra de zanahoria",
   "carrot juice": "jugo de zanahoria",
+  "carrot juice concentrate": "concentrado de jugo de zanahoria",
   "carrot powder": "polvo de zanahoria",
   "carrots": "zanahorias",
   "carrots julienne": "zanahoria en juliana",
@@ -7272,6 +7312,7 @@
   "chips": "papas fritas",
   "chive": "cebollín",
   "chives": "cebollín",
+  "chives flatbread: beyond sausage": "pan plano de cebollín: salchicha beyond",
   "chocolate chips": "chispas de chocolate",
   "chopped parsley": "perejil picado",
   "chopped thai chili": "chile tailandés picado",
@@ -7349,7 +7390,10 @@
   "contains paprika oleoresin": "contiene oleorresina de pimentón",
   "contains rennet": "contiene cuajo",
   "contains sunflower lecithin": "contiene lecitina de girasol",
+  "cooked black beans": "frijoles negros cocidos",
+  "cooked brown rice": "arroz integral cocido",
   "cooked italian-style beef meatballs": "albóndigas de res estilo italiano cocidas",
+  "cooked onion": "cebolla cocida",
   "cooked rice": "arroz cocido",
   "cooked spaetzle dumplings": "dumplings de spaetzle cocidos",
   "cooking oil": "aceite vegetal",
@@ -7364,6 +7408,7 @@
   "corn": "maíz",
   "corn bread muffin": "pan de maíz",
   "corn chips": "totopos de maíz",
+  "corn chowder: oil": "crema de maíz: aceite",
   "corn dextrose": "dextrosa de maíz",
   "corn flour": "harina de maíz",
   "corn germ": "germen de maíz",
@@ -7416,6 +7461,7 @@
   "cream of tartar": "cremor tártaro",
   "cream style corn": "maíz cremoso",
   "creamy coleslaw": "ensalada de col cremosa",
+  "creamy sun butter sauce and/or citrus umami sauce": "salsa cremosa de sun butter y/o salsa umami de cítricos",
   "crema": "crema",
   "crema mexicana": "crema mexicana",
   "cremini mushroom": "champiñón cremini",
@@ -8259,6 +8305,7 @@
   "nonfat dry milk powder": "leche en polvo descremada",
   "nonfat greek yogurt": "yogur griego sin grasa",
   "nonfat milk": "leche descremada",
+  "noodles": "fideos",
   "nori": "nori",
   "nori furikake": "furikake de nori",
   "nori seaweed": "alga nori",
@@ -8507,6 +8554,7 @@
   "potato skins": "pieles de papa",
   "potato starch": "fécula de papa",
   "potatoes": "papas",
+  "poultry seasoning": "condimento para aves",
   "powder": "polvo",
   "powder sugar": "azúcar glass",
   "powdered cellulose": "celulosa en polvo",
@@ -8516,6 +8564,7 @@
   "pretzels": "pretzels",
   "prime roots tofu": "tofu prime roots",
   "propionic acid": "ácido propiónico",
+  "protein seasonal veg": "proteína y vegetales de temporada",
   "provolone": "provolone",
   "provolone cheese": "queso provolone",
   "psyllium seed husk": "cáscara de semilla de psyllium",
@@ -8602,6 +8651,7 @@
   "rice cake": "pastel de arroz",
   "rice flour": "harina de arroz",
   "rice noodles": "fideos de arroz",
+  "rice or vermicelli": "arroz o fideos vermicelli",
   "rice protein": "proteína de arroz",
   "rice roll": "rollo de arroz",
   "rice starch": "almidón de arroz",
@@ -8682,6 +8732,7 @@
   "sauce": "salsa",
   "sauce of the day: marinara sauce": "salsa del día: salsa marinara",
   "sauce: black bean paste": "salsa: pasta de frijol negro",
+  "sauces": "salsas",
   "sauerkraut": "chucrut",
   "sausage": "salchicha",
   "sausage seasoning": "condimento para salchicha",
@@ -8949,6 +9000,7 @@
   "swiss": "suizo",
   "swiss chard": "acelga",
   "swiss cheese": "queso suizo",
+  "szechuan sauce": "salsa szechuan",
   "tabasco": "tabasco",
   "tabasco sauce": "salsa tabasco",
   "taco seasoning": "sazonador para tacos",
