@@ -3375,6 +3375,40 @@
   "vessel": "bowl",
   "written_at": "2026-10-02T10:04:59+00:00"
  },
+ "18306dd55b1c": {
+  "avoid": [
+   "whole uncut roast",
+   "ground meat",
+   "shredded beef",
+   "skewers",
+   "thick barbecue sauce",
+   "french fries",
+   "mashed potatoes",
+   "raw meat"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item sliced beef steak?",
+    "yes": true
+   },
+   {
+    "q": "Is the meat uncut as a whole roast?",
+    "yes": false
+   },
+   {
+    "q": "Is the meat ground or shredded?",
+    "yes": false
+   }
+  ],
+  "dish": "grilled tri-tip steak",
+  "look": "thick carved slices of beef tri-tip, arranged overlapping, pink medium-rare interior, dark charred grilled exterior, reddish-brown spice crust, flecks of dried herbs, sprinkle of finely chopped fresh parsley",
+  "model": "gemini-flash-latest",
+  "name": "Cajun Grilled Herb Tri Tip",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-30T21:38:07+00:00"
+ },
  "18905319a35e": {
   "avoid": [
    "meat",
@@ -14169,6 +14203,42 @@
   "vessel": "plate",
   "written_at": "2026-10-20T08:52:07+00:00"
  },
+ "5088857f769e": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "tofu",
+   "whole raw eggplant",
+   "noodles",
+   "rice"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item cooked eggplant pieces?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain meat, chicken, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Is the eggplant whole and raw?",
+    "yes": false
+   }
+  ],
+  "dish": "chili garlic roasted eggplant",
+  "look": "tender roasted purple eggplant chunks, browned caramelized edges, tossed in glossy reddish-brown chili garlic sauce, tender sliced red bell pepper strips, flecks of minced garlic and ginger, scattered chopped green onions",
+  "model": "gemini-flash-latest",
+  "name": "Chili Roasted Eggplant",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-30T21:38:28+00:00"
+ },
  "50ea6a72eb85": {
   "avoid": [
    "pork sausage",
@@ -17917,6 +17987,44 @@
   "vessel": "bowl",
   "written_at": "2026-11-03T21:15:35+00:00"
  },
+ "69405a3f7d87": {
+  "avoid": [
+   "chicken cutlet",
+   "salmon",
+   "pink fish",
+   "deep-fried fish",
+   "thick battered fish",
+   "pasta",
+   "rice",
+   "creamy white sauce"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a cooked white fish fillet?",
+    "yes": true
+   },
+   {
+    "q": "Is the protein chicken or poultry?",
+    "yes": false
+   },
+   {
+    "q": "Is the fish pink or orange like salmon?",
+    "yes": false
+   },
+   {
+    "q": "Is the fish deep-fried in thick batter or breadcrumbs?",
+    "yes": false
+   }
+  ],
+  "dish": "tilapia piccata",
+  "look": "a pan-seared tilapia fillet, golden-brown seared exterior, tender flaky white fish interior, glossy clear-butter pan sauce, dotted with dark green capers, sprinkled finely chopped fresh parsley, bright yellow lemon slice",
+  "model": "gemini-flash-latest",
+  "name": "Tilapia Piccata",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-30T21:37:00+00:00"
+ },
  "6954cce63bc4": {
   "avoid": [
    "meat",
@@ -21117,6 +21225,42 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-10-08T10:50:06+00:00"
+ },
+ "7c26f5370111": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "white raw tofu",
+   "skewers",
+   "soup",
+   "rice"
+  ],
+  "checks": [
+   {
+    "q": "Is the main food roasted tofu cubes?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain meat, poultry, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Does the tofu look pale and unroasted?",
+    "yes": false
+   }
+  ],
+  "dish": "roasted lemongrass tofu",
+  "look": "golden-yellow roasted tofu cubes, crispy browned edges, turmeric and coconut glaze, tender roasted red bell pepper strips, caramelized yellow onion slices, flecks of red chili flakes, chopped fresh cilantro garnish",
+  "model": "gemini-flash-latest",
+  "name": "Oven Roasted Lemongrass Tofu",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-30T21:38:15+00:00"
  },
  "7c5f8eb934b3": {
   "avoid": [
@@ -37586,11 +37730,14 @@
  },
  "cf4f7994ab29": {
   "avoid": [
-   "raw noodles",
-   "uncooked pasta",
-   "noodle package",
+   "vegetable stir fry without noodles",
+   "tofu stir fry without noodles",
+   "stir-fried vegetables without pasta",
    "soup broth",
-   "rice bowl"
+   "ramen broth",
+   "rice bowl",
+   "raw noodles",
+   "uncooked noodles"
   ],
   "checks": [
    {
@@ -37607,13 +37754,13 @@
    }
   ],
   "dish": "stir-fried noodles with vegetables",
-  "look": "stir-fried wheat noodles, glossy brown savory sauce, tender broccoli florets, julienned orange carrots, seared tofu cubes, sliced green scallions",
-  "model": "gemini-3.6-flash",
+  "look": "abundant long tangled wheat noodles, glossy brown savory soy glaze, stir-fried yellow noodles dominating the dish, seared golden tofu cubes, tender green broccoli florets, julienned orange carrots, sliced scallions",
+  "model": "gemini-flash-latest",
   "name": "Branner's Noodle Bar",
   "rev": 6,
-  "revisions": 0,
+  "revisions": 1,
   "vessel": "bowl",
-  "written_at": "2026-12-29T22:04:08+00:00"
+  "written_at": "2026-12-30T23:25:30+00:00"
  },
  "cfbec1603e6f": {
   "avoid": [
@@ -38884,6 +39031,42 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-09-27T04:50:08+00:00"
+ },
+ "d5a027593ed2": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "quiche",
+   "frittata",
+   "eggs",
+   "whole mushrooms"
+  ],
+  "checks": [
+   {
+    "q": "Is the main dish a cheesy broccoli and rice mixture?",
+    "yes": true
+   },
+   {
+    "q": "Is there any meat, poultry, or seafood visible?",
+    "yes": false
+   },
+   {
+    "q": "Is the dish served as a liquid soup or broth?",
+    "yes": false
+   }
+  ],
+  "dish": "broccoli rice cheese casserole",
+  "look": "steaming scoop of broccoli rice casserole, distinct cooked white rice grains mixed with tender dark green broccoli florets, thick melted yellow cheddar cheese coating the rice and broccoli, lightly browned melted cheese top, small sliced mushroom bits, diced green chili peppers",
+  "model": "gemini-flash-latest",
+  "name": "Broccoli Rice Cheese Casserole",
+  "rev": 6,
+  "revisions": 1,
+  "vessel": "bowl",
+  "written_at": "2026-12-30T22:58:27+00:00"
  },
  "d60ebb2da1ab": {
   "avoid": [
