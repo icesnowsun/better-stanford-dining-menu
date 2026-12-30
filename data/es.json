@@ -532,6 +532,10 @@
    "en": "Malai Curry Tofu",
    "es": "Tofu al curry malai"
   },
+  "18306dd55b1c": {
+   "en": "Cajun Grilled Herb Tri Tip",
+   "es": "Tri tip a la parrilla con hierbas y estilo cajún"
+  },
   "18370d1002b9": {
    "en": "Creole Sweet Potato Fries",
    "es": "Papas fritas de camote estilo criollo"
@@ -2036,6 +2040,10 @@
    "en": "Jackfruit & Chickpea Taquitos",
    "es": "Taquitos de yaca y garbanzos"
   },
+  "5088857f769e": {
+   "en": "Chili Roasted Eggplant",
+   "es": "Berenjena asada con chile"
+  },
   "50ea6a72eb85": {
    "en": "Beef Hot Dog",
    "es": "Hot dog de res"
@@ -2572,6 +2580,10 @@
    "en": "Spaghetti Marinara",
    "es": "Espagueti marinara"
   },
+  "69405a3f7d87": {
+   "en": "Tilapia Piccata",
+   "es": "Tilapia piccata"
+  },
   "6954cce63bc4": {
    "en": "Artichoke & Shiitake Mushroom Taco Filling",
    "es": "Relleno de taco de alcachofa y hongos shiitake"
@@ -3023,6 +3035,10 @@
   "7c115d186f95": {
    "en": "Steamed Jasmine Rice",
    "es": "Arroz jazmín al vapor"
+  },
+  "7c26f5370111": {
+   "en": "Oven Roasted Lemongrass Tofu",
+   "es": "Tofu al limoncillo asado al horno"
   },
   "7c5f8eb934b3": {
    "en": "Molasses Glazed BBQ Tofu",
@@ -5539,6 +5555,10 @@
   "d598aca314a9": {
    "en": "Lemongrass Chicken",
    "es": "Pollo con limoncillo"
+  },
+  "d5a027593ed2": {
+   "en": "Broccoli Rice Cheese Casserole",
+   "es": "Cazuela de arroz, brócoli y queso"
   },
   "d60ebb2da1ab": {
    "en": "Mandarin Ginger Tofu Stir-Fry",
@@ -8605,6 +8625,7 @@
   "red chile flakes": "hojuelas de chile rojo",
   "red chili": "chile rojo",
   "red chili flake": "hojuelas de chile rojo",
+  "red chili flakes": "hojuelas de chile rojo",
   "red chili pepper": "chile rojo",
   "red chili powder": "chile rojo en polvo",
   "red chilies": "chiles rojos",
@@ -9096,6 +9117,7 @@
   "transglutaminase": "transglutaminasa",
   "tree nuts": "frutos de cáscara",
   "tri-colored carrots": "zanahorias tricolores",
+  "tri-tip": "tri-tip",
   "tri-tip beef": "carne de tri-tip",
   "tricalcium phosphate": "fosfato tricálcico",
   "triglycerides": "triglicéridos",
