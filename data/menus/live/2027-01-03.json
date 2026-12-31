@@ -1,6 +1,6 @@
 {
  "date": "2027-01-03",
- "scraped_at": "2026-12-30T13:28:13-08:00",
+ "scraped_at": "2026-12-31T13:26:46-08:00",
  "halls": {
   "arrillaga": {
    "Breakfast": [
@@ -811,23 +811,23 @@
   "lakeside": {
    "Lunch": [
     {
-     "name": "Battered Cod",
-     "recipe_id": "3365145",
+     "name": "Chicken Tenders",
+     "recipe_id": "3763205",
      "description": "",
-     "ingredients": "alaska cod, water, vegetable oil, enriched wheat flour, modified corn starch, wheat flour, modified wheat starch, sugar, yellow corn flour, salt, leavening, whey, garlic powder, sodium tripolyphosphate, yeast extract, natural flavors, dextrose, maltodextrin, paprika, turmeric, spices",
+     "ingredients": "[HALAL] chicken tenderloins, water, corn starch, sea salt, rice flour, pea protein isolate, dextrose, baking soda, yellow corn flour, cream of tartar, spice, sunflower oil, guar gum, soybean oil, fried in canola oil",
      "allergens": [
-      "FISH",
-      "MILK",
-      "SOY",
-      "WHEAT"
+      "SOY"
      ],
      "trace_allergens": [
       "COCONUT",
       "EGG",
+      "FISH",
+      "MILK",
       "PEANUTS",
       "SESAME",
       "SHELLFISH",
-      "TREENUTS"
+      "TREENUTS",
+      "WHEAT"
      ],
      "tags": [],
      "order": 0
@@ -2057,6 +2057,182 @@
    ]
   },
   "stern": {
+   "Breakfast": [
+    {
+     "name": "Steel Cut Oatmeal",
+     "recipe_id": "3849426",
+     "description": "",
+     "ingredients": "steel cut oats",
+     "allergens": [],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ],
+     "order": 0
+    },
+    {
+     "name": "Chef's Choice Overnight Oats",
+     "recipe_id": "OvernightOats1",
+     "description": "",
+     "ingredients": "",
+     "allergens": [],
+     "trace_allergens": [],
+     "tags": [],
+     "order": 1
+    },
+    {
+     "name": "Scrambled Eggs",
+     "recipe_id": "3975106",
+     "description": "",
+     "ingredients": "eggs, canola/olive oil blend, salt",
+     "allergens": [
+      "EGG"
+     ],
+     "trace_allergens": [
+      "COCONUT",
+      "FISH",
+      "MILK",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "SOY",
+      "TREENUTS",
+      "WHEAT"
+     ],
+     "tags": [
+      "vegetarian"
+     ],
+     "order": 2
+    },
+    {
+     "name": "Hard Boiled Eggs",
+     "recipe_id": "2612705",
+     "description": "",
+     "ingredients": "eggs",
+     "allergens": [
+      "EGG"
+     ],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ],
+     "order": 3
+    },
+    {
+     "name": "Huevos Adelita & Roasted Salsa",
+     "recipe_id": "4919443",
+     "description": "",
+     "ingredients": "eggs, tomatoes, tomatillo, onions, cilantro, garlic, salt, pepper",
+     "allergens": [
+      "EGG"
+     ],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ],
+     "order": 4
+    },
+    {
+     "name": "Tasty Tofu Scramble",
+     "recipe_id": "3930455",
+     "description": "",
+     "ingredients": "tofu (soy), seasonal vegetables, canola/olive oil blend, salt, pepper, turmeric, garlic",
+     "allergens": [
+      "SOY"
+     ],
+     "trace_allergens": [
+      "COCONUT",
+      "EGG",
+      "FISH",
+      "MILK",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "TREENUTS",
+      "WHEAT"
+     ],
+     "tags": [
+      "vegan"
+     ],
+     "order": 5
+    },
+    {
+     "name": "Tater Tots",
+     "recipe_id": "6105956",
+     "description": "",
+     "ingredients": "potatoes, oil (canola oil, soybean oil, cottonseed oil, sunflower oil, or corn oil), dextrose, natural flavor, salt, sodium acid pyrophosphate, fried in canola oil",
+     "allergens": [
+      "SOY"
+     ],
+     "trace_allergens": [
+      "COCONUT",
+      "EGG",
+      "FISH",
+      "MILK",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "TREENUTS",
+      "WHEAT"
+     ],
+     "tags": [
+      "vegan"
+     ],
+     "order": 6
+    },
+    {
+     "name": "Chef's Choice Vegan Breakfast",
+     "recipe_id": "ChefsChoiceVGNBkfst",
+     "description": "",
+     "ingredients": "Please refer to dining hall chef or manager for ingredient and allergen information",
+     "allergens": [],
+     "trace_allergens": [],
+     "tags": [
+      "vegan"
+     ],
+     "order": 7
+    },
+    {
+     "name": "French Toast Sticks",
+     "recipe_id": "3945731",
+     "description": "",
+     "ingredients": "french toast sticks (bread [wheat flour, malted barley flour, sugar, yeast, soybean oil, wheat gluten, cultured wheat flour, yellow corn flour, annatto, turmeric, salt, vinegar, enzymes], vegetable oil [soybean, canola], sugar, soy flour, iodized salt, salt, dextrose, natural flavors, baking soda, modified food starch, soy lecithin, instant yeast, carrageenan, gum arabic), powdered sugar, fried in canola oil",
+     "allergens": [
+      "SOY",
+      "WHEAT"
+     ],
+     "trace_allergens": [
+      "COCONUT",
+      "EGG",
+      "FISH",
+      "MILK",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "TREENUTS"
+     ],
+     "tags": [
+      "vegan"
+     ],
+     "order": 8
+    },
+    {
+     "name": "Seasonal Fruit",
+     "recipe_id": "3810874",
+     "description": "",
+     "ingredients": "seasonal fresh fruit",
+     "allergens": [],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ],
+     "order": 9
+    }
+   ],
    "Lunch": [
     {
      "name": "Chicken & Waffles with Apple Syrup",
@@ -3409,11 +3585,12 @@
      "order": 0
     },
     {
-     "name": "Mongolian Tofu",
-     "recipe_id": "MongTofu1",
+     "name": "Island Teriyaki Tofu",
+     "recipe_id": "IslandTeriTofu1",
      "description": "",
-     "ingredients": "tofu (soy), onions, green onions, garlic, ginger, tamari (soy), brown sugar, rice vinegar, red pepper flakes, cornstarch, olive/canola oil blend, salt, black pepper",
+     "ingredients": "tofu (soy), pineapple juice, pineapple chunks, sweet potatoes, green/red bell peppers, onions, tamari (soy), brown sugar, ginger, garlic, green onions, cornstarch, rice vinegar, sesame seeds, olive/canola oil blend, salt, black pepper",
      "allergens": [
+      "SESAME",
       "SOY"
      ],
      "trace_allergens": [],
@@ -3450,45 +3627,28 @@
      "order": 3
     },
     {
-     "name": "Steamed Jasmine Rice",
-     "recipe_id": "5134594",
+     "name": "Vegetable Spring Rolls",
+     "recipe_id": "8981533",
      "description": "",
-     "ingredients": "jasmine rice, water, salt",
-     "allergens": [],
-     "trace_allergens": [],
+     "ingredients": "cabbage, wheat flour, bean sprout, carrot, water chestnut, sugar, mung bean vermicelli, modified corn starch, salt, soy sauce (water, soybean, salt, wheat flour), yeast extract, sesame oil, white pepper powder",
+     "allergens": [
+      "SESAME",
+      "SOY",
+      "WHEAT"
+     ],
+     "trace_allergens": [
+      "COCONUT",
+      "EGG",
+      "FISH",
+      "MILK",
+      "PEANUTS",
+      "SHELLFISH",
+      "TREENUTS"
+     ],
      "tags": [
-      "gluten-free",
       "vegan"
      ],
      "order": 4
-    },
-    {
-     "name": "Refried Beans",
-     "recipe_id": "6001022",
-     "description": "",
-     "ingredients": "refried beans (soy), canola/olive oil blend, salt, pepper",
-     "allergens": [
-      "SOY"
-     ],
-     "trace_allergens": [],
-     "tags": [
-      "gluten-free",
-      "vegan"
-     ],
-     "order": 5
-    },
-    {
-     "name": "Mexican Rice",
-     "recipe_id": "MexRedRice1",
-     "description": "",
-     "ingredients": "long-grain white rice, tomatoes, onions, vegetable soup base, garlic, cumin, tomato paste, cilantro, olive/canola oil blend, salt, black pepper",
-     "allergens": [],
-     "trace_allergens": [],
-     "tags": [
-      "gluten-free",
-      "vegan"
-     ],
-     "order": 6
     },
     {
      "name": "Soup of the Day",
@@ -3498,7 +3658,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 7
+     "order": 5
     },
     {
      "name": "Assorted Dinner Rolls",
@@ -3517,7 +3677,7 @@
      "tags": [
       "vegetarian"
      ],
-     "order": 8
+     "order": 6
     },
     {
      "name": "Composed Salad",
@@ -3527,7 +3687,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 9
+     "order": 7
     },
     {
      "name": "Performance Bar",
@@ -3537,7 +3697,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 10
+     "order": 8
     },
     {
      "name": "Craveable Grains",
@@ -3550,7 +3710,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 11
+     "order": 9
     },
     {
      "name": "Flavor Forward Legumes",
@@ -3563,7 +3723,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 12
+     "order": 10
     },
     {
      "name": "Marinara Sauce",
@@ -3578,7 +3738,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 13
+     "order": 11
     }
    ]
   },

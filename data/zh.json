@@ -2456,6 +2456,10 @@
    "en": "Cheesy Tater Tots",
    "zh": "芝士薯球"
   },
+  "62db41102322": {
+   "en": "Crispy Korean Tofu",
+   "zh": "韩式脆皮豆腐"
+  },
   "62e3c5036ce0": {
    "en": "Ancho Turkey",
    "zh": "安乔辣椒火鸡"
@@ -3447,6 +3451,10 @@
   "8acf693c691b": {
    "en": "Taquitos with Sour Cream & Salsa",
    "zh": "墨西哥炸卷饼配酸奶油和莎莎酱"
+  },
+  "8aecb7c61fde": {
+   "en": "Sausage, Egg, & Cheddar Sandwich",
+   "zh": "香肠蛋奶酪三明治"
   },
   "8af17ed3f8af": {
    "en": "Esquites",
@@ -5920,6 +5928,10 @@
    "en": "Barley, Arugula & Goat Cheese Salad",
    "zh": "大麦芝麻菜羊奶酪沙拉"
   },
+  "e4eaee822942": {
+   "en": "Salsa Verde",
+   "zh": "绿莎莎酱"
+  },
   "e506cf52d5ef": {
    "en": "Creole Shrimp",
    "zh": "克里奥尔风味虾"
@@ -6099,6 +6111,10 @@
   "ecf46cf1a2ee": {
    "en": "Vegetable Pad Thai with Tofu",
    "zh": "素食泰式炒面"
+  },
+  "ed0539171449": {
+   "en": "Creole Seafood Court Bouillon",
+   "zh": "克里奥尔风味海鲜汤"
   },
   "ed130a4cf5ea": {
    "en": "Creamed Spinach",
@@ -6975,6 +6991,7 @@
   "battered cod": "裹粉鳕鱼",
   "bay leaf": "月桂叶",
   "bay leaves": "月桂叶",
+  "bayleaf": "月桂叶",
   "bbq chicken": "烧烤鸡肉",
   "bbq rub spice": "烧烤腌料",
   "bbq sauce": "烧烤酱",
@@ -7894,6 +7911,7 @@
   "gigandes beans": "巨型豆",
   "gigante white bean": "巨型白豆",
   "ginger": "姜",
+  "ginger and potato starch": "姜和土豆淀粉",
   "ginger garlic paste": "姜蒜泥",
   "ginger minced": "姜末",
   "ginger powder": "姜粉",
@@ -8861,6 +8879,7 @@
   "scramble egg": "炒蛋",
   "scrambled eggs": "炒蛋",
   "sea salt": "海盐",
+  "seafood stock": "海鲜高汤",
   "seame": "seame",
   "seasonal assortment of fresh vegetables": "时令新鲜蔬菜拼盘",
   "seasonal fresh fruit": "时令新鲜水果",

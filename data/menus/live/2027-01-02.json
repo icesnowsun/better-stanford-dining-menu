@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "scraped_at": "2026-12-30T13:28:13-08:00",
+ "scraped_at": "2026-12-31T13:26:46-08:00",
  "halls": {
   "arrillaga": {
    "Breakfast": [
@@ -1977,6 +1977,178 @@
    ]
   },
   "stern": {
+   "Breakfast": [
+    {
+     "name": "Steel Cut Oatmeal",
+     "recipe_id": "3849426",
+     "description": "",
+     "ingredients": "steel cut oats",
+     "allergens": [],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ],
+     "order": 0
+    },
+    {
+     "name": "Sausage, Egg, & Cheddar Sandwich",
+     "recipe_id": "4047452",
+     "description": "",
+     "ingredients": "english muffin, eggs, salt, pepper, pork sausage, cheddar cheese",
+     "allergens": [
+      "EGG",
+      "MILK",
+      "SOY",
+      "WHEAT"
+     ],
+     "trace_allergens": [],
+     "tags": [],
+     "order": 1
+    },
+    {
+     "name": "Scrambled Eggs",
+     "recipe_id": "3975106",
+     "description": "",
+     "ingredients": "eggs, canola/olive oil blend, salt",
+     "allergens": [
+      "EGG"
+     ],
+     "trace_allergens": [
+      "COCONUT",
+      "FISH",
+      "MILK",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "SOY",
+      "TREENUTS",
+      "WHEAT"
+     ],
+     "tags": [
+      "vegetarian"
+     ],
+     "order": 2
+    },
+    {
+     "name": "Hard Boiled Eggs",
+     "recipe_id": "2612705",
+     "description": "",
+     "ingredients": "eggs",
+     "allergens": [
+      "EGG"
+     ],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free",
+      "vegetarian"
+     ],
+     "order": 3
+    },
+    {
+     "name": "Bacon Scramble",
+     "recipe_id": "5222525",
+     "description": "",
+     "ingredients": "eggs, (non-halal) bacon, seasonal vegetables, canola/olive oil blend, herbs, salt, pepper",
+     "allergens": [
+      "EGG"
+     ],
+     "trace_allergens": [
+      "COCONUT",
+      "FISH",
+      "MILK",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "SOY",
+      "TREENUTS",
+      "WHEAT"
+     ],
+     "tags": [],
+     "order": 4
+    },
+    {
+     "name": "Plant Powered \"Eggs”",
+     "recipe_id": "4433739",
+     "description": "",
+     "ingredients": "mung bean protein, canola oil, onion, gellan gum, carrot extractives, natural flavors, turmeric extractives, potassium citrate, salt, soy lecithin, sugar, tapioca syrup, tetrasodium pyrophosphate, transglutaminase, nisin",
+     "allergens": [
+      "SOY"
+     ],
+     "trace_allergens": [
+      "EGG"
+     ],
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ],
+     "order": 5
+    },
+    {
+     "name": "Hash Brown Patty",
+     "recipe_id": "6350846",
+     "description": "",
+     "ingredients": "potatoes, oil (canola oil, corn oil, cottonseed oil, palm oil, soybean oil, or sunflower oil), salt, onion powder, natural flavor, dextrose, disodium dihydrogen pyrophosphate",
+     "allergens": [
+      "SOY"
+     ],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ],
+     "order": 6
+    },
+    {
+     "name": "Chef's Choice Vegan Breakfast",
+     "recipe_id": "ChefsChoiceVGNBkfst",
+     "description": "",
+     "ingredients": "Please refer to dining hall chef or manager for ingredient and allergen information",
+     "allergens": [],
+     "trace_allergens": [],
+     "tags": [
+      "vegan"
+     ],
+     "order": 7
+    },
+    {
+     "name": "Buttermilk Pancakes",
+     "recipe_id": "3958551",
+     "description": "",
+     "ingredients": "wheat flour, malted barley flour, enzymes, ascorbic acid, sugar, soy flour, sodium bicarbonate, sodium aluminum phosphate, aluminum sulfate, monocalcium phosphate, canola or soybean oil, dextrose, salt, buttermilk (milk), mono-diglycerides, soy lecithin, eggs",
+     "allergens": [
+      "EGG",
+      "MILK",
+      "SOY",
+      "WHEAT"
+     ],
+     "trace_allergens": [
+      "COCONUT",
+      "FISH",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "TREENUTS"
+     ],
+     "tags": [
+      "vegetarian"
+     ],
+     "order": 8
+    },
+    {
+     "name": "Seasonal Fruit",
+     "recipe_id": "3810874",
+     "description": "",
+     "ingredients": "seasonal fresh fruit",
+     "allergens": [],
+     "trace_allergens": [],
+     "tags": [
+      "gluten-free",
+      "vegan"
+     ],
+     "order": 9
+    }
+   ],
    "Lunch": [
     {
      "name": "Chicken Tinga Chilaquiles",
@@ -3149,29 +3321,34 @@
   "ricker": {
    "Lunch": [
     {
-     "name": "Pollo En Barbacoa Estilo Oaxaqueño",
-     "recipe_id": "7016992-1",
+     "name": "Beef Bolognese Lasagna",
+     "recipe_id": "3791182",
      "description": "",
-     "ingredients": "chicken, garlic, white vinegar, dried guajillo chili, pepper, cloves, marjoram, avocado leaves (non edible), banana leaf (non edible)",
-     "allergens": [],
-     "trace_allergens": [],
-     "tags": [
-      "gluten-free"
+     "ingredients": "lasagna noodles, beef bolognese sauce (beef and mushroom blend, marinara sauce, tomato paste, vegetable soup base, carrots, celery, onions, italian seasoning, parsley, garlic, canola/olive oil blend, bay leaf, pepper, salt), white sauce (cream, butter, milk powder, flour, garlic, nutmeg, onion powder, white pepper, salt), mozzarella cheese, parmesan cheese, basil, parsley, olive oil, pepper, salt",
+     "allergens": [
+      "EGG",
+      "MILK",
+      "SOY",
+      "WHEAT"
      ],
+     "trace_allergens": [],
+     "tags": [],
      "order": 0
     },
     {
-     "name": "Barbacoa Tofu",
-     "recipe_id": "3118790",
+     "name": "Vegetarian Lasagna",
+     "recipe_id": "3896992",
      "description": "",
-     "ingredients": "tofu, canola oil, chipotle peppers, vegetable soup base, tomato puree, onion, garlic, brown sugar, tabasco sauce, apple cider vinegar, guajillo chili powder, cumin, new mexico chili pepper powder, salt, white pepper",
+     "ingredients": "lasagna noodles, carrots, parmesan cheese, romano cheese, mozzarella cheese, spinach, cream, broccoli, mozzarella cheese blend, bread crumbs, soybean oil, modified food starch, vegetable base, sugar, soybean oil, salt, maltodextrin, modified corn starch, natural flavoring, wheat flour, salt, sugar, egg whites, crushed garlic, spices, mushroom base, paprika",
      "allergens": [
-      "SOY"
+      "EGG",
+      "MILK",
+      "SOY",
+      "WHEAT"
      ],
      "trace_allergens": [],
      "tags": [
-      "gluten-free",
-      "vegan"
+      "vegetarian"
      ],
      "order": 1
     },
@@ -3225,30 +3402,19 @@
      "order": 4
     },
     {
-     "name": "Black Beans",
-     "recipe_id": "BlckBn17",
+     "name": "Garlic Bread",
+     "recipe_id": "3192879",
      "description": "",
-     "ingredients": "black bean, onion, jalapeno, garlic, olive/canola blended oil, salt, black pepper",
-     "allergens": [],
+     "ingredients": "french baguette (wheat flour, malted barley flour, sour culture, salt, yeast, cornmeal), garlic paste (olive oil, garlic, unsalted butter [milk], parsley),",
+     "allergens": [
+      "MILK",
+      "WHEAT"
+     ],
      "trace_allergens": [],
      "tags": [
-      "gluten-free",
       "vegetarian"
      ],
      "order": 5
-    },
-    {
-     "name": "Mexican Rice",
-     "recipe_id": "MexiRice17",
-     "description": "",
-     "ingredients": "Long grain Rice, Vegetable Base, Tomato Paste, Onion Powder, Garlic Powder, Cumin, Chili Powder, Salt, Black Pepper, Neutral oil.",
-     "allergens": [],
-     "trace_allergens": [],
-     "tags": [
-      "gluten-free",
-      "vegetarian"
-     ],
-     "order": 6
     },
     {
      "name": "Performance Bar",
@@ -3258,7 +3424,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 7
+     "order": 6
     },
     {
      "name": "Craveable Grains",
@@ -3271,7 +3437,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 8
+     "order": 7
     },
     {
      "name": "Flavor Forward Legumes",
@@ -3284,7 +3450,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 9
+     "order": 8
     },
     {
      "name": "Pesto Sauce",
@@ -3300,7 +3466,7 @@
       "gluten-free",
       "vegetarian"
      ],
-     "order": 10
+     "order": 9
     }
    ],
    "Dinner": [
@@ -3317,16 +3483,25 @@
      "order": 0
     },
     {
-     "name": "Smoked Tofu & BBQ Eggplant",
-     "recipe_id": "3078058",
+     "name": "Popcorn Tofu",
+     "recipe_id": "6387599",
      "description": "",
-     "ingredients": "tofu, spice rub (garlic powder, onion powder, cayenne pepper, dried oregano, dried thyme, paprika, salt, black pepper), eggplant, bell peppers, onions, cilantro, canola/olive oil blend, salt, pepper, allergy friendly bbq sauce (molasses, ketchup, chili powder, liquid smoke, garlic, ginger, chipotle pepper, dijon mustard, salt, black pepper, apple cider vinegar, lemon juice)",
+     "ingredients": "tofu (soy), tamari sauce (soy), garlic, onion powder, paprika, soy milk, apple cider vinegar, flour (wheat), bread crumbs (wheat), italian seasoning, canola/olive oil blend, salt, fried in canola oil",
      "allergens": [
-      "SOY"
+      "SOY",
+      "WHEAT"
      ],
-     "trace_allergens": [],
+     "trace_allergens": [
+      "COCONUT",
+      "EGG",
+      "FISH",
+      "MILK",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "TREENUTS"
+     ],
      "tags": [
-      "gluten-free",
       "vegan"
      ],
      "order": 1
@@ -3358,19 +3533,6 @@
      "order": 3
     },
     {
-     "name": "Roasted Chickpeas with Citrus Quinoa",
-     "recipe_id": "4004367",
-     "description": "",
-     "ingredients": "quinoa, brussels sprouts, garlic, thyme, lemon, spiced garbanzo beans (chickpeas, cumin, chili powder, garlic, salt, pepper, canola/olive oil blend), cherry tomatoes, avocado, canola/olive oil blend, kale vinaigrette (kale, canola oil, water, mustard seeds, vinegar, salt, sulfites, shallots, rice vinegar)",
-     "allergens": [],
-     "trace_allergens": [],
-     "tags": [
-      "gluten-free",
-      "vegan"
-     ],
-     "order": 4
-    },
-    {
      "name": "Garlic Mashed Potatoes",
      "recipe_id": "5280474",
      "description": "",
@@ -3383,20 +3545,31 @@
       "gluten-free",
       "vegetarian"
      ],
-     "order": 5
+     "order": 4
     },
     {
-     "name": "Mushroom Gravy",
-     "recipe_id": "3104786",
+     "name": "Cornbread",
+     "recipe_id": "boxlunch-evgr23",
      "description": "",
-     "ingredients": "mushrooms, onions, garlic, canola/olive oil blend, balsamic vinegar, vegetarian soup base (contains celery, carrots), cornstarch, beet sugar, parsley, salt",
-     "allergens": [],
-     "trace_allergens": [],
-     "tags": [
-      "gluten-free",
-      "vegan"
+     "ingredients": "corn bread muffin (enriched wheat flour, malted barley flour), corn, sugar, nonfat dry milk powder, canola oil, eggs, corn meal, baking powder, salt, vanilla",
+     "allergens": [
+      "EGG",
+      "MILK",
+      "WHEAT"
      ],
-     "order": 6
+     "trace_allergens": [
+      "COCONUT",
+      "FISH",
+      "PEANUTS",
+      "SESAME",
+      "SHELLFISH",
+      "SOY",
+      "TREENUTS"
+     ],
+     "tags": [
+      "vegetarian"
+     ],
+     "order": 5
     },
     {
      "name": "Soup of the Day",
@@ -3406,7 +3579,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 7
+     "order": 6
     },
     {
      "name": "Assorted Dinner Rolls",
@@ -3425,7 +3598,7 @@
      "tags": [
       "vegetarian"
      ],
-     "order": 8
+     "order": 7
     },
     {
      "name": "Composed Salad",
@@ -3435,7 +3608,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 9
+     "order": 8
     },
     {
      "name": "Performance Bar",
@@ -3445,7 +3618,7 @@
      "allergens": [],
      "trace_allergens": [],
      "tags": [],
-     "order": 10
+     "order": 9
     },
     {
      "name": "Craveable Grains",
@@ -3458,7 +3631,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 11
+     "order": 10
     },
     {
      "name": "Flavor Forward Legumes",
@@ -3471,7 +3644,7 @@
       "gluten-free",
       "vegan"
      ],
-     "order": 12
+     "order": 11
     },
     {
      "name": "Alfredo Sauce",
@@ -3486,7 +3659,7 @@
      "tags": [
       "vegetarian"
      ],
-     "order": 13
+     "order": 12
     }
    ]
   },

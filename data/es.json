@@ -2444,6 +2444,10 @@
    "en": "Cheesy Tater Tots",
    "es": "Tater tots con queso"
   },
+  "62db41102322": {
+   "en": "Crispy Korean Tofu",
+   "es": "Tofu coreano crujiente"
+  },
   "62e3c5036ce0": {
    "en": "Ancho Turkey",
    "es": "Pavo con chile ancho"
@@ -3435,6 +3439,10 @@
   "8acf693c691b": {
    "en": "Taquitos with Sour Cream & Salsa",
    "es": "Taquitos con crema agria y salsa"
+  },
+  "8aecb7c61fde": {
+   "en": "Sausage, Egg, & Cheddar Sandwich",
+   "es": "Sándwich de salchicha, huevo y cheddar"
   },
   "8af17ed3f8af": {
    "en": "Esquites",
@@ -5908,6 +5916,10 @@
    "en": "Barley, Arugula & Goat Cheese Salad",
    "es": "Ensalada de cebada, rúcula y queso de cabra"
   },
+  "e4eaee822942": {
+   "en": "Salsa Verde",
+   "es": "Salsa verde"
+  },
   "e506cf52d5ef": {
    "en": "Creole Shrimp",
    "es": "Camarones criollos"
@@ -6087,6 +6099,10 @@
   "ecf46cf1a2ee": {
    "en": "Vegetable Pad Thai with Tofu",
    "es": "Pad Thai vegetal con tofu"
+  },
+  "ed0539171449": {
+   "en": "Creole Seafood Court Bouillon",
+   "es": "Court bouillon de mariscos criollo"
   },
   "ed130a4cf5ea": {
    "en": "Creamed Spinach",
@@ -6947,6 +6963,7 @@
   "battered cod": "bacalao rebozado",
   "bay leaf": "laurel",
   "bay leaves": "laurel",
+  "bayleaf": "laurel",
   "bbq chicken": "pollo a la barbacoa",
   "bbq rub spice": "especias para adobo de barbacoa",
   "bbq sauce": "salsa barbacoa",
@@ -7840,6 +7857,7 @@
   "gigandes beans": "frijoles gigantes",
   "gigante white bean": "frijol blanco gigante",
   "ginger": "jengibre",
+  "ginger and potato starch": "jengibre y almidón de papa",
   "ginger garlic paste": "pasta de jengibre y ajo",
   "ginger minced": "jengibre picado",
   "ginger powder": "jengibre en polvo",
@@ -8769,6 +8787,7 @@
   "scramble egg": "huevo revuelto",
   "scrambled eggs": "huevos revueltos",
   "sea salt": "sal marina",
+  "seafood stock": "caldo de mariscos",
   "seame": "sésamo",
   "seasonal assortment of fresh vegetables": "variedad de vegetales frescos de temporada",
   "seasonal fresh fruit": "fruta fresca de temporada",
