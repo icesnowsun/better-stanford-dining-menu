@@ -17153,6 +17153,41 @@
   "vessel": "plate",
   "written_at": "2026-10-24T08:20:42+00:00"
  },
+ "62db41102322": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "soup",
+   "soft white tofu blocks",
+   "rice"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item crispy glazed cubes of tofu?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain pieces of meat, poultry, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Is the tofu plain and white without a red glaze?",
+    "yes": false
+   }
+  ],
+  "dish": "Korean spicy glazed crispy tofu",
+  "look": "golden-brown bite-sized cubes of crispy fried tofu, glossy sticky crimson-red gochujang glaze, light coating, scattered white sesame seeds, finely sliced green scallions",
+  "model": "gemini-flash-latest",
+  "name": "Crispy Korean Tofu",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-31T21:31:01+00:00"
+ },
  "62e3c5036ce0": {
   "avoid": [
    "whole turkey",
@@ -18698,15 +18733,16 @@
  },
  "6bc6298f5be8": {
   "avoid": [
+   "breakfast waffles",
+   "Belgian waffles",
+   "large grid waffles",
+   "syrup",
+   "butter",
    "meat",
    "chicken",
    "beef",
    "pork",
-   "fish",
-   "shrimp",
-   "cheese sauce",
-   "regular yellow french fries",
-   "curly fries"
+   "cheese sauce"
   ],
   "checks": [
    {
@@ -18723,13 +18759,13 @@
    }
   ],
   "dish": "sweet potato waffle fries",
-  "look": "a mound of crisp sweet potato waffle fries, perforated lattice-cut crosshatch pattern, vibrant deep-orange color, blistered golden-brown toasted ridges, crunchy puffed exterior edges",
-  "model": "gemini-flash-latest",
+  "look": "small bite-sized sweet potato waffle fries, criss-cross lattice cut french fry shape, vibrant deep orange sweet potato color, blistered golden-brown crisp edges, piled high, individual fried potato grid pieces",
+  "model": "gemini-3.6-flash",
   "name": "Sweet Potato Waffle Fries",
   "rev": 6,
-  "revisions": 0,
+  "revisions": 1,
   "vessel": "plate",
-  "written_at": "2026-12-29T00:20:43+00:00"
+  "written_at": "2026-12-31T23:00:26+00:00"
  },
  "6be9bb6705b6": {
   "avoid": [
@@ -23847,6 +23883,40 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-09-27T04:56:29+00:00"
+ },
+ "8aecb7c61fde": {
+  "avoid": [
+   "croissant",
+   "biscuit",
+   "bagel",
+   "sliced sandwich bread",
+   "bacon",
+   "ham",
+   "french fries",
+   "hash browns"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a breakfast sandwich on an English muffin?",
+    "yes": true
+   },
+   {
+    "q": "Is the sandwich on a croissant, biscuit, or sliced bread?",
+    "yes": false
+   },
+   {
+    "q": "Is the meat strip bacon instead of a sausage patty?",
+    "yes": false
+   }
+  ],
+  "dish": "sausage, egg, and cheese English muffin sandwich",
+  "look": "toasted split English muffin, golden-brown griddled pork sausage patty, folded yellow egg patty, melted sharp yellow cheddar cheese oozing down the side",
+  "model": "gemini-flash-latest",
+  "name": "Sausage, Egg, & Cheddar Sandwich",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2026-12-31T21:31:01+00:00"
  },
  "8af17ed3f8af": {
   "avoid": [
@@ -41316,6 +41386,42 @@
   "vessel": "plate",
   "written_at": "2026-11-24T02:22:33+00:00"
  },
+ "e4eaee822942": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "red salsa",
+   "tortilla chips",
+   "tacos",
+   "whole uncut tomatillos"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a green tomatillo salsa?",
+    "yes": true
+   },
+   {
+    "q": "Is the salsa red like a tomato salsa?",
+    "yes": false
+   },
+   {
+    "q": "Does the dish contain meat, poultry, or seafood?",
+    "yes": false
+   }
+  ],
+  "dish": "tomatillo salsa verde",
+  "look": "textured vibrant bright-green tomatillo salsa, visible flecks of minced white onion, crushed dark-green jalapeño, finely chopped fresh cilantro leaves, smooth yet rustic blended texture",
+  "model": "gemini-flash-latest",
+  "name": "Salsa Verde",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-31T21:31:01+00:00"
+ },
  "e506cf52d5ef": {
   "avoid": [
    "rice",
@@ -42644,6 +42750,39 @@
   "revisions": 0,
   "vessel": "bowl",
   "written_at": "2026-09-27T07:31:35+00:00"
+ },
+ "ed0539171449": {
+  "avoid": [
+   "dry grilled fish",
+   "creamy white soup",
+   "clear broth",
+   "raw fish",
+   "whole unpeeled crabs",
+   "corn on the cob",
+   "rice"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a seafood stew in a red-brown broth?",
+    "yes": true
+   },
+   {
+    "q": "Is the main item a dry grilled fish fillet without sauce?",
+    "yes": false
+   },
+   {
+    "q": "Is the broth creamy white or clear?",
+    "yes": false
+   }
+  ],
+  "dish": "Creole seafood courtbouillon",
+  "look": "rich reddish-brown Creole tomato stew, chunks of tender white fish, pink curved shrimp, peeled crawfish tails, diced stewed tomatoes, chopped celery, sliced green onions on top",
+  "model": "gemini-flash-latest",
+  "name": "Creole Seafood Court Bouillon",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2026-12-31T21:31:01+00:00"
  },
  "ed3c2e233e44": {
   "avoid": [
