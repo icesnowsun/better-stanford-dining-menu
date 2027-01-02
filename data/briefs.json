@@ -6064,6 +6064,39 @@
   "vessel": "plate",
   "written_at": "2026-11-13T12:24:27+00:00"
  },
+ "255b8bcfb007": {
+  "avoid": [
+   "flour tortilla",
+   "burrito",
+   "hard shell taco",
+   "ground beef",
+   "yellow cheese",
+   "lettuce",
+   "sour cream"
+  ],
+  "checks": [
+   {
+    "q": "Are the main items folded griddled tacos?",
+    "yes": true
+   },
+   {
+    "q": "Is the meat ground like mince?",
+    "yes": false
+   },
+   {
+    "q": "Are the tacos in hard yellow U-shaped shells?",
+    "yes": false
+   }
+  ],
+  "dish": "quesabirria tacos",
+  "look": "two folded corn tortillas, griddled reddish-orange with charred crispy spots, filled with tender shredded braised beef, melted stretchy white cheese oozing out, small bowl of deep red consomé dipping broth, chopped fresh cilantro, diced raw white onion, lime wedge",
+  "model": "gemini-flash-latest",
+  "name": "Quesabirria",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2027-01-01T21:48:16+00:00"
+ },
  "25f84a7f366e": {
   "avoid": [
    "meat",
@@ -9069,14 +9102,16 @@
  },
  "354e73832ad4": {
   "avoid": [
-   "meat",
-   "pork",
-   "beef",
-   "chicken",
-   "fish",
-   "shrimp",
+   "bok choy",
+   "salad",
    "raw cabbage",
-   "noodles"
+   "uncooked greens",
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp"
   ],
   "checks": [
    {
@@ -9093,13 +9128,13 @@
    }
   ],
   "dish": "stir-fried napa cabbage",
-  "look": "tender stir-fried napa cabbage leaves, glistening translucent white stalks, soft leafy green tips, light mushroom gravy coating, cooked vegetable texture",
-  "model": "gemini-3.6-flash",
+  "look": "stir-fried sliced napa cabbage, wilted tender crinkled pale green leaves, translucent cooked wide white stems, glistening glossy light glaze, piled cooked vegetable stir fry",
+  "model": "gemini-flash-latest",
   "name": "Chinese Cabbage Stir Fry",
   "rev": 6,
-  "revisions": 0,
-  "vessel": "bowl",
-  "written_at": "2026-12-29T22:04:08+00:00"
+  "revisions": 1,
+  "vessel": "plate",
+  "written_at": "2027-01-01T22:44:10+00:00"
  },
  "356d32b8f0b9": {
   "avoid": [
@@ -13677,6 +13712,38 @@
   "revisions": 1,
   "vessel": "plate",
   "written_at": "2026-09-27T06:27:15+00:00"
+ },
+ "4cf316bec84b": {
+  "avoid": [
+   "tacos",
+   "tortilla chips",
+   "quesadilla",
+   "enchiladas in red sauce",
+   "raw tortilla",
+   "bowl"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a wrapped flour tortilla burrito?",
+    "yes": true
+   },
+   {
+    "q": "Is the dish served as open tacos or nachos?",
+    "yes": false
+   },
+   {
+    "q": "Is the filling ground beef rather than chicken?",
+    "yes": false
+   }
+  ],
+  "dish": "chicken chile verde burrito",
+  "look": "large cylindrical wrapped flour tortilla, sliced in half crosswise, revealing shredded chicken simmered in green tomatillo salsa, Spanish rice, black beans, shredded green lettuce, lightly toasted exterior with griddle marks",
+  "model": "gemini-flash-latest",
+  "name": "Chicken Chili Verde Burrito",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2027-01-01T21:47:28+00:00"
  },
  "4d066741c585": {
   "avoid": [
@@ -18733,20 +18800,21 @@
  },
  "6bc6298f5be8": {
   "avoid": [
+   "dark specks",
+   "black pepper",
+   "seasoning flakes",
    "breakfast waffles",
    "Belgian waffles",
-   "large grid waffles",
-   "syrup",
-   "butter",
    "meat",
    "chicken",
    "beef",
    "pork",
-   "cheese sauce"
+   "fish",
+   "shrimp"
   ],
   "checks": [
    {
-    "q": "Are the items lattice-cut waffle fries made of sweet potato?",
+    "q": "Are the items orange waffle fries?",
     "yes": true
    },
    {
@@ -18759,13 +18827,13 @@
    }
   ],
   "dish": "sweet potato waffle fries",
-  "look": "small bite-sized sweet potato waffle fries, criss-cross lattice cut french fry shape, vibrant deep orange sweet potato color, blistered golden-brown crisp edges, piled high, individual fried potato grid pieces",
-  "model": "gemini-3.6-flash",
+  "look": "sweet potato waffle fries, bright orange criss-cross lattice cut potato grids, golden-brown fried edges, piled in a generous mound, dry crisp matte exterior, fried orange potato cuts, uniform deep orange color",
+  "model": "gemini-flash-latest",
   "name": "Sweet Potato Waffle Fries",
   "rev": 6,
-  "revisions": 1,
+  "revisions": 2,
   "vessel": "plate",
-  "written_at": "2026-12-31T23:00:26+00:00"
+  "written_at": "2027-01-01T23:08:11+00:00"
  },
  "6be9bb6705b6": {
   "avoid": [
@@ -19819,6 +19887,41 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-09-27T08:19:18+00:00"
+ },
+ "72075630fb3c": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "dairy cheese",
+   "hard shell taco",
+   "flour tortilla"
+  ],
+  "checks": [
+   {
+    "q": "Are the main items folded griddled tacos?",
+    "yes": true
+   },
+   {
+    "q": "Is there visible meat, poultry, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Are the tacos in hard yellow U-shaped shells?",
+    "yes": false
+   }
+  ],
+  "dish": "vegan quesabirria tacos",
+  "look": "two folded corn tortillas, griddled reddish-orange with toasted crispy spots, filled with melted white vegan cheese stretching from the edges, small bowl of clear reddish-brown dipping broth, chopped fresh cilantro, diced white onion, lime wedge",
+  "model": "gemini-flash-latest",
+  "name": "Vegan Quesabirria",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2027-01-01T21:48:16+00:00"
  },
  "72347f8b812e": {
   "avoid": [
@@ -22102,6 +22205,38 @@
   "revisions": 0,
   "vessel": "bowl",
   "written_at": "2026-10-01T10:25:41+00:00"
+ },
+ "808110abf4ad": {
+  "avoid": [
+   "burger patty",
+   "ground beef",
+   "french fries",
+   "cold cut deli meat",
+   "whole unsliced roast",
+   "barbecue sauce"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a sliced beef sandwich on a crusty roll?",
+    "yes": true
+   },
+   {
+    "q": "Is the meat a ground burger patty?",
+    "yes": false
+   },
+   {
+    "q": "Is the meat served loose without bread?",
+    "yes": false
+   }
+  ],
+  "dish": "French dip sandwich",
+  "look": "crusty split bolillo roll filled with warm thin-sliced roast beef, melted swiss cheese draped over the meat, sautéed sliced onions and bell peppers, cut in half diagonally, small ramekin of dark beef au jus on the side",
+  "model": "gemini-flash-latest",
+  "name": "French Dip Sandwich",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2027-01-01T21:47:28+00:00"
  },
  "809cae46a762": {
   "avoid": [
@@ -25352,6 +25487,39 @@
   "vessel": "bowl",
   "written_at": "2026-09-27T06:30:47+00:00"
  },
+ "9264a2c0beb9": {
+  "avoid": [
+   "fried chicken",
+   "curry",
+   "pasta",
+   "soup",
+   "chips",
+   "beef",
+   "pork"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item sliced chicken served with a green sauce?",
+    "yes": true
+   },
+   {
+    "q": "Is the meat red meat like beef or pork?",
+    "yes": false
+   },
+   {
+    "q": "Is the sauce red or yellow rather than bright green?",
+    "yes": false
+   }
+  ],
+  "dish": "Peruvian chicken with aji verde",
+  "look": "grilled chicken breast cut into thick slices, generously coated in vibrant creamy bright-green aji verde sauce, garnished with crumbled white queso fresco, fresh cilantro leaves, cracked black pepper",
+  "model": "gemini-flash-latest",
+  "name": "Aji Verde con Pollo",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2027-01-01T21:47:28+00:00"
+ },
  "9269def41b2b": {
   "avoid": [
    "meat",
@@ -27576,6 +27744,39 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-09-27T05:30:31+00:00"
+ },
+ "9e16cf916f39": {
+  "avoid": [
+   "rice",
+   "cabbage salad",
+   "curry",
+   "soup",
+   "raw chicken",
+   "bone-in chicken",
+   "chicken nuggets"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a breaded, sliced chicken cutlet?",
+    "yes": true
+   },
+   {
+    "q": "Is the chicken bone-in or whole drumsticks?",
+    "yes": false
+   },
+   {
+    "q": "Is the chicken submerged in a soup or curry broth?",
+    "yes": false
+   }
+  ],
+  "dish": "chicken katsu",
+  "look": "golden-brown panko-breaded chicken cutlet, sliced into parallel strips, tender juicy white meat interior visible along cut edges, crispy rough crumb exterior, light drizzle of dark tonkatsu sauce",
+  "model": "gemini-flash-latest",
+  "name": "Chicken Katsu",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2027-01-01T21:47:28+00:00"
  },
  "9e47a9ff9557": {
   "avoid": [
@@ -32383,6 +32584,40 @@
   "vessel": "bowl",
   "written_at": "2026-12-04T22:42:50+00:00"
  },
+ "b5c2b367a9f0": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "uncooked raw tofu",
+   "thin soup broth"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item a breaded cutlet over a thick vegetable and lentil curry?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain pieces of real meat, poultry, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Is the tofu soft, white, and unbreaded?",
+    "yes": false
+   }
+  ],
+  "dish": "tofu katsu Japanese curry",
+  "look": "thick golden-brown panko-crusted crispy tofu cutlet sliced into strips, resting in a rich brown Japanese vegetable curry stew packed with green lentils, tender chunks of orange carrot, soft potato cubes, and sliced onions",
+  "model": "gemini-flash-latest",
+  "name": "Tofu & Lentil Curry Katsu",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2027-01-01T21:47:28+00:00"
+ },
  "b5c82d78c302": {
   "avoid": [
    "chicken",
@@ -33140,6 +33375,41 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-10-02T10:06:48+00:00"
+ },
+ "b97d4364e59b": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "chicken bones",
+   "drumsticks with real bones",
+   "wings"
+  ],
+  "checks": [
+   {
+    "q": "Is the main item sliced jerk-spiced plant-based chicken with rice and vegetables?",
+    "yes": true
+   },
+   {
+    "q": "Does the dish contain bone-in meat?",
+    "yes": false
+   },
+   {
+    "q": "Is it a sandwich or wrap?",
+    "yes": false
+   }
+  ],
+  "dish": "vegan jerk chicken plate",
+  "look": "charred slices of plant-based vegan chick'n with dark glazed spicy jerk marinade, served beside a mound of seasoned dirty rice with herbs, accompanied by roasted chunks of zucchini, bell peppers, and red onion",
+  "model": "gemini-flash-latest",
+  "name": "Jerk Chick'n Plate",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "plate",
+  "written_at": "2027-01-01T21:47:28+00:00"
  },
  "b9afb2dc455e": {
   "avoid": [
@@ -38168,6 +38438,40 @@
   "vessel": "plate",
   "written_at": "2026-12-08T04:41:19+00:00"
  },
+ "d15fb0a11bdb": {
+  "avoid": [
+   "meat",
+   "chicken katsu",
+   "pork cutlet",
+   "french fries",
+   "salad",
+   "nuggets",
+   "chunks of meat",
+   "vegetables on the side"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a small bowl of dark brown dipping sauce?",
+    "yes": true
+   },
+   {
+    "q": "Is there meat or a cutlet in the image?",
+    "yes": false
+   },
+   {
+    "q": "Is the sauce clear or watery like broth?",
+    "yes": false
+   }
+  ],
+  "dish": "tonkatsu sauce",
+  "look": "a small ceramic sauce bowl filled with smooth, glossy, dark reddish-brown tonkatsu sauce, thick syrupy consistency, deep savory sheen, completely blended and homogenous",
+  "model": "gemini-flash-latest",
+  "name": "Tonkatsu Sauce",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2027-01-01T21:47:28+00:00"
+ },
  "d1bf15a7c58a": {
   "avoid": [
    "meat",
@@ -38682,6 +38986,41 @@
   "revisions": 0,
   "vessel": "plate",
   "written_at": "2026-10-10T08:34:00+00:00"
+ },
+ "d42be449fcff": {
+  "avoid": [
+   "meat",
+   "chicken",
+   "beef",
+   "pork",
+   "fish",
+   "shrimp",
+   "cheese",
+   "croutons",
+   "creamy white dressing"
+  ],
+  "checks": [
+   {
+    "q": "Is the dish a green salad with fresh strawberries and dried cranberries?",
+    "yes": true
+   },
+   {
+    "q": "Does the salad contain meat, chicken, or seafood?",
+    "yes": false
+   },
+   {
+    "q": "Is the salad dressed in a thick creamy white dressing?",
+    "yes": false
+   }
+  ],
+  "dish": "strawberry kale salad",
+  "look": "chiffonade dark green curly kale leaves tossed with sliced fresh red strawberries, plump dark dried cranberries, toasted slivered almonds, glistening with a light coating of dark balsamic vinaigrette dressing",
+  "model": "gemini-flash-latest",
+  "name": "Berry Kale Salad",
+  "rev": 6,
+  "revisions": 0,
+  "vessel": "bowl",
+  "written_at": "2027-01-01T21:47:28+00:00"
  },
  "d447de85b4fc": {
   "avoid": [

@@ -9458,6 +9458,17 @@
   "placeholder": false,
   "priority": 2,
   "prompt": "Chinese Cabbage Stir Fry, made with chinese cabbage, mushroom seasoning, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "rejected": {
+   "at": "2027-01-01T23:18:23+00:00",
+   "brief_rev": 6,
+   "failed": [
+    "Is the main food cooked stir-fried napa cabbage?",
+    "Would someone who ordered stir-fried napa cabbage recognise this as that dish?"
+   ],
+   "pictures": 4,
+   "seen": "A plate of raw napa cabbage leaves and some green herbs.",
+   "tries": 1
+  },
   "station_only": false,
   "tags": [
    "vegan"
@@ -14023,20 +14034,30 @@
   ]
  },
  "4cf316bec84b": {
+  "brief_rev": 6,
   "category": "poultry",
   "first_seen": "2027-01-07",
+  "generated_at": "2027-01-01T22:16:33+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "4cf316bec84b.webp",
   "ingredients": "Chicken , flour tortilla, lettuce, black bean , onion, tomatillo, salt, pepper, garlic, Spanish rice",
   "is_station": false,
+  "judge": {
+   "at": "2027-01-01T22:16:33+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A plate containing two halves of a flour tortilla wrap filled with shredded meat and green vegetables, served with white rice and fresh cilantro."
+  },
   "last_seen": "2027-01-07",
   "min_order": 15,
+  "model": "sdxl",
   "name": "Chicken Chili Verde Burrito",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Chicken Chili Verde Burrito, tender cooked chicken, succulent poultry texture, made with Chicken, flour tortilla, lettuce, black bean, onion, tomatillo, garlic, Spanish rice, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1290999486,
   "station_only": false,
   "tags": []
  },
@@ -18443,20 +18464,30 @@
   ]
  },
  "69405a3f7d87": {
+  "brief_rev": 6,
   "category": "seafood",
   "first_seen": "2027-01-05",
+  "generated_at": "2027-01-01T22:10:20+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "69405a3f7d87.webp",
   "ingredients": "flour, salt, pepper, vegetable oil, butter, lemon juice, vegetable broth, parsley, capers",
   "is_station": false,
+  "judge": {
+   "at": "2027-01-01T22:10:20+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A cooked white fish fillet topped with capers and served in a light sauce with a side of fresh parsley."
+  },
   "last_seen": "2027-01-05",
   "min_order": 0,
+  "model": "sdxl",
   "name": "Tilapia Piccata",
   "needs_image": true,
   "negative": "pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Tilapia Piccata, delicate flaky fish fillet or fresh seafood, glistening glaze, made with butter, vegetable broth, parsley, capers, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1765825087,
   "station_only": false,
   "tags": []
  },
@@ -19103,30 +19134,30 @@
   ]
  },
  "6bc6298f5be8": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2027-01-03",
+  "generated_at": "2027-01-01T23:32:56+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "6bc6298f5be8.webp",
   "ingredients": "sweet potatoes, high oleic canola oil, sugar, modified corn starch, modified potato starch, corn grit, corn starch, dextrin, sea salt, disodium dihydrogen pyrophosphate, spice, corn flour, rice flour, annatto, turmeric, spice, coloring, xanthan gum",
   "is_station": false,
+  "judge": {
+   "at": "2027-01-01T23:32:56+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "Orange waffle fries topped with a dollop of white cream and a small green leaf."
+  },
   "last_seen": "2027-01-03",
   "min_order": 7,
+  "model": "sdxl",
   "name": "Sweet Potato Waffle Fries",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Sweet Potato Waffle Fries, made with sweet potatoes, modified corn starch, modified potato starch, corn grit, annatto, turmeric, coloring, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
-  "rejected": {
-   "at": "2026-12-31T23:48:55+00:00",
-   "brief_rev": 6,
-   "failed": [
-    "Are the items lattice-cut waffle fries made of sweet potato?"
-   ],
-   "pictures": 4,
-   "seen": "A plate of orange-colored lattice-cut waffle fries.",
-   "tries": 1
-  },
+  "prompt_rev": 9,
+  "seed": 1808164717,
   "station_only": false,
   "tags": [
    "gluten-free",
@@ -19873,20 +19904,30 @@
   ]
  },
  "6f024db98295": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2027-01-04",
+  "generated_at": "2027-01-01T23:22:54+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "6f024db98295.webp",
   "ingredients": "CORN CHOWDER: oil, onion, celery, garlic, potatoes, red bell pepper, corn, veg base, nutritional yeast, coconut milk, paprika, salt, pepper, chives FLATBREAD: Beyond sausage, allergen free butter, jalapeno, sweet potato flatbread",
   "is_station": false,
+  "judge": {
+   "at": "2027-01-01T23:22:54+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A bowl of creamy corn soup topped with corn kernels, red peppers, and herbs, served with pieces of flatbread and a side of chopped greens."
+  },
   "last_seen": "2027-01-07",
   "min_order": 3,
+  "model": "sdxl",
   "name": "Corn Chowder & Beyond Jalapeno Flatbread",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
   "prompt": "Corn Chowder & Beyond Jalapeno Flatbread, made with CORN CHOWDER: oil, onion, celery, garlic, potatoes, red bell pepper, corn, veg base, plant-based, no meat, no dairy, appetizing food photography, served in a simple white ceramic bowl, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1862421945,
   "station_only": false,
   "tags": [
    "vegan"
@@ -20161,20 +20202,30 @@
   ]
  },
  "72075630fb3c": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2027-01-05",
+  "generated_at": "2027-01-02T00:52:14+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "72075630fb3c.webp",
   "ingredients": "oil, corn tortilla and VEGAN cheese",
   "is_station": false,
+  "judge": {
+   "at": "2027-01-02T00:52:14+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "Three soft corn tacos filled with a dark bean and corn mixture, topped with white cream and fresh cilantro leaves."
+  },
   "last_seen": "2027-01-05",
   "min_order": 16,
+  "model": "sdxl",
   "name": "Vegan Quesabirria",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Vegan Quesabirria, made with corn tortilla and VEGAN cheese, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 1913107197,
   "station_only": false,
   "tags": [
    "vegan"
@@ -22477,20 +22528,30 @@
   "tags": []
  },
  "808110abf4ad": {
+  "brief_rev": 6,
   "category": "beef",
   "first_seen": "2027-01-07",
+  "generated_at": "2027-01-01T22:17:32+00:00",
   "icon": "sandwich",
-  "image": null,
+  "image": "808110abf4ad.webp",
   "ingredients": "bolillo roll (enriched flour [wheat flour, malted barley flour], sugar, soybean oil, yeast, sea salt, enzymes, wheat starch), beef, swiss cheese, bell peppers, onions, canola/olive oil blend, garlic, salt, pepper",
   "is_station": false,
+  "judge": {
+   "at": "2027-01-01T22:17:32+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A sliced beef sandwich on a crusty roll served with a small bowl of dark liquid on a white plate."
+  },
   "last_seen": "2027-01-07",
   "min_order": 7,
+  "model": "sdxl",
   "name": "French Dip Sandwich",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, lamb, mutton, chicken, chicken breast, turkey, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "French Dip Sandwich, tender cooked beef, succulent meat texture, rich caramelized sear, made with bolillo roll, beef, swiss cheese, bell peppers, onions, garlic, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 2155942059,
   "station_only": false,
   "tags": []
  },
@@ -24559,20 +24620,30 @@
   "tags": []
  },
  "8aecb7c61fde": {
+  "brief_rev": 6,
   "category": "pork",
   "first_seen": "2027-01-02",
+  "generated_at": "2027-01-01T22:17:37+00:00",
   "icon": "sandwich",
-  "image": null,
+  "image": "8aecb7c61fde.webp",
   "ingredients": "english muffin, eggs, salt, pepper, pork sausage, cheddar cheese",
   "is_station": false,
+  "judge": {
+   "at": "2027-01-01T22:17:36+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A breakfast sandwich made with an English muffin, a fried egg with a runny yolk, melted cheese, and a meat patty."
+  },
   "last_seen": "2027-01-02",
   "min_order": 1,
+  "model": "sdxl",
   "name": "Sausage, Egg, & Cheddar Sandwich",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Sausage, Egg, & Cheddar Sandwich, tender cooked pork cuts, succulent meat texture, browned edges, made with english muffin, eggs, pork sausage, cheddar cheese, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 2330769350,
   "station_only": false,
   "tags": []
  },
@@ -28477,20 +28548,30 @@
   "tags": []
  },
  "9e16cf916f39": {
+  "brief_rev": 6,
   "category": "poultry",
   "first_seen": "2027-01-07",
+  "generated_at": "2027-01-01T23:01:44+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "9e16cf916f39.webp",
   "ingredients": "chicken, katsu marinade (tamari sauce, rice vinegar, sesame oil, green onions, canola/olive oil blend, tomato paste, worcestershire sauce salt, pepper, sugar), flour, panko bread crumbs, egg",
   "is_station": false,
+  "judge": {
+   "at": "2027-01-01T23:01:44+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A sliced breaded cutlet served with cucumber slices on a white plate."
+  },
   "last_seen": "2027-01-07",
   "min_order": 0,
+  "model": "sdxl",
   "name": "Chicken Katsu",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 0,
   "prompt": "Chicken Katsu, tender cooked chicken, succulent poultry texture, made with chicken, katsu marinade, panko bread crumbs, egg, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 2652310895,
   "station_only": false,
   "tags": []
  },
@@ -33415,20 +33496,30 @@
   ]
  },
  "b5c2b367a9f0": {
+  "brief_rev": 6,
   "category": "other",
   "first_seen": "2027-01-07",
+  "generated_at": "2027-01-01T22:19:27+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "b5c2b367a9f0.webp",
   "ingredients": "Tofu, Green Lentil, Carrot, Potatoes, Onion, Vegetable Base",
   "is_station": false,
+  "judge": {
+   "at": "2027-01-01T22:19:27+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "Breaded cutlets served over a dark lentil stew in a bowl."
+  },
   "last_seen": "2027-01-07",
   "min_order": 1,
+  "model": "sdxl",
   "name": "Tofu & Lentil Curry Katsu",
   "needs_image": true,
   "negative": "clear water, clear broth, watery soup, plain boiled vegetables, dry un-sauced vegetables, potato, potatoes, sweet potato, sweet potato cubes, potato cubes, potato chunks, french fries, cheese cubes, yellow cheddar, noodles, pasta, shredded cabbage bed, white sauce base, puree, mash, clear water, clear broth, plain boiled vegetables, dry vegetables, dry cubes, dry vegetables sitting on paste, watery liquid, soup without curry, salad, raw vegetables, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 1,
   "prompt": "Tofu & Lentil Curry Katsu, thoroughly simmered in rich thick golden-yellow turmeric curry gravy coating all vegetables and ingredients, made with Tofu, Green Lentil, Carrot, Potatoes, Onion, Vegetable Base, appetizing food photography, served in a simple white ceramic bowl, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3049436007,
   "station_only": false,
   "tags": []
  },
@@ -34223,6 +34314,17 @@
   "placeholder": false,
   "priority": 1,
   "prompt": "Jerk Chick'n Plate, made with Jerk Chick'n, Dirty Rice, Roasted Seasonal Vegetable, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "rejected": {
+   "at": "2027-01-01T23:19:00+00:00",
+   "brief_rev": 6,
+   "failed": [
+    "Is the main item jerk-seasoned protein?",
+    "Would someone who ordered vegan jerk chicken plate recognise this as that dish?"
+   ],
+   "pictures": 4,
+   "seen": "A plate containing dark red beans, rice, sliced roasted squash, and grilled pieces of protein.",
+   "tries": 1
+  },
   "station_only": false,
   "tags": [
    "vegan"
@@ -39063,20 +39165,30 @@
   "tags": []
  },
  "d15fb0a11bdb": {
+  "brief_rev": 6,
   "category": "other",
   "first_seen": "2027-01-07",
+  "generated_at": "2027-01-01T22:41:09+00:00",
   "icon": "plate",
-  "image": null,
+  "image": "d15fb0a11bdb.webp",
   "ingredients": "tamari sauce, canola/olive oil blend, onions, garlic, apples, ketchup, worcestershire sauce, japanese curry powder, cayenne pepper, salt, sugar, bay leaf",
   "is_station": false,
+  "judge": {
+   "at": "2027-01-01T22:41:09+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A small white bowl filled with a dark brown liquid sitting on a white plate."
+  },
   "last_seen": "2027-01-07",
   "min_order": 7,
+  "model": "sdxl",
   "name": "Tonkatsu Sauce",
   "needs_image": true,
   "negative": "text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Tonkatsu Sauce, made with tamari sauce, onions, garlic, apples, ketchup, japanese curry powder, cayenne pepper, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3512709281,
   "station_only": false,
   "tags": []
  },
@@ -39574,20 +39686,30 @@
   ]
  },
  "d42be449fcff": {
+  "brief_rev": 6,
   "category": "vegan",
   "first_seen": "2027-01-05",
+  "generated_at": "2027-01-01T22:37:31+00:00",
   "icon": "salad",
-  "image": null,
+  "image": "d42be449fcff.webp",
   "ingredients": "kale, strawberries, dried cranberries, almonds, balsamic vinaigrette (balsamic vinegar [wine vinegar, grape juice], vegetable oil [soybean oil, canola oil, and/or olive oil], sugar, salt, garlic, dijon mustard [vinegar, mustard seed, salt, white wine vinegar, fruit pectin, spice], xanthan gum, mustard flour, parsley, artificial flavor)",
   "is_station": false,
+  "judge": {
+   "at": "2027-01-01T22:37:31+00:00",
+   "judge": "gemma-4-26b-a4b-it",
+   "seen": "A kale salad with strawberries, cranberries, and sliced almonds in a white bowl."
+  },
   "last_seen": "2027-01-05",
   "min_order": 11,
+  "model": "sdxl",
   "name": "Berry Kale Salad",
   "needs_image": true,
   "negative": "fish fillet, shrimp, prawns, shellfish, crawfish, crayfish, crab, lobster, pork, bacon, ham, pork belly, beef, sliced steak, ground beef, lamb, mutton, chicken, chicken breast, turkey, meat, text, words, letters, watermark, signature, logo, menu, label, hands, people, person, fingers, cutlery clutter, extra chopsticks, three chopsticks, duplicate spoons, extra spoons, deformed spoons, messy, blurry, lowres, deformed, distorted, oversaturated, cartoon, illustration, 3d render, plastic, fake looking, duplicate plates, multiple dishes, table spread, feast",
   "placeholder": false,
   "priority": 2,
   "prompt": "Berry Kale Salad, made with kale, strawberries, dried cranberries, almonds, balsamic vinaigrette, plant-based, no meat, no dairy, appetizing food photography, plated on a simple white ceramic plate, overhead three-quarter view, centered composition with generous empty margin around the plate, soft natural window light, shallow depth of field, clean neutral background, sharp focus, high detail",
+  "prompt_rev": 9,
+  "seed": 3559646281,
   "station_only": false,
   "tags": [
    "gluten-free",
